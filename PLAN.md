@@ -1,6 +1,6 @@
 # Resort and hotel | Homepage and brand plan
 
-Phase 2 approved with one addition, a dedicated Instagram Reels section. Phase 3 approved. Phase 4 is a proposal for review. Wireframes and implementation have not begun.
+Phase 2 approved with one addition, a dedicated Instagram Reels section. Phase 3 approved. Phase 4 approved. Phase 5 wireframes are ready for review. Implementation has not begun.
 
 ## Agreed scope
 One multilingual homepage for one property. Resort and hotel accommodation share the same navigation and enquiry process. Include weddings and events, direct booking-platform links and manual follow-up by staff. Support English, Hindi and Marathi. No separate detail pages, backend, admin panel, accounts, live inventory, payments or hotel operations software.
@@ -67,7 +67,7 @@ Use tap-to-play video with captions, pause and close controls. Only one clip pla
 ## Phase 3 decision
 Photo-led direction and curved portrait feature approved. Later collect the official Instagram profile, three post links and any approved originals and captions.
 
-# Phase 4 | Proposed visual identity
+# Phase 4 | Approved visual identity — Natural Luxury
 
 The approved creative direction is a boutique travel editorial. Let guests recognize the same place in room photographs, event scenes and the director’s walkthrough. Use landscape greens, warm plaster and clay accents. Use the client's official logo, spelling and clear space when supplied. Keep any temporary wordmark for internal review only.
 
@@ -100,5 +100,26 @@ Scale between breakpoints and wrap naturally. Use 1.55 body line height in Engli
 - Let photographs run to clean edges. Use a 4 px radius on controls, 48 px minimum touch height, 8 px spacing increments and readable line lengths. Use simple Lucide outline icons alongside labels. Primary enquiry buttons use forest with ivory text. Secondary links use a visible underline. The language switcher reads English / हिंदी / मराठी.
 - Prefer one clear action per section. WhatsApp branding belongs on the handoff. Avoid implied instant confirmation.
 
-## Before Phase 5
-Review the palette and multilingual type choices against the official logo and client photographs when available. After approval, plan the desktop and mobile wireframes for all ten sections. No visual or code changes to the deployed site in this phase.
+# Phase 5 | Responsive homepage wireframes for approval
+
+[Open the side-by-side diagram](docs/homepage-wireframes.svg)
+
+![Desktop and phone layouts](docs/homepage-wireframes.svg)
+
+These diagrams show hierarchy and placement. They use English shorthand, generic content and media placeholders. Aligned rows allow comparison. Each device will size sections independently.
+
+## Layout decisions
+- Wide screens use twelve columns. Show both stay types together with matching facts in the same order. Expand details in place. Avoid a listing marketplace layout.
+- Tablets use eight columns. Keep two stay columns while translated names and controls fit. Collapse navigation into a menu before it wraps. Put the enquiry shortcut in two rows when needed.
+- Phones use four columns. Keep both stay labels visible as accessible tabs. Reveal one category at a time. Keep the language selector available in the header. After the opening shortcut scrolls away, show a compact Enquire action until the form enters view. Hide it while the keyboard, viewer or menu is open.
+- Each gallery photo opens a viewer. Each Reel opens a player when approved footage is available. Return focus to the trigger on close. Never launch a booking flow when a guest wants to watch a video. After closing, the regular Enquire action remains available.
+- Maintain logical reading order and usable controls without animation. Let labels wrap in Hindi and Marathi. Use the common language selector to retain selections and the current section.
+
+## One shared enquiry form
+1. The arrival shortcut accepts optional dates and party size. Enquire jumps to section 10 with those values. Choosing a room adds the accommodation preference. A generic enquiry link preserves any active draft.
+2. Weddings selects Event, with name, occasion, preferred date or flexibility, guest estimate and notes. General asks for name and question. Retain separate in-memory drafts when switching. Only include the active draft in the message.
+3. Review opens an inline summary with Edit, Continue to WhatsApp, Copy message and Call. Invalid fields get a clear explanation. Focus the first field requiring correction.
+4. WhatsApp opens a draft addressed to the verified business number. The guest sends it manually. Never show a confirmed reservation or a successful delivery state. Keep partner links outside the form.
+
+## Review gate
+Confirm the stay tabs, mobile enquiry action and section order. Phase 6 will specify interactions, motion timing and reduced-motion alternatives. The previous website remains retired.
