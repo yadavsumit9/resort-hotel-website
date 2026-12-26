@@ -1,13 +1,30 @@
-# Aamvera Resort & Hotel
+# Resort and hotel | Scope for approval
 
-## Reviewed brief
-Build a responsive guest journey from the pool photograph through a comparison of two stays, a tour of the property and a date-specific enquiry. Keep the serif wordmark, mango emblem and editorial photography. Use navy and butter yellow for actions. Avoid automatic carousels, invented reviews and unconfirmed reservations.
+One property, one website, two stay types. All options are proposals. No design is approved.
 
-## First preview
-Serve public with python3 -m http.server 8080 -d public. Use native controls, modal focus management, keyboard gallery navigation and reduced motion. Check phone, tablet and desktop widths, date order, guest capacity, room totals, external destinations and keyboard dismissal. Keep visitor details in memory only.
+## Guest experience
+1. Home and property overview, location, highlights, contact and stay options.
+2. Resort and hotel comparison plus individual accommodation details, photos, beds, occupancy, accessibility, inclusions, rates, taxes and policies.
+3. Amenities and services with hours, charges and restrictions.
+4. Dining with menus, dietary information and reservations.
+5. Activities, nearby attractions and day passes.
+6. Weddings, events and corporate gatherings with venue capacity and enquiry.
+7. Filtered photo and video gallery.
+8. Verified reviews and links to their sources.
+9. Directions, map, parking, transfers, phone, email and WhatsApp.
+10. FAQs, check-in and cancellation rules, privacy, terms and refunds.
+11. Direct stay requests with dates, rooms, adults, children and preferences. Staff confirm availability and final quote. Link to verified MakeMyTrip and Goibibo listings.
+12. Optional instant booking requires shared inventory, temporary holds, payment verification, reconciliation, refunds and channel manager integration.
+13. Optional packages, vouchers, languages, guest accounts and trip management.
 
-## Launch gates
-Replace generated imagery and sample property information with approved material. Confirm location pin, arrival instructions, amenities, accessibility, prices, taxes, policies, contact number and both listing URLs. Verify messaging end to end. Any instant booking needs server-side inventory and rate checks, payment verification and a privacy review. Remove noindex only after approval. Validate Vercel preview before merging. Revert the merge if production smoke checks fail.
+## Private admin
+14. Named accounts, owner, reservations and editor roles, MFA and activity history.
+15. Manage pages, rooms, prices, offers, photos, menus, contacts, policies, SEO and publishing.
+16. Enquiry inbox with assignments, follow-ups, notes, status history and alerts.
+17. Reservation calendar, room blocks, manual bookings, arrivals, departures and cancellations. Confirm the inventory source before implementation.
+18. Dashboard and reports with source tracking and restricted exports.
+19. Optional housekeeping, maintenance, invoices and payment reconciliation.
 
-## Change routine
-Record the requested outcome and acceptance checks here. Review for accuracy, accessibility, mobile layout, privacy and performance before implementation. Test the affected flow and document any remaining demo behavior before release.
+## Delivery and approval gates
+Approve feature numbers and booking model first. Confirm the client's property facts, photos, operating procedures and integrations. Agree on the sitemap and staff workflows. Review desktop and mobile wireframes, then visual direction. Implement only approved features.
+For each change record the goal, acceptance tests and decision. Test keyboard navigation, reduced motion, contrast, responsive widths, slow networks, form validation, permissions, spam controls, data retention and backup recovery. Verify partner links and booking outcomes in staging before launch approval.
