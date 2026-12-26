@@ -1,6 +1,6 @@
-# Resort and hotel | Phase 2 homepage and content plan
+# Resort and hotel | Homepage and brand plan
 
-Phase 2 approved with one addition, a dedicated Instagram Reels section. Phase 3 recommendations below are for review. No visual design or implementation yet.
+Phase 2 approved with one addition, a dedicated Instagram Reels section. Phase 3 approved. Phase 4 is a proposal for review. Wireframes and implementation have not begun.
 
 ## Agreed scope
 One multilingual homepage for one property. Resort and hotel accommodation share the same navigation and enquiry process. Include weddings and events, direct booking-platform links and manual follow-up by staff. Support English, Hindi and Marathi. No separate detail pages, backend, admin panel, accounts, live inventory, payments or hotel operations software.
@@ -39,7 +39,7 @@ Confirm property identity, address, map pin, business number, contact hours, par
 ## Approval and later testing
 Verify dining details and enquiry destination before publication. Later check every anchor, language switch, keyboard path, reduced motion, readable text and mobile controls. Test date errors, copied message, WhatsApp recipient, partner URLs and click-to-call across phone, tablet and desktop. Review performance, accessibility, localized SEO and content accuracy on a preview before launch.
 
-# Phase 3 | Reference analysis for review
+# Phase 3 | Approved reference direction
 
 Use the selected references for composition and interaction only. Keep client reference files out of the public repository.
 
@@ -64,5 +64,41 @@ Curate three original posts in visit order, for example arrival, a director-led 
 
 Use tap-to-play video with captions, pause and close controls. Only one clip plays at a time. No automatic audio or moving carousel. On phones use swipe plus buttons. Provide accessible text for each clip and respect reduced motion. Load covers first. Use approved original video files with website rights for inline playback. Otherwise link directly to the Reel with a clear external label. Do not assume Instagram music is cleared for the website. No automated feed, fabricated engagement numbers or login needed for the homepage. Updates are manual. Verify links and obtain permission for identifiable guests.
 
-## Decision before Phase 4
-Approve or revise the photo-led direction and curved portrait feature. Brand colours, fonts and detailed layouts remain open. Later collect the official Instagram profile, three post links and any approved originals and captions.
+## Phase 3 decision
+Photo-led direction and curved portrait feature approved. Later collect the official Instagram profile, three post links and any approved originals and captions.
+
+# Phase 4 | Proposed visual identity
+
+The approved creative direction is a boutique travel editorial. Let guests recognize the same place in room photographs, event scenes and the director’s walkthrough. Use landscape greens, warm plaster and clay accents. Use the client's official logo, spelling and clear space when supplied. Keep any temporary wordmark for internal review only.
+
+## Colour roles
+| Role | Colour | Use |
+|---|---|---|
+| Ivory | `#FBF8F1` | Main background and reversed text |
+| Sand | `#F0E9DB` | Amenities, guest information and form backgrounds |
+| Ink | `#1F3029` | Primary text |
+| Forest | `#18483D` | Main enquiry button and footer |
+| Clay | `#974426` | Small editorial details and underlined links on light surfaces |
+| Slate | `#52635A` | Secondary text and input borders |
+
+Calculated solid colour contrast on ivory is 13.09 to 1 for ink, 9.74 for forest, 6.24 for clay and 6.02 for slate. Keep clay off forest. Verify each photo crop separately. If the image behind a heading is busy, move the copy to a solid panel. Use a visible two-tone focus indicator and pair feedback with text.
+
+## Typography
+| Role | English | Hindi and Marathi | Phone / large screen starting sizes |
+|---|---|---|---|
+| Primary title | Newsreader regular | Noto Serif Devanagari medium | 44 / 96 px |
+| Section title | Newsreader regular | Noto Serif Devanagari medium | 32 / 56 px |
+| Room name | Newsreader medium | Noto Serif Devanagari medium | 26 / 34 px |
+| Body | DM Sans regular | Noto Sans Devanagari regular | 16 / 18 px |
+| Buttons and labels | DM Sans medium | Noto Sans Devanagari medium | 16 / 16 px |
+
+Scale between breakpoints and wrap naturally. Use 1.55 body line height in English and 1.7 in Devanagari. Allow extra vertical space around vowel marks. Avoid forced capitals, tracking or fixed-height text containers. Check long translations and 200% zoom. Self-host only needed licensed font files.
+
+## Brand voice and visual treatment
+- Write like a host answering a guest. Use concrete details and verified facts. Sample action labels are “Enquire about a stay”, “ठहरने की जानकारी लें” and “मुक्कामाबद्दल चौकशी करा”. Review with local speakers.
+- Preserve real colour, architecture, scale and skin tones. Choose one wide landscape, eye-level room views, details of food and real celebrations. Use authentic portrait covers for Reels. Avoid excessive colour grading and repeated stock scenes.
+- Let photographs run to clean edges. Use a 4 px radius on controls, 48 px minimum touch height, 8 px spacing increments and readable line lengths. Use simple Lucide outline icons alongside labels. Primary enquiry buttons use forest with ivory text. Secondary links use a visible underline. The language switcher reads English / हिंदी / मराठी.
+- Prefer one clear action per section. WhatsApp branding belongs on the handoff. Avoid implied instant confirmation.
+
+## Before Phase 5
+Review the palette and multilingual type choices against the official logo and client photographs when available. After approval, plan the desktop and mobile wireframes for all ten sections. No visual or code changes to the deployed site in this phase.
