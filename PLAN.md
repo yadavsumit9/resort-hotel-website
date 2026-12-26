@@ -100,39 +100,45 @@ Scale between breakpoints and wrap naturally. Use 1.55 body line height in Engli
 - Let photographs run to clean edges. Use a 4 px radius on controls, 48 px minimum touch height, 8 px spacing increments and readable line lengths. Use simple Lucide outline icons alongside labels. Primary enquiry buttons use forest with ivory text. Secondary links use a visible underline. The language switcher reads English / हिंदी / मराठी.
 - Prefer one clear action per section. WhatsApp branding belongs on the handoff. Avoid implied instant confirmation.
 
-# Phase 5 | Revision 04 for review
+# Phase 5 | Revision 05 for review
 
-The single homepage now has 50 review entries in 25 chapters. IDs 01–26 carry forward from revision 03. IDs 27–50 are new review options. These are not 50 navigation items or a commitment to publish every entry.
+Keep the original arrival image and wordmark. After arrival, guide guests through ten topics using numbered dividers, headings and photographs. The pool and wedding panoramas carry their divider on the image. Topic numbers describe the guest journey. Review IDs 01–50 are unchanged for feedback.
 
-The design review PDF delivered privately contains one selection per entry and a note field per chapter. Choose Keep, Revise or Remove before freezing the scope. Photography, hosts, services, rates, hours, venue capacities and maps are illustrative. Use approved client information and rights-cleared material before launch. Reel and film panels only show poster frames.
+The private visual guide has 24 paired desktop and mobile spreads. Select a thumbnail, then mark each entry Keep, Revise or Remove. Photography, people, services, rates, hours, seating and both maps are illustrative. Verify property details, usage rights and video files before implementation. All enquiry and video screens are static concepts.
 
-| Review page | Chapter | Entries in homepage order |
+## Visual continuity
+- Put room type, price and occupancy next to its photo. Stack the same fields in the same order on phones.
+- Use a four-stop photo itinerary for day passes. Group meal hours, seasonal food and dietary requests near the restaurant.
+- Show indoor alternatives beside outdoor event options. Pair the area map with arrival options, keeping it distinct from the walking map.
+- Use short captions and labelled icons. Keep essential details including charges and booking conditions available in accessible text.
+- Carry the visit type into the shared enquiry form. Direct enquiries go to staff for manual confirmation.
+
+| Review page | Spread | Entries in homepage order |
 |---|---|---|
 | 2 | Arrival | 01 Hero & navigation · 02 Dates and guests |
-| 3 | Choose a visit | 27 Four guest shortcuts · 03 Estate introduction |
-| 4 | People and place | 28 Host welcome · 29 Walking map |
-| 5 | Two places to stay | 04 Garden Cottage · 05 Courtyard Room |
-| 6 | Costs and inclusions | 06 Room comparison · 07 Guest facilities · 30 Extra charges |
-| 7 | Comfort and families | 31 In-room features · 32 Children and extra beds |
-| 8 | Access and swimming | 33 Accessibility checks · 08 Pool hours and access |
-| 9 | Out in the orchard | 09 Cycling, fruit walks and fireside evenings |
-| 10 | Slow mornings and rainy days | 34 Yoga deck · 35 Indoor games |
-| 11 | The restaurant | 10 The Verandah · 11 Service hours and reservations |
-| 12 | The kitchen | 36 Seasonal menu · 37 Dietary requests |
-| 13 | Short visits | 38 Private dinner · 12 Day outing itinerary |
-| 14 | Passes and packages | 39 Day pass inclusions · 13 Overnight offers |
-| 15 | Weddings and celebrations | 14 Events introduction · 15 Outdoor venues and seating |
-| 16 | The event plan | 40 Wedding arrangements · 41 Indoor backup venue |
-| 17 | Groups at Aamvera | 16 Corporate retreats · 42 Sample offsite schedule |
-| 18 | Gallery and guest feedback | 17 Filtered photography · 18 Original review sources |
-| 19 | Watch the property | 43 Director’s tour · 19 Instagram Reels |
-| 20 | Explore Mulshi | 20 Nearby attractions · 44 Suggested half-day outing |
-| 21 | Seasonal guide | 21 Weather by season · 45 Packing notes |
-| 22 | Finding the estate | 22 Area map · 46 Road, rail and airport transfers |
-| 23 | Stay information | 23 Arrival and departure · 47 Changes and cancellation routes |
-| 24 | Answers and next steps | 24 Questions with expanded answer · 48 Enquiry steps |
-| 25 | Enquiries and booking options | 25 Direct WhatsApp enquiry · 49 MakeMyTrip and Goibibo |
-| 26 | Contact and footer | 50 Reception hours and channels · 26 Languages, privacy and policies |
+| 3 | Welcome & visit choices | 03 Welcome & grounds · 27 Visit shortcuts |
+| 4 | A view of the grounds | 29 Estate map · 28 Hosts |
+| 5 | Choose a stay | 04 Garden Cottage · 05 Courtyard Room · 06 Room comparison |
+| 6 | Included and extra | 31 In-room features · 07 Guest facilities · 30 Extra charges |
+| 7 | Families and access | 32 Children and extra beds · 33 Accessibility checks |
+| 8 | Pool and orchard | 08 Pool access · 09 Orchard activities |
+| 9 | Wellness and play | 34 Yoga deck · 35 Indoor games |
+| 10 | The Verandah | 10 The Verandah · 11 Service hours and reservations |
+| 11 | Seasonal and private dining | 36 Chef’s seasonal menu · 37 Dietary needs · 38 Private dinner |
+| 12 | Day visitors | 12 Day itinerary · 39 Day pass inclusions |
+| 13 | Overnight offers | 13 Stay packages |
+| 14 | Weddings and venues | 14 Events introduction · 15 Outdoor venues and seating |
+| 15 | A wedding weekend | 40 Wedding arrangements · 41 Rain plan |
+| 16 | Corporate retreats | 16 Corporate retreats · 42 Sample offsite schedule |
+| 17 | Gallery and guest reviews | 17 Filtered photography · 18 Original review sources |
+| 18 | Film and Reels | 43 Director’s film · 19 Instagram Reels |
+| 19 | A drive in the hills | 20 Local sights · 44 Half-day route |
+| 20 | Seasonal guide | 21 Weather by season · 45 Packing notes |
+| 21 | Map and transfers | 22 Area map · 46 Road, rail and airport transfers |
+| 22 | Arrivals and changes | 23 Arrival times · 47 Booking changes |
+| 23 | Answers and next steps | 24 Guest questions · 48 WhatsApp steps |
+| 24 | Plan and enquire | 25 Direct WhatsApp enquiry · 49 Partner platforms |
+| 25 | Reception and footer | 50 Reception · 26 Footer & languages |
 
 The four shortcuts lead to accommodation, day visits, dining and events. For a day visit, collect visit date and party size without requiring an overnight room. Keep sensitive access or dietary details out of analytics. The original ten groups remain a planning outline. Use this table for current review IDs.
 
