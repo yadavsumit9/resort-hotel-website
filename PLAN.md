@@ -106,12 +106,12 @@ Scale between breakpoints and wrap naturally. Use 1.55 body line height in Engli
 
 ![Desktop and phone layouts](docs/homepage-wireframes.svg)
 
-These diagrams show hierarchy and placement. They use English shorthand, generic content and media placeholders. Aligned rows allow comparison. Each device will size sections independently.
+Revision 2 shows full-colour desktop and phone concepts. Photography, property details, map and Reel covers are illustrative. The demo uses English and static controls. The revised concept keeps both stays visible on mobile, with a layered dining spread and an arched pool image. Review these decisions before implementation.
 
 ## Layout decisions
 - Wide screens use twelve columns. Show both stay types together with matching facts in the same order. Expand details in place. Avoid a listing marketplace layout.
 - Tablets use eight columns. Keep two stay columns while translated names and controls fit. Collapse navigation into a menu before it wraps. Put the enquiry shortcut in two rows when needed.
-- Phones use four columns. Keep both stay labels visible as accessible tabs. Reveal one category at a time. Keep the language selector available in the header. After the opening shortcut scrolls away, show a compact Enquire action until the form enters view. Hide it while the keyboard, viewer or menu is open.
+- Phones use four columns. Stack both accommodation photos with comparable details. Keep the language selector available in the header. After the opening shortcut scrolls away, show a compact Enquire action until the form enters view. Hide it while the keyboard, viewer or menu is open.
 - Each gallery photo opens a viewer. Each Reel opens a player when approved footage is available. Return focus to the trigger on close. Never launch a booking flow when a guest wants to watch a video. After closing, the regular Enquire action remains available.
 - Maintain logical reading order and usable controls without animation. Let labels wrap in Hindi and Marathi. Use the common language selector to retain selections and the current section.
 
@@ -122,4 +122,4 @@ These diagrams show hierarchy and placement. They use English shorthand, generic
 4. WhatsApp opens a draft addressed to the verified business number. The guest sends it manually. Never show a confirmed reservation or a successful delivery state. Keep partner links outside the form.
 
 ## Review gate
-Confirm the stay tabs, mobile enquiry action and section order. Phase 6 will specify interactions, motion timing and reduced-motion alternatives. The previous website remains retired.
+Confirm the visual direction, stacked mobile stays and section order. Phase 6 will specify interactions, motion timing and reduced-motion alternatives. The previous website remains retired.
