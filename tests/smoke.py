@@ -1,0 +1,89 @@
+"""Run with python tests/smoke.py [url]. No live message or reservation is sent."""
+from pathlib import Path
+import sys, os
+from datetime import date, timedelta
+from playwright.sync_api import sync_playwright
+url=sys.argv[1] if len(sys.argv)>1 else (Path(__file__).resolve().parents[1]/"public/index.html").as_uri()
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path=os.getenv('CHROMIUM_PATH') or None,args=['--disable-gpu'])
+ page=b.new_page(viewport={'width':1440,'height':925},reduced_motion='reduce')
+ page.set_default_timeout(7500)
+ errors=[]
+ page.on('pageerror',lambda e:errors.append(str(e)))
+ page.on('response',lambda r:errors.append((r.status,r.url)) if r.status>=400 else None)
+ page.goto(url)
+ page.evaluate('document.fonts.ready')
+ assert page.locator('section').count()==27
+ assert page.evaluate("new Set(Array.from(document.querySelectorAll('[id]'), el=>el.id)).size===document.querySelectorAll('[id]').length")
+ assert page.evaluate("""[...document.links].every(a=>!a.hash||!!document.getElementById(a.hash.slice(1)))""")
+ for code in ['en','hi','mr','en']:
+  page.evaluate("document.querySelector('.nr .lang').click()")
+  page.locator('#panel .options button').nth(['en','hi','mr'].index(code)).click()
+  assert page.locator('html').get_attribute('lang').startswith(code)
+  for w in [320,375,390,430,768,1024,1280,1440,1920]:
+   page.set_viewport_size(dict(width=w,height=900))
+   assert page.evaluate("document.body.scrollWidth<=innerWidth+1"),(code,w)
+ print('All language and viewport checks passed.')
+ page.set_viewport_size(dict(width=390,height=840))
+ page.click('nav .mob')
+ page.click('#content a[href="#activities"]')
+ page.wait_for_url('**#activities')
+ page.click('#activities a[href="#birdwatching"]')
+ page.click('#birdwatching [data-enquire]')
+ assert page.input_value('#option')=='birds'
+ page.click('#inquiry button[type="submit"]')
+ assert page.inner_text('#error')
+ page.fill('#guest','Demo guest')
+ page.check('#flex')
+ page.fill('#notes','Morning & tea <test>')
+ page.click('#inquiry button[type="submit"]')
+ assert 'Morning & tea <test>' in page.inner_text('.draft')
+ assert page.locator('.draft test').count()==0
+ assert 'wa.me/?text=' in page.locator('dialog a').get_attribute('href')
+ page.keyboard.press('Escape')
+ for target in ('dine','day','event','stay','activity'):
+  page.click('[data-type="'+target+'"]')
+  assert page.is_visible('#checkout')==(target=='stay')
+ assert page.input_value('#notes')=='Morning & tea <test>'
+ print('Navigation, review and independent enquiry drafts passed.')
+ page.set_viewport_size(dict(width=1440,height=900))
+ today=date.today()
+ checkin=(today+timedelta(days=14)).isoformat()
+ checkout=(today+timedelta(days=16)).isoformat()
+ page.fill('#arrival',checkin)
+ page.fill('#departure',checkout)
+ page.click('#party')
+ page.fill('#quick-adults','4')
+ page.fill('#quick-roomCount','2')
+ page.click('#content .button')
+ page.click('[data-enquire="stay:cottage"]')
+ assert page.input_value('#option')=='cottage'
+ assert page.input_value('#date')==checkin and page.input_value('#checkout')==checkout
+ assert page.input_value('#adults')=='4' and page.input_value('#roomCount')=='2'
+ page.fill('#checkout',checkin)
+ page.click('#inquiry button[type="submit"]')
+ assert 'Check-out' in page.inner_text('#error')
+ page.fill('#checkout',checkout)
+ page.click('#inquiry button[type="submit"]')
+ assert 'Garden Cottage' in page.inner_text('.draft')
+ page.keyboard.press('Escape')
+ print('Dates, guest count, room intent and validation passed.')
+ page.locator('#gallery button').first.click()
+ first=page.inner_text('#panel-title')
+ page.keyboard.press('ArrowRight')
+ assert page.inner_text('#panel-title')!=first
+ page.keyboard.press('Escape')
+ page.locator('#films .tour').click()
+ assert page.is_visible('#panel img')
+ page.keyboard.press('Escape')
+ page.locator('#faq summary').last.click()
+ assert page.locator('#faq details').last.get_attribute('open') is not None
+ for key in ['google','mmtListing','goibiboListing','instagram','call','terms','privacy']:
+  page.locator('[data-action="'+key+'"]').first.click()
+  assert page.is_visible('dialog')
+  page.keyboard.press('Escape')
+ page.evaluate("document.querySelectorAll('img').forEach(i=>i.loading='eager')")
+ page.wait_for_function("Array.from(document.images).every(i=>i.complete && i.naturalWidth>0)")
+ assert not errors,errors
+ print('Gallery, tour, FAQ, partner fallbacks and all images passed.')
+ b.close()

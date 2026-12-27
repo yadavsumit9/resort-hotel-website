@@ -1,6 +1,6 @@
 # Resort and hotel | Homepage and brand plan
 
-Phase 2 approved with one addition, a dedicated Instagram Reels section. Phase 3 approved. Phase 4 approved. Phase 5 wireframes are ready for review. Implementation has not begun.
+Phase 2 approved with one addition, a dedicated Instagram Reels section. Phase 3 approved. Phase 4 approved. Phase 5 revision 07 is the basis of the 27-section interactive demo. Production details are pending verification.
 
 ## Agreed scope
 One multilingual homepage for one property. Resort and hotel accommodation share the same navigation and enquiry process. Include weddings and events, direct booking-platform links and manual follow-up by staff. Support English, Hindi and Marathi. No separate detail pages, backend, admin panel, accounts, live inventory, payments or hotel operations software.
@@ -10,7 +10,7 @@ The logo returns to the beginning. Show Rooms, Services, Day pass, Dining, Activ
 
 ## Homepage content in reading order
 
-Revision 07 expands the design review from 12 sections to 27 candidates in six groups. The client can keep, revise or remove each independently before implementation. This is a single homepage. Guests can skip ahead using the header, the four visit shortcuts, the activity links and the venue links.
+Revision 07 expands the design review from 12 sections to 27 candidates in six groups. The client can keep, revise or remove each independently before launch. This is a single homepage. Guests can skip ahead using the header, the four visit shortcuts, the activity links and the venue links.
 
 ### Arrival, rooms & services
 
@@ -179,4 +179,12 @@ The review supports section jumps only. Photos, people, prices, hours, capacitie
 4. WhatsApp opens a draft addressed to the verified business number. The guest sends it manually. Never show a confirmed reservation or a successful delivery state. Keep partner links outside the form.
 
 ## Review gate
-Review the 27 candidates, remove unapproved options and update links and navigation to reflect the final selection. Confirm the visual direction and stacked mobile stays. Phase 6 will specify interactions, motion timing and reduced-motion alternatives. The previous website remains retired.
+Review the 27 candidates, remove unapproved options and update links and navigation to reflect the final selection. Confirm the visual direction and stacked mobile stays. Retain the older design materials as references.
+
+# Phase 6 | Interactive landing page
+
+- The current static build lives in public/. All 27 sections follow the Phase 5 order. The design PDF remains a historical mockup.
+- The enquiry rail follows the active section. Use the menu and shortcuts to jump directly to an activity, venue, stay or meal. Photos use a keyboard and touch viewer. The director tour and reels use sample photographs until actual media is available.
+- English, Hindi and Marathi share the same page, gallery and five enquiry types. Only the language preference is stored between visits. Validate dates in India time, preserve form drafts within a visit and present a readable summary before opening WhatsApp.
+- Until the team supplies a verified WhatsApp number, sharing opens the recipient chooser. No enquiry is automatically sent. Demo enquiries are not reservations. External review and partner actions explain missing listings.
+- Short entrance animations respect reduced motion. Release checks and configuration are documented in README.md. Supply authentic media, feedback, links, translations, contacts and policies before switching to guest use.
