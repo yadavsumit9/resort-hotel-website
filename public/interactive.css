@@ -1,6 +1,6 @@
 #panel {
   font:
-    16px/1.5 D,
+    16px/1.5 Inter,
     Dev,
     sans-serif;
   margin: auto;
@@ -35,11 +35,11 @@ html:has(dialog[open]) {
   display: grid;
   place-items: center;
   color: var(--ink);
-  background: #fffdf5;
+  background: #ffffff;
   border-radius: 50%;
   height: 42px;
   width: 42px;
-  font: 28px D;
+  font: 28px Inter;
 }
 #panel h2 {
   font-size: clamp(31px, 3vw, 46px);
@@ -75,7 +75,7 @@ html:has(dialog[open]) {
 }
 #panel .caption,
 .modal .eyebrow {
-  color: var(--copper);
+  color: var(--accent);
   font-weight: bold;
   font-size: 12px;
   letter-spacing: 1.5px;
@@ -87,11 +87,11 @@ html:has(dialog[open]) {
 }
 #panel .draft {
   padding: 18px;
-  background: #f2ecde;
+  background: #f1f6fd;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
   font:
-    15px/1.55 D,
+    15px/1.55 Inter,
     Dev;
 }
 #panel .options > * {
@@ -155,7 +155,7 @@ html:has(dialog[open]) {
   min-height: 42px;
 }
 .media small {
-  color: #f7e1bd;
+  color: #c6e3ff;
   font-size: 13px;
   white-space: nowrap;
 }
@@ -185,9 +185,9 @@ html:has(dialog[open]) {
   display: none;
 }
 #panel.menu h3 {
-  font: 21px var(--serif);
+  font: 21px var(--display);
   margin-bottom: 6px;
-  color: var(--copper);
+  color: var(--accent);
 }
 #panel.menu a {
   display: block;
@@ -213,28 +213,25 @@ html:has(dialog[open]) {
   .button:hover,
   .outline:hover,
   .form .button:hover {
-    background: #865237;
+    background: #083e88;
     color: #fff;
   }
   .link:hover,
   .options a:hover,
   .legal button:hover,
   .footgroups a:hover {
-    color: var(--copper);
+    color: var(--accent);
   }
   .mosaic button:hover img,
   .reelshots button:hover img {
     transform: scale(1.055);
-  }
-  .paths a:hover > svg {
-    transform: translate(2px, -2px);
   }
   .pager button:hover {
     background: #fff3;
   }
   .ftypes button[aria-pressed="false"]:hover,
   .switch-head a:not([aria-current]):hover {
-    background: #d5e3d9;
+    background: #e2efff;
     color: var(--ink);
   }
 }
@@ -274,14 +271,13 @@ html:not([lang^="en"])
     h3,
     summary,
     .tag,
-    .paths span,
     .timeline > div div,
     .meals > div span,
     .tourtitle
   ) {
   letter-spacing: 0;
   line-height: 1.3;
-  font-family: Dev, D;
+  font-family: Dev, Inter;
 }
 html:not([lang^="en"]) .hero h1 {
   font-size: clamp(44px, 6vw, 102px);
@@ -300,18 +296,12 @@ html:not([lang^="en"]) .locator {
 html:not([lang^="en"]) .smallhead {
   font-size: 19px;
 }
-html:not([lang^="en"]) .dates select {
-  max-width: 135px;
-}
 html:not([lang^="en"]) .brand span {
   letter-spacing: 0.04em;
   font-size: 11px;
 }
 html:not([lang^="en"]) .ftypes button {
   font-size: 13px;
-}
-html:not([lang^="en"]) .paths span {
-  font-size: clamp(18px, 1.7vw, 31px);
 }
 @media (max-width: 1220px) {
   #mast {
@@ -322,23 +312,6 @@ html:not([lang^="en"]) .paths span {
   }
   .nr {
     gap: 22px;
-  }
-  .dates {
-    padding: 21px;
-    gap: 14px;
-    min-height: 100px;
-    margin-top: -50px;
-  }
-  .dates label > svg:first-child,
-  .partywrap > svg {
-    display: none;
-  }
-  .dates .button {
-    padding: 15px 17px;
-    gap: 8px;
-  }
-  .visitpick {
-    gap: 6px !important;
   }
   .service .row {
     gap: 12px;
@@ -358,13 +331,6 @@ html:not([lang^="en"]) .paths span {
   .twilight .split {
     grid-template-columns: 1.15fr 1fr;
   }
-  .paths {
-    gap: 12px;
-  }
-  .paths a {
-    min-height: 226px;
-    aspect-ratio: auto;
-  }
   .occasioncopy {
     gap: 22px;
   }
@@ -380,9 +346,6 @@ html:not([lang^="en"]) .paths span {
   .bookingalt {
     justify-content: flex-start;
   }
-  .dates .button {
-    white-space: normal;
-  }
   .timeline > div {
     grid-template-columns: 1fr 2fr;
   }
@@ -397,56 +360,12 @@ html:not([lang^="en"]) .paths span {
   .hero-frames img {
     object-position: 60% center;
   }
-  .dates {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 18px;
-    padding: 20px 25px;
-    margin-top: -84px;
-  }
-  .dates .visitpick {
-    grid-row: 1;
-    grid-column: span 2;
-  }
-  .dates .visitpick > svg:first-child {
-    display: block;
-  }
-  .dates #quick-go {
-    grid-row: 1;
-    grid-column: 3;
-    justify-self: stretch;
-  }
-  .dates label:nth-child(2) {
-    border: none;
-    padding-left: 0;
-  }
-  .dates.other {
-    grid-template-columns: 1fr 1fr;
-  }
-  .dates.other .visitpick {
-    grid-column: auto;
-  }
-  .dates.other #quick-go {
-    grid-column: 2;
-  }
   .pager {
     bottom: 120px;
-  }
-  .dates label:not(.visitpick),
-  .partywrap {
-    padding-bottom: 0;
   }
   .welcome > div {
     grid-template-columns: 1fr 1fr;
     gap: 18px 4vw;
-  }
-  .paths {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .paths a {
-    min-height: 216px;
-    width: 100%;
-    aspect-ratio: 1.6;
   }
   .packs,
   .services,
@@ -455,9 +374,6 @@ html:not([lang^="en"]) .paths span {
   }
   .services .row {
     gap: 14px;
-  }
-  .roomfacts .price {
-    width: 100%;
   }
   .center {
     display: block;
@@ -680,76 +596,6 @@ html:not([lang^="en"]) .paths span {
   .pager em {
     width: 36px;
   }
-  .dates,
-  .dates.other {
-    margin-top: -96px;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0;
-    padding: 6px 17px 16px;
-  }
-  .dates label,
-  .dates .visitpick,
-  .dates #quick-go,
-  .dates.other #quick-go,
-  .dates .partywrap {
-    grid-column: auto;
-    grid-row: auto;
-  }
-  .dates .partywrap {
-    grid-column: 2;
-    grid-row: 1;
-  }
-  .dates .visitpick {
-    grid-column: 1;
-    grid-row: 1;
-  }
-  .dates label,
-  .dates label:not(.visitpick),
-  .dates .partywrap {
-    padding: 13px 4px;
-    border: 0;
-    gap: 4px;
-  }
-  .dates label:first-child,
-  .dates .partywrap {
-    border-bottom: var(--line);
-  }
-  .dates strong,
-  .dates select,
-  #party {
-    font-size: 14px;
-    line-height: 1.35;
-  }
-  .dates em {
-    font-size: 11px;
-    margin-bottom: 3px;
-  }
-  .dates .partywrap,
-  .dates label:nth-child(3) {
-    padding-left: 12px;
-  }
-  .dates label > svg:last-child,
-  .partywrap > svg {
-    display: block;
-    width: 13px;
-  }
-  .dates .visitpick > svg:first-child {
-    display: none;
-  }
-  .dates .visitpick span {
-    min-width: 0;
-  }
-  .dates #quick-go,
-  .dates.other #quick-go {
-    grid-column: 1/-1;
-  }
-  .dates .button {
-    min-height: 48px;
-    padding: 11px;
-  }
-  .dates.other label:nth-child(2) {
-    grid-column: span 2;
-  }
   .welcomeWrap {
     padding-top: 75px;
   }
@@ -782,29 +628,6 @@ html:not([lang^="en"]) .paths span {
   .welcome .duo {
     gap: 18px;
   }
-  .paths {
-    gap: 10px;
-    margin-top: 26px;
-  }
-  .paths a {
-    aspect-ratio: 0.92;
-    min-height: 180px;
-    padding: 14px;
-  }
-  .paths a > svg {
-    width: 30px;
-    height: 30px;
-    right: 12px;
-    top: 12px;
-    padding: 6px;
-  }
-  .paths span {
-    font-size: 23px;
-  }
-  .paths small {
-    font-size: 12px;
-    line-height: 1.35;
-  }
   .rooms,
   .pair,
   .packs,
@@ -823,24 +646,12 @@ html:not([lang^="en"]) .paths span {
     gap: 13px;
     font-size: 14px;
   }
-  .price {
-    margin-left: auto;
-  }
-  .roomfacts .price {
-    width: auto;
-  }
-  .price b {
-    font-size: 20px;
-  }
   .rooms article > p {
     margin-top: 5px;
   }
   .roomfacts svg {
     width: 16px;
     height: 16px;
-  }
-  .fine {
-    text-align: start;
   }
   .perks {
     padding-top: 32px;
@@ -1227,17 +1038,6 @@ html:not([lang^="en"]) .paths span {
   .heroactions .button {
     padding: 11px 13px;
   }
-  .dates strong,
-  .dates select,
-  #party {
-    font-size: 13px;
-  }
-  .dates {
-    padding-inline: 12px;
-  }
-  .roomfacts .price {
-    width: 100%;
-  }
   .ftypes {
     grid-template-columns: repeat(3, 1fr);
   }
@@ -1249,14 +1049,8 @@ html:not([lang^="en"]) .paths span {
   .field select {
     padding: 8px 6px;
   }
-  .paths span {
-    font-size: 21px;
-  }
   .footgroups {
     flex-wrap: wrap;
-  }
-  .paths a {
-    padding: 11px;
   }
   .form {
     padding: 22px 14px;
@@ -1291,31 +1085,6 @@ html:not([lang^="en"]) .paths span {
     flex-direction: row;
     justify-content: center;
   }
-  .paths a {
-    min-height: clamp(173px, 46vw, 236px);
-    aspect-ratio: auto;
-  }
-  .dates .partywrap > svg:first-child {
-    display: none;
-  }
-  .dates .visitpick > svg:last-child {
-    pointer-events: none;
-  }
-  .dates .visitpick > span {
-    width: 100%;
-  }
-  .dates .visitpick > span select {
-    padding-right: 17px;
-    max-width: none;
-  }
-  .dates .visitpick > svg:last-child {
-    position: absolute;
-    right: 4px;
-    bottom: 18px;
-  }
-  .dates em {
-    font-size: 12px;
-  }
   .trailsNav a,
   .occasionlinks a {
     text-align: center;
@@ -1326,9 +1095,6 @@ html:not([lang^="en"]) .paths span {
   .pager button {
     height: 40px;
     width: 40px;
-  }
-  .paths a:after {
-    background: linear-gradient(transparent 18%, #051d17e8);
   }
   .switcher .chapter {
     scroll-margin-top: 148px;
@@ -1353,14 +1119,5 @@ html:not([lang^="en"]) .paths span {
   }
   .fields:has(> #leave) #leave {
     margin-top: 4px;
-  }
-  .dates .partywrap {
-    padding-left: 5px;
-  }
-  .dates .partywrap svg {
-    display: none;
-  }
-  .dates .partywrap svg:last-child {
-    display: none;
   }
 }

@@ -1,3 +1,4 @@
+// English keys map to Hindi and Marathi.
 window.localized = {
   "Skip to rooms": ["कमरे देखें", "खोल्या पाहा"],
   "RESORT & HOTEL": ["रिसॉर्ट और होटल", "रिसॉर्ट व हॉटेल"],
@@ -9,7 +10,6 @@ window.localized = {
   Events: ["समारोह", "समारंभ"],
   Gallery: ["तस्वीरें", "छायाचित्रे"],
   Location: ["स्थान", "ठिकाण"],
-  "Booking enquiry": ["बुकिंग की जानकारी", "बुकिंग चौकशी"],
   "Demo property": ["डेमो रिसॉर्ट", "नमुना रिसॉर्ट"],
   "Mulshi, Maharashtra": ["मुलशी, महाराष्ट्र", "मुळशी, महाराष्ट्र"],
   "Resort & Hotel in the Sahyadri Hills": [
@@ -43,7 +43,6 @@ window.localized = {
   "2 guests": ["2 मेहमान", "2 पाहुणे"],
   "King bed": ["किंग बेड", "किंग बेड"],
   From: ["शुरुआत", "सुरुवात"],
-  "/ night": ["/ रात", "/ रात्र"],
   "Courtyard Room": ["कोर्टयार्ड रूम", "कोर्टयार्ड रूम"],
   "A short walk to the pool and breakfast verandah.": [
     "पूल और नाश्ते के बरामदे के पास।",
@@ -54,28 +53,15 @@ window.localized = {
   "Check-out": ["प्रस्थान", "प्रस्थान"],
   "Guests & rooms": ["मेहमान व कमरे", "पाहुणे व खोल्या"],
   "Ask about dates": ["तारीख पूछें", "तारखा विचारा"],
-  "Rates are for two adults before taxes. Our team confirms availability and the final price.":
-    [
-      "दो वयस्कों का किराया, कर अलग। उपलब्धता और अंतिम दर हमारी टीम बताएगी।",
-      "दोन प्रौढांसाठी दर, कर वेगळे. उपलब्धता व अंतिम किंमत आमची टीम कळवेल.",
-    ],
   Breakfast: ["नाश्ता", "नाश्ता"],
   "Pool access": ["पूल का उपयोग", "पूलचा वापर"],
   "Air conditioning": ["वातानुकूलन", "वातानुकूलन"],
   "Hot shower": ["गर्म पानी", "गरम पाणी"],
   Parking: ["पार्किंग", "पार्किंग"],
-  "Charged separately": ["अतिरिक्त शुल्क", "अतिरिक्त शुल्क"],
-  "Extra beds, additional meals and transfers. Share children’s ages for a family quote.":
-    [
-      "अतिरिक्त बिस्तर, अन्य भोजन और गाड़ी। पारिवारिक दर के लिए बच्चों की उम्र बताएँ।",
-      "जादा बेड, अतिरिक्त जेवण आणि प्रवास. कुटुंबाचे दर जाणून घेण्यासाठी मुलांचे वय सांगा.",
-    ],
   "Step-free access & extra beds": [
     "बिना सीढ़ी का रास्ता व बिस्तर",
     "पायऱ्यांशिवाय प्रवेश व जादा बेड",
   ],
-  "Overnight packages": ["ठहरने के पैकेज", "मुक्कामाची पॅकेज"],
-  "Request package rates": ["पैकेज के दर पूछें", "पॅकेजचे दर विचारा"],
   "Couples’ stay": ["दो लोगों के लिए", "दोघांसाठी"],
   "2 nights · Cottage & dinner": [
     "2 रातें · कॉटेज और भोजन",
@@ -86,13 +72,11 @@ window.localized = {
     "2 रातें · कमरे और नाश्ता",
     "2 रात्री · खोल्या व नाश्ता",
   ],
-  "Monsoon offer": ["मानसून ऑफर", "पावसाळी ऑफर"],
   "Seasonal · Lunch & tea": ["मौसमी · भोजन और चाय", "हंगामी · जेवण व चहा"],
   "Before and during your stay": [
     "आने से पहले और ठहरने पर",
     "येण्यापूर्वी व मुक्कामात",
   ],
-  "Contact reception": ["रिसेप्शन से संपर्क करें", "स्वागत कक्षाशी संपर्क"],
   Reception: ["रिसेप्शन", "स्वागत कक्ष"],
   "Check-in, directions and local tips.": [
     "आगमन, दिशा और स्थानीय सुझाव।",
@@ -109,10 +93,6 @@ window.localized = {
     "लवकर येणार असल्यास जागा विचारा.",
   ],
   "Pickups & transfers": ["आने-जाने की गाड़ी", "ने-आण"],
-  "Request a taxi quote in advance.": [
-    "टैक्सी का किराया पहले पूछें।",
-    "टॅक्सीचे भाडे आधी विचारा.",
-  ],
   "Meal requests": ["भोजन की पसंद", "जेवणाची पसंती"],
   "Ask the kitchen about your needs.": [
     "रसोई में अपनी ज़रूरत बताएँ।",
@@ -123,11 +103,6 @@ window.localized = {
     "बिना सीढ़ी के रास्ते की पुष्टि करें।",
     "पायऱ्यांविना मार्गाची खात्री करा.",
   ],
-  "Breakfast, parking and Wi-Fi are included with overnight stays. Ask about costs for other services.":
-    [
-      "ठहरने में नाश्ता, पार्किंग और वाई-फाई शामिल हैं। अन्य सेवाओं का शुल्क पूछें।",
-      "मुक्कामात नाश्ता, पार्किंग व वाय-फाय समाविष्ट आहेत. इतर सेवांचे दर विचारा.",
-    ],
   "View room inclusions": ["शामिल सुविधाएँ देखें", "समाविष्ट सुविधा"],
   "Day visits": ["दिन की सैर", "एक दिवसाची सहल"],
   "Visit from 10 am to 5 pm without booking a room. The pass includes tea, pool access, lunch and an orchard walk.":
@@ -143,10 +118,6 @@ window.localized = {
   "Thali lunch": ["थाली", "थाळी"],
   "4 pm": ["शाम 4", "दुपारी 4"],
   "Orchard walk": ["बाग की सैर", "बागेत फेरफटका"],
-  "Rooms and transfers cost extra. Ask about your date before travelling.": [
-    "कमरे और गाड़ी का अलग शुल्क है। आने से पहले तारीख की पुष्टि करें।",
-    "खोली व प्रवासाचे शुल्क वेगळे. येण्यापूर्वी तारीख निश्चित करा.",
-  ],
   "Request a day pass": ["डे पास पूछें", "डे पासची चौकशी"],
   "The Verandah restaurant": ["द वरांडा रेस्तराँ", "द व्हरांडा उपाहारगृह"],
   "Join us for a Maharashtrian thali or ask the kitchen about seasonal specials. Visitors can request a table without a room.":
@@ -177,11 +148,6 @@ window.localized = {
   ],
   "Ask about a private dinner": ["निजी डिनर की जानकारी", "खासगी जेवणाची चौकशी"],
   "Things to do": ["यहाँ क्या करें", "काय कराल"],
-  "The pool is open from 7 am to 7 pm. Room rates include pool access. Day visitors can swim from 10 am to 5 pm with a pass.":
-    [
-      "पूल सुबह 7 से शाम 7 तक खुला है। कमरों में प्रवेश शामिल है। डे पास पर सुबह 10 से शाम 5 तक तैरें।",
-      "पूल सकाळी 7 ते संध्याकाळी 7 खुला आहे. खोलीच्या दरात प्रवेश समाविष्ट आहे. डे पाससाठी सकाळी 10 ते संध्याकाळी 5.",
-    ],
   "Sunrise yoga": ["सुबह का योग", "सूर्योदयाचा योग"],
   "Ask about a guided session.": [
     "प्रशिक्षक के बारे में पूछें।",
@@ -221,11 +187,6 @@ window.localized = {
   "See the grounds": ["परिसर देखें", "परिसर पाहा"],
   "Beyond the estate · Guided": ["बाहर · गाइड सहित", "बाहेर · मार्गदर्शकासह"],
   "Sahyadri ridge trek": ["सह्याद्रि ट्रेक", "सह्याद्री ट्रेक"],
-  "Check trail conditions, guide fees, duration and the meeting point before you set out.":
-    [
-      "निकलने से पहले रास्ता, शुल्क, अवधि और मिलने की जगह जाँचें।",
-      "निघण्याआधी वाट, शुल्क, वेळ आणि भेटण्याचे ठिकाण तपासा.",
-    ],
   "Request a guided trek": ["ट्रेक के लिए पूछें", "ट्रेकची चौकशी"],
   "Wildlife in the orchard": ["बाग में वन्यजीवन", "बागेतील वन्यजीव"],
   "Listen for bird calls along the orchard edge just after sunrise. Bring binoculars if you have them. Sightings vary with the season.":
@@ -251,10 +212,6 @@ window.localized = {
       "झाडाखाली मित्रांसोबत चहा घ्या. हवामान व स्थानिक नियम तपासून शेकोटीची खात्री दिली जाईल.",
     ],
   "Before you visit": ["आने से पहले", "येण्यापूर्वी"],
-  "Ask about timing, group size and fees": [
-    "समय, समूह और शुल्क पूछें",
-    "वेळ, गट व शुल्क विचारा",
-  ],
   "If it rains": ["बारिश में", "पावसात"],
   "Tea and carrom on the verandah": [
     "बरामदे में चाय और कैरम",
@@ -284,10 +241,6 @@ window.localized = {
   "Ask your host for a spot with a clear view of the valley.": [
     "घाटी देखने की अच्छी जगह पूछें।",
     "दरी दिसणारे ठिकाण विचारा.",
-  ],
-  "Travelling without a car? Ask reception for a driver and a return fare.": [
-    "गाड़ी नहीं है? रिसेप्शन पर ड्राइवर और किराया पूछें।",
-    "गाडी नाही? स्वागत कक्षात चालक व भाड्याची चौकशी करा.",
   ],
   "Plan an outing": ["सैर की योजना", "सहलीचे नियोजन"],
   "Explore Mulshi": ["मुलशी की सैर", "मुळशीची सफर"],
@@ -331,7 +284,6 @@ window.localized = {
     "जन्मदिन, सालगिरह या मिलन के लिए भोजन चुनें।",
     "वाढदिवस, लग्नाचा वाढदिवस किंवा स्नेहमेळाव्यासाठी जेवण ठरवा.",
   ],
-  "Request an event quote": ["आयोजन का खर्च पूछें", "कार्यक्रमाचे दर विचारा"],
   "Open-air venues": ["खुली जगहें", "खुल्या जागा"],
   "Choose a setting by guest count, time of day and seating plan.": [
     "मेहमानों की संख्या, समय और बैठक के अनुसार जगह चुनें।",
@@ -385,10 +337,6 @@ window.localized = {
     "तारीख, टीम व जागा",
   ],
   "We’ll confirm": ["पुष्टि करेंगे", "आम्ही कळवू"],
-  "Location access, timings and charges": [
-    "प्रवेश, समय और शुल्क",
-    "प्रवेश, वेळ व शुल्क",
-  ],
   "Enquire about a shoot": ["शूट की जानकारी", "शूटची चौकशी"],
   "Group visits": ["सामूहिक सैर", "गट सहल"],
   "Bring the team for the day or stay overnight. Share your headcount and ask about seating, presentation equipment, meals and transfers.":
@@ -458,10 +406,6 @@ window.localized = {
       "पौड रस्त्याने मुळशीकडे या. निघण्याआधी प्रवेशद्वाराचे ठिकाण मागवा.",
     ],
   "Arriving by train": ["रेल से आगमन", "रेल्वेने आगमन"],
-  "Share your Pune Junction arrival time for a taxi quote.": [
-    "टैक्सी किराए के लिए पुणे आने का समय बताएँ।",
-    "टॅक्सी भाड्यासाठी पुणे स्थानकावरील आगमनाची वेळ सांगा.",
-  ],
   "Flying into Pune": ["पुणे हवाई अड्डा", "पुणे विमानतळ"],
   "Request a transfer from Pune Airport for your group.": [
     "हवाई अड्डे से गाड़ी की व्यवस्था पूछें।",
@@ -481,11 +425,6 @@ window.localized = {
       "दुपारी 2 पासून आगमन व सकाळी 11 पर्यंत प्रस्थान. वेळ बदलायची असल्यास स्वागत कक्षात विचारा.",
     ],
   "Can we bring children?": ["बच्चे साथ आ सकते हैं?", "मुले आणता येतात का?"],
-  "Yes. Share their ages so we can confirm extra beds, occupancy and meal charges.":
-    [
-      "हाँ। अतिरिक्त बिस्तर और भोजन का खर्च जानने के लिए उम्र बताएँ।",
-      "हो. जादा बेड व जेवणाचे शुल्क जाणून घेण्यासाठी मुलांचे वय सांगा.",
-    ],
   "Can I request step-free access?": [
     "बिना सीढ़ी का रास्ता है?",
     "पायऱ्यांशिवाय प्रवेश आहे का?",
@@ -556,10 +495,6 @@ window.localized = {
     "यह केवल पूछताछ है। पुष्टि की प्रतीक्षा करें।",
     "ही फक्त चौकशी आहे. पुष्टीची वाट पाहा.",
   ],
-  "Book on MakeMyTrip or Goibibo": [
-    "MakeMyTrip या Goibibo पर बुक करें",
-    "MakeMyTrip किंवा Goibibo वर बुक करा",
-  ],
   "Contact & directions": ["संपर्क और रास्ता", "संपर्क व मार्ग"],
   "Mulshi, Maharashtra · Reception open from 8 am to 9 pm": [
     "मुलशी, महाराष्ट्र · सुबह 8 से रात 9",
@@ -578,10 +513,6 @@ window.localized = {
     "सह्याद्रीतील निवास",
   ],
   "Rooms & cottages": ["कमरे और कॉटेज", "खोल्या व कॉटेज"],
-  "What both rates include": [
-    "किराए में शामिल सुविधाएँ",
-    "दरात समाविष्ट सुविधा",
-  ],
   "Guest services": ["अतिथि सेवाएँ", "पाहुण्यांसाठी सेवा"],
   "Resort day pass": ["रिसॉर्ट डे पास", "रिसॉर्ट डे पास"],
   "Dining & meal times": ["भोजन और समय", "जेवणाच्या वेळा"],
@@ -677,10 +608,6 @@ window.localized = {
   Visit: ["यात्रा", "भेट"],
   "Visit date": ["यात्रा की तारीख", "भेटीची तारीख"],
   Requests: ["अनुरोध", "विनंत्या"],
-  "Please confirm availability and the total price.": [
-    "उपलब्धता और कुल कीमत की पुष्टि करें।",
-    "उपलब्धता व एकूण किंमत कळवा.",
-  ],
   "Review your enquiry": ["अपना संदेश देखें", "तुमची चौकशी पाहा"],
   "Send the message in WhatsApp. Our team will reply.": [
     "व्हाट्सऐप पर भेजें। हमारी टीम जवाब देगी।",
@@ -702,24 +629,12 @@ window.localized = {
       "संपर्क या लिस्टिंग की पुष्टि बाकी है। आप डेमो देख सकते हैं।",
       "संपर्क किंवा नोंदीची पुष्टी बाकी आहे. तुम्ही नमुना पाहू शकता.",
     ],
-  "This is a design preview. Photos, services, prices and locations are illustrative. No reservations or payments are accepted.":
-    [
-      "यह डेमो है। तस्वीरें, सेवाएँ, स्थान और दरें उदाहरण हैं। बुकिंग या भुगतान नहीं होता।",
-      "हा नमुना आहे. फोटो, सेवा, ठिकाणे व दर उदाहरणे आहेत. बुकिंग किंवा पैसे स्वीकारले जात नाहीत.",
-    ],
   "Explore rooms": ["कमरे देखें", "खोल्या पाहा"],
   "The form stays in this browser tab. We remember only your language on this device. A message is shared with WhatsApp only when you choose to open it. External sites have their own policies.":
     [
       "फ़ॉर्म इसी टैब में रहता है। केवल भाषा याद रखी जाती है। व्हाट्सऐप खोलने पर ही संदेश वहाँ जाता है। बाहरी साइटों की अलग नीतियाँ हैं।",
       "फॉर्म या टॅबमध्ये राहतो. फक्त भाषा लक्षात ठेवली जाते. व्हॉट्सॲप उघडल्यावरच संदेश तिथे जातो. बाहेरील साइटच्या अटी वेगळ्या आहेत.",
     ],
-  "Requests are subject to availability. Confirm dates, total charges and cancellation terms with the property. For a partner booking, check your original itinerary.":
-    [
-      "उपलब्धता, कुल शुल्क और रद्द करने की शर्तें पहले जाँचें। साझेदार साइट से बुकिंग की है तो वहाँ की जानकारी देखें।",
-      "उपलब्धता, एकूण शुल्क व रद्द करण्याच्या अटी आधी तपासा. भागीदार साइटवर बुक केले असल्यास तिथली माहिती पाहा.",
-    ],
-};
-Object.assign(window.localized, {
   Lake: ["झील", "तलाव"],
   Entry: ["प्रवेश", "प्रवेश"],
   Orchard: ["बाग", "आमराई"],
@@ -730,9 +645,6 @@ Object.assign(window.localized, {
   "7.30 – 10.30 am": ["सुबह 7.30 – 10.30", "सकाळी 7.30 – 10.30"],
   "12.30 – 3 pm": ["दोपहर 12.30 – 3", "दुपारी 12.30 – 3"],
   "7 – 10 pm": ["शाम 7 – 10", "सायंकाळी 7 – 10"],
-});
-
-Object.assign(window.localized, {
   Stays: ["ठहरें", "मुक्काम"],
   Experiences: ["अनुभव", "अनुभव"],
   "A retreat above": ["मुलशी झील के किनारे", "मुळशी तलावाकाठी"],
@@ -751,7 +663,6 @@ Object.assign(window.localized, {
       "होटल या कॉटेज में ठहरें, एक दिन घूमें, खाने की मेज़ बुक करें या अपनों के साथ जश्न मनाएँ।",
       "हॉटेल किंवा कॉटेजमध्ये राहा, एक दिवस फिरायला या, जेवणासाठी टेबल राखून ठेवा किंवा सोहळा साजरा करा.",
     ],
-  "Rooms from ₹4,200": ["कमरे ₹4,200 से", "खोल्या ₹4,200 पासून"],
   "Pool, lunch & orchard walk": [
     "पूल, दोपहर का भोजन और बाग की सैर",
     "पूल, दुपारचे जेवण आणि बागेत फेरफटका",
@@ -764,15 +675,7 @@ Object.assign(window.localized, {
       "दोन्ही पर्यायांमध्ये नाश्ता आणि एकाच पूल, रेस्टॉरंट व बागेत प्रवेश समाविष्ट आहे.",
     ],
   "Resort cottage": ["रिसॉर्ट कॉटेज", "रिसॉर्ट कॉटेज"],
-  "A king bed and a private sit-out facing the mango trees.": [
-    "किंग बेड और आम के पेड़ों के सामने निजी बरामदा।",
-    "किंग बेड आणि आंब्याच्या झाडांसमोर खास व्हरांडा.",
-  ],
   "Hotel room": ["होटल का कमरा", "हॉटेलची खोली"],
-  "A queen bed, a courtyard view and a short walk to breakfast.": [
-    "क्वीन बेड, आँगन का नज़ारा और पास ही नाश्ते की जगह।",
-    "क्वीन बेड, अंगणाचे दृश्य आणि जवळच नाश्त्याची सोय.",
-  ],
   "Room essentials": ["कमरे की सुविधाएँ", "खोलीतील सोयी"],
   "Wi-Fi": ["वाई-फ़ाई", "वाय-फाय"],
   "During your visit": ["आपके प्रवास के दौरान", "तुमच्या मुक्कामात"],
@@ -802,18 +705,8 @@ Object.assign(window.localized, {
       "हमारी Google Business Profile पर मेहमानों की राय और तस्वीरें देखें।",
       "आमच्या Google Business Profile वर पाहुण्यांचे अभिप्राय आणि फोटो पाहा.",
     ],
-  "Compare meal plans, room rates and cancellation terms on each travel site.":
-    [
-      "हर साइट पर भोजन के विकल्प, कमरे के दाम और रद्द करने की शर्तें जाँचें।",
-      "प्रत्येक साइटवरील जेवणाचे पर्याय, खोल्यांचे दर व रद्द करण्याच्या अटी तपासा.",
-    ],
   "Travel & arrival": ["यात्रा और आगमन", "प्रवास आणि आगमन"],
   "Direct enquiries": ["सीधे पूछें", "थेट चौकशी"],
-  "Ask about a room, a day pass, a meal, an activity or a venue. Our team confirms availability and pricing after you send your enquiry.":
-    [
-      "कमरे, डे पास, भोजन, गतिविधि या समारोह स्थल के बारे में पूछें। आपका संदेश मिलने पर हमारी टीम उपलब्धता और दाम की पुष्टि करेगी।",
-      "खोली, डे पास, जेवण, उपक्रम किंवा कार्यक्रमाच्या जागेबद्दल विचारा. संदेश मिळाल्यावर आमची टीम उपलब्धता आणि दर कळवेल.",
-    ],
   "Preferred time (optional)": [
     "पसंदीदा समय (वैकल्पिक)",
     "सोयीची वेळ (ऐच्छिक)",
@@ -825,10 +718,6 @@ Object.assign(window.localized, {
       "रास्ते, पहुँच की सुविधाओं, पिकअप या मौजूदा बुकिंग के बारे में पूछने के लिए तारीख चुनना ज़रूरी नहीं है।",
       "रस्ता, सुलभ प्रवेश, ने-आण किंवा आधी केलेल्या बुकिंगबद्दल विचारताना तारीख निवडणे आवश्यक नाही.",
     ],
-  "Need a room or venue quote?": [
-    "कमरे या समारोह स्थल के दाम जानना चाहते हैं?",
-    "खोलीचे किंवा कार्यक्रमाच्या जागेचे दर हवे आहेत?",
-  ],
   "Send a question": ["सवाल पूछें", "प्रश्न विचारा"],
   Topic: ["विषय", "विषय"],
   "General question": ["सामान्य सवाल", "सामान्य प्रश्न"],
@@ -846,10 +735,6 @@ Object.assign(window.localized, {
   "One resort, four ways to visit.": [
     "एक रिसॉर्ट, चार तरह के अनुभव।",
     "एक रिसॉर्ट, चार अनुभव.",
-  ],
-  "Included in both stays": [
-    "दोनों में शामिल सुविधाएँ",
-    "दोन्हींमध्ये समाविष्ट सोयी",
   ],
   "Day trips from Mulshi": ["मुलशी के आसपास", "मुळशी परिसरात भटकंती"],
   "Weddings & events": ["शादी और समारोह", "लग्न आणि समारंभ"],
@@ -876,14 +761,10 @@ Object.assign(window.localized, {
     "कृपया तुमचा प्रश्न लिहा.",
   ],
   "Review your question": ["अपना सवाल जाँचें", "तुमचा प्रश्न तपासा"],
-});
-
-window.localized["Choose a valid time or leave it blank."] = [
-  "सही समय चुनें या खाली छोड़ दें।",
-  "योग्य वेळ निवडा किंवा रिकामे ठेवा.",
-];
-
-Object.assign(window.localized, {
+  "Choose a valid time or leave it blank.": [
+    "सही समय चुनें या खाली छोड़ दें।",
+    "योग्य वेळ निवडा किंवा रिकामे ठेवा.",
+  ],
   "Among the mango trees, above Mulshi Lake.": [
     "मुलशी झील के ऊपर, आम के पेड़ों के बीच।",
     "मुळशी तलावाजवळच्या आमराईत.",
@@ -892,11 +773,6 @@ Object.assign(window.localized, {
     [
       "गार्डन कॉटेज या आँगन वाले कमरे में ठहरें। छाँव भरे रास्ते से पूल तक टहलें या बस दोपहर के खाने के लिए बरामदे में आएँ।",
       "गार्डन कॉटेज किंवा अंगणासमोरच्या खोलीत राहा. सावलीतल्या वाटेने पूलपर्यंत फिरायला जा किंवा फक्त दुपारच्या जेवणासाठी व्हरांड्यात या.",
-    ],
-  "Breakfast comes with every stay. Both rooms are a short walk from the pool, the restaurant and the orchard.":
-    [
-      "दोनों कमरों के किराए में नाश्ता शामिल है। पूल, रेस्तराँ और आम का बाग पास ही हैं।",
-      "दोन्ही खोल्यांच्या दरात नाश्ता समाविष्ट आहे. पूल, रेस्टॉरंट व आमराई अगदी जवळ आहेत.",
     ],
   Menu: ["मेन्यू", "मेनू"],
   "A day at the resort": ["रिसॉर्ट में एक दिन", "रिसॉर्टमध्ये एक दिवस"],
@@ -909,14 +785,6 @@ Object.assign(window.localized, {
     "तस्वीरों में कॉटेज से झील तक की सैर करें।",
     "कॉटेजपासून तलावापर्यंतचा फेरफटका फोटोंमधून अनुभवा.",
   ],
-  "Tell us when you’d like to come and who’s coming with you. We’ll check availability and reply with a quote.":
-    [
-      "आने की तारीख और मेहमानों की संख्या बताएँ। हम उपलब्धता जाँचकर आपको कीमत बताएँगे।",
-      "येण्याची तारीख आणि पाहुण्यांची संख्या कळवा. उपलब्धता तपासून आम्ही दर कळवू.",
-    ],
-});
-
-Object.assign(window.localized, {
   "Enlarge map": ["नक्शा बड़ा करें", "नकाशा मोठा करा"],
   "The Instagram profile is pending. Explore our photo tour in the meantime.": [
     "Instagram प्रोफ़ाइल जल्द जोड़ी जाएगी। अभी तस्वीरों में रिसॉर्ट देखें।",
@@ -935,4 +803,141 @@ Object.assign(window.localized, {
     "इस बुकिंग साइट का लिंक अभी उपलब्ध नहीं है। आप सीधे पूछताछ का संदेश तैयार कर सकते हैं।",
     "या भागीदाराची लिंक अद्याप उपलब्ध नाही. थेट चौकशीसाठी संदेश तयार करू शकता.",
   ],
-});
+  "Ask about a stay": ["ठहरने की जानकारी लें", "मुक्कामाबद्दल विचारा"],
+  "Monsoon getaway": ["मानसून की सैर", "पावसाळी सहल"],
+  "Arrange a pickup before you arrive.": [
+    "पहले से पिकअप की व्यवस्था करें।",
+    "येण्याआधी पिकअपची व्यवस्था करा.",
+  ],
+  "Staying overnight? Swim from 7 am to 7 pm. With a day pass, the pool is yours from 10 am to 5 pm.":
+    [
+      "ठहरने वाले मेहमान सुबह 7 से शाम 7 बजे तक तैर सकते हैं। डे पास के साथ पूल सुबह 10 से शाम 5 बजे तक खुला है।",
+      "मुक्काम करणाऱ्या पाहुण्यांसाठी पूल सकाळी ७ ते संध्याकाळी ७ वाजेपर्यंत खुला असतो. डे पाससह सकाळी १० ते संध्याकाळी ५ दरम्यान पोहता येते.",
+    ],
+  "Ask your guide about trail conditions, walking time and where to meet.": [
+    "गाइड से रास्ते की स्थिति, समय और मिलने की जगह पूछें।",
+    "वाटेची स्थिती, चालण्याचा वेळ आणि भेटण्याचे ठिकाण मार्गदर्शकाला विचारा.",
+  ],
+  "Confirm the time and group size": [
+    "समय और समूह की संख्या तय करें",
+    "वेळ आणि गटातील संख्या निश्चित करा",
+  ],
+  "Need a lift? Reception can help arrange a driver for the journey there and back.":
+    [
+      "आने-जाने के लिए ड्राइवर चाहिए तो रिसेप्शन से संपर्क करें।",
+      "येण्या-जाण्यासाठी वाहन हवे असल्यास स्वागत कक्षाशी संपर्क साधा.",
+    ],
+  "Talk to our events team": [
+    "आयोजन टीम से बात करें",
+    "कार्यक्रमाबद्दल बोलूया",
+  ],
+  "Available spaces and timings": [
+    "उपलब्ध स्थान और समय",
+    "उपलब्ध जागा आणि वेळा",
+  ],
+  "Tell us when your train arrives at Pune Junction so we can arrange a pickup.":
+    [
+      "पिकअप के लिए पुणे जंक्शन पर अपनी ट्रेन के आने का समय बताएँ।",
+      "पिकअपसाठी तुमची गाडी पुणे स्थानकावर कधी पोहोचेल ते कळवा.",
+    ],
+  "Yes. Tell us their ages so we can help with room arrangements, extra beds and meals.":
+    [
+      "हाँ। बच्चों की उम्र बताएँ ताकि हम कमरे, अतिरिक्त बिस्तर और भोजन की व्यवस्था कर सकें।",
+      "हो. खोली, अतिरिक्त बेड आणि जेवणाच्या व्यवस्थेसाठी मुलांचे वय कळवा.",
+    ],
+  "Please let me know what’s available for my visit.": [
+    "कृपया मेरी यात्रा के लिए उपलब्ध विकल्प बताएँ।",
+    "माझ्या भेटीसाठी उपलब्ध पर्याय कळवा.",
+  ],
+  "This is a design preview. Photos, services and locations are illustrative. Enquiries here do not confirm a reservation.":
+    [
+      "यह डेमो है। तस्वीरें, सेवाएँ और स्थान उदाहरण हैं। यहाँ पूछताछ से बुकिंग पक्की नहीं होती।",
+      "हा नमुना आहे. छायाचित्रे, सेवा आणि ठिकाणे उदाहरणे आहेत. येथे चौकशी केल्याने बुकिंग निश्चित होत नाही.",
+    ],
+  "Please confirm dates and cancellation terms with reception. For a partner booking, check your original itinerary.":
+    [
+      "तारीखें और रद्द करने की शर्तें रिसेप्शन से पूछें। दूसरी वेबसाइट से बुकिंग की है तो वहाँ की जानकारी देखें।",
+      "तारखा आणि रद्द करण्याच्या अटी स्वागत कक्षात तपासा. इतर साइटवर बुकिंग केले असल्यास तिथले तपशील पाहा.",
+    ],
+  "Explore room photos, amenities and guest reviews on our travel partners’ sites.":
+    [
+      "हमारे ट्रैवल पार्टनर की साइट पर कमरे, सुविधाएँ और मेहमानों की राय देखें।",
+      "आमच्या भागीदारांच्या संकेतस्थळांवर खोल्यांचे फोटो, सुविधा आणि पाहुण्यांचे अभिप्राय पाहा.",
+    ],
+  "Planning a stay or an event?": [
+    "ठहरना है या आयोजन करना है?",
+    "मुक्काम किंवा कार्यक्रमाचे नियोजन करत आहात?",
+  ],
+  "Share your dates and plans. Our team will help you choose a room, arrange a day visit or plan a celebration.":
+    [
+      "तारीख और अपनी योजना बताएँ। हमारी टीम कमरे, डे पास या किसी समारोह की व्यवस्था में मदद करेगी।",
+      "तारखा आणि तुमचे नियोजन कळवा. आमची टीम खोली निवडायला, दिवसाची सहल किंवा सोहळा ठरवायला मदत करेल.",
+    ],
+  "Choose a garden cottage or a room by the courtyard. Both are a short walk from the pool, restaurant and mango orchard.":
+    [
+      "गार्डन कॉटेज या आँगन वाला कमरा चुनें। दोनों से पूल, रेस्तराँ और आम का बाग पास हैं।",
+      "गार्डन कॉटेज किंवा अंगणालगतची खोली निवडा. दोन्ही ठिकाणांहून पूल, रेस्टॉरंट आणि आमराई जवळ आहेत.",
+    ],
+  "Step onto your private verandah for morning tea beneath the mango trees.": [
+    "आम के पेड़ों की छाँव में अपने बरामदे में सुबह की चाय का आनंद लें।",
+    "आंब्याच्या झाडांच्या सावलीत तुमच्या खास व्हरांड्यात सकाळचा चहा घ्या.",
+  ],
+  "Look out over the courtyard, with breakfast just a few steps away.": [
+    "आँगन का नज़ारा और कुछ ही कदम दूर नाश्ते की जगह।",
+    "अंगणाचे दृश्य आणि काही पावलांवर नाश्त्याची सोय.",
+  ],
+  "Explore our travel partners": [
+    "हमारे ट्रैवल पार्टनर देखें",
+    "आमचे प्रवास भागीदार पाहा",
+  ],
+  "Amenities with every stay": [
+    "दोनों में मिलने वाली सुविधाएँ",
+    "प्रत्येक मुक्कामातील सुविधा",
+  ],
+  "Ways to stay": ["ठहरने के विकल्प", "मुक्कामाचे पर्याय"],
+  "Visit enquiry": ["यात्रा की जानकारी", "भेटीबद्दल चौकशी"],
+  "Contact our team": ["हमसे संपर्क करें", "आमच्याशी संपर्क साधा"],
+  "The resort": ["रिसॉर्ट", "रिसॉर्ट"],
+  Facilities: ["सुविधाएँ", "सुविधा"],
+  "Contact us": ["संपर्क करें", "संपर्क करा"],
+  "Nature walks": ["प्रकृति की सैर", "निसर्गभ्रमंती"],
+  "Event spaces": ["समारोह स्थल", "कार्यक्रमस्थळे"],
+  Restaurant: ["रेस्तराँ", "रेस्टॉरंट"],
+  "Garden view": ["बाग का नज़ारा", "बागेचे दृश्य"],
+  "Courtyard view": ["आँगन का नज़ारा", "अंगणाचे दृश्य"],
+  "Explore the property": ["रिसॉर्ट की झलक", "रिसॉर्ट पाहा"],
+  "Ask us about extra beds, meals for children and transfers before you travel.":
+    [
+      "यात्रा से पहले अतिरिक्त बिस्तर, बच्चों के भोजन और पिकअप के लिए हमसे बात करें।",
+      "भेटीआधी अतिरिक्त बेड, मुलांचे जेवण आणि ने-आण याबद्दल आमच्याशी बोला.",
+    ],
+  "What can we help with?": ["हम आपकी कैसे मदद करें?", "आम्ही कशी मदत करू?"],
+  "Ask about facilities, directions or an existing booking. For a stay, meal or event, share your plans with our team.":
+    [
+      "सुविधाओं, रास्ते या मौजूदा बुकिंग के बारे में पूछें। ठहरने, खाने या समारोह के लिए अपनी योजना हमें बताएँ।",
+      "सुविधा, रस्ता किंवा आधीच्या बुकिंगबद्दल विचारा. मुक्काम, जेवण किंवा कार्यक्रमासाठी तुमची योजना आम्हाला सांगा.",
+    ],
+  "Reception hours": ["रिसेप्शन का समय", "स्वागत कक्षाची वेळ"],
+  "8 am to 9 pm": ["सुबह 8 से रात 9 बजे तक", "सकाळी ८ ते रात्री ९"],
+  "Ask about your visit": ["अपनी यात्रा के बारे में पूछें", "भेटीबद्दल विचारा"],
+  "Contact about Garden Cottage": [
+    "गार्डन कॉटेज के बारे में पूछें",
+    "गार्डन कॉटेजबद्दल विचारा",
+  ],
+  "Contact about Courtyard Room": [
+    "कोर्टयार्ड रूम के बारे में पूछें",
+    "कोर्टयार्ड रूमबद्दल विचारा",
+  ],
+  "Our facilities": ["हमारी सुविधाएँ", "आमच्या सुविधा"],
+  "Room amenities": ["कमरे की सुविधाएँ", "खोलीतील सुविधा"],
+  "The pool": ["स्विमिंग पूल", "पोहण्याचा तलाव"],
+  "Contact our team to confirm your visit or arrange a pickup.": [
+    "आने की तारीख या पिकअप के लिए रिसेप्शन से बात करें।",
+    "भेटीची तारीख किंवा पिकअपसाठी स्वागत कक्षाशी संपर्क साधा.",
+  ],
+  "Show story 1": ["झलक 1 देखें", "झलक 1 पाहा"],
+  "Show story 2": ["झलक 2 देखें", "झलक 2 पाहा"],
+  "Show story 3": ["झलक 3 देखें", "झलक 3 पाहा"],
+  "Show story 4": ["झलक 4 देखें", "झलक 4 पाहा"],
+  "Show story 5": ["झलक 5 देखें", "झलक 5 पाहा"],
+};

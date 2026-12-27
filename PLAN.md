@@ -1,12 +1,12 @@
 # Resort and hotel | Homepage and brand plan
 
-Phase 2 approved with one addition, a dedicated Instagram Reels section. Phase 3 approved. Phase 4 approved. The interactive demo now uses revision 09 and preserves all 27 section links. The current design decisions are at the end of this document. Production details are pending verification.
+Phase 2 approved with one addition, a dedicated Instagram Reels section. Phase 3 approved. Phase 4 approved. The interactive demo now uses revision 10 and preserves all 27 section links. The current design decisions are at the end of this document. Production details are pending verification.
 
 ## Agreed scope
 One multilingual homepage for one property. Resort and hotel accommodation share the same navigation and enquiry process. Include weddings and events, direct booking-platform links and manual follow-up by staff. Support English, Hindi and Marathi. No separate detail pages, backend, admin panel, accounts, live inventory, payments or hotel operations software.
 
 ## Navigation
-The logo returns to the beginning. Show Stays, Dining, Experiences, Events, Gallery and Contact on large screens. Keep Day pass in the visit selector, the introductory shortcuts and the full menu. Give the full menu an entry for every section, including location and services. Keep language and Booking enquiry available on phones. Preserve the guest’s place and draft when switching languages. Localize controls, errors, dates, terms and messages.
+The logo returns to the beginning. Desktop navigation leads to the resort, facilities, experiences, events, gallery and location. Keep the full menu, language switcher and Contact us visible across device sizes. Contact us opens the general enquiry area. The six shortcuts below the lake photograph lead directly to the most requested facilities.
 
 ## Homepage content in reading order
 
@@ -16,11 +16,11 @@ Revision 07 expands the design review from 12 sections to 27 candidates in six g
 
 | Section | Guest question | Proposed content and action |
 |---|---|---|
-| 1. Welcome to Aamvera | Where is Aamvera, and what can I do here? | Show the name, place and shortcuts for stays, day visits, dining and events. Booking enquiry goes straight to section 26. |
+| 1. Welcome to Aamvera | Where is Aamvera and what can I do there? | Show the property name and location, photo tour, six facility shortcuts and Contact us. |
 | 2. About the property | Are the hotel and resort in the same place? | Use a view over the grounds to show that the hotel and resort share a restaurant, pool and orchard. |
-| 3. Rooms & cottages | Which room suits me and how much does it cost? | Match room and cottage photos, rates, taxes, occupancy and bed types. Carry the visit dates and guest count from the opening visit selector into the enquiry. |
-| 4. What both rates include | What does the overnight rate include? | Separate inclusions, chargeable extras and packages. Link to access and family questions. |
-| 5. Guest services | What can the team arrange for my visit? | Identify how reception can help with housekeeping, luggage, pickups, meals and access. Confirm the availability and cost of each service. |
+| 3. Rooms & cottages | Which room suits me? | Show both rooms with photos, occupancy, bed type, view and a contact link that selects the room in the enquiry. |
+| 4. Amenities with every stay | What can I use during my stay? | List amenities, access information and ways to stay. Refer special requests to the team. |
+| 5. Guest services | What can the team arrange for my visit? | Identify how reception can help with housekeeping, luggage, pickups, meals and access. Confirm the availability of each service. |
 | 6. Resort day pass | Can I visit without booking a room? | List the visit window, tea, pool time, lunch, walk and exclusions. Start a day enquiry without requiring a room. |
 
 ### Dining & leisure
@@ -35,7 +35,7 @@ Revision 07 expands the design review from 12 sections to 27 candidates in six g
 
 | Section | Guest question | Proposed content and action |
 |---|---|---|
-| 10. Nature walks & trekking | Which walk or trek suits my group? | Compare easy walks on the property with guided trekking outside. Check route access, physical requirements, weather, guide and fees. |
+| 10. Nature walks & trekking | Which walk or trek suits my group? | Compare easy walks on the property with guided trekking outside. Check route access, physical requirements, weather and guide availability. |
 | 11. Morning birdwatching | When and where can I go birdwatching? | Show the meeting point, what to bring and how to request a guide. Avoid promising sightings. |
 | 12. Evening bonfires | What can we do together after sunset? | Offer a weather-dependent evening plan and an indoor alternative. Verify permission and dates before advertising a bonfire. |
 | 13. Things to do nearby | What can we explore outside the resort? | Keep off-property activities separate. Verify the lake, scenic drives, public viewpoints and return transport with the team. |
@@ -48,7 +48,7 @@ Revision 07 expands the design review from 12 sections to 27 candidates in six g
 | 15. Weddings & celebrations | Can we host our wedding or a family occasion? | Route weddings, celebrations and reunions to venue details, rain arrangements, catering and room blocks. |
 | 16. Lawns & garden terrace | Which outdoor space will fit our guests? | Compare the lawn and terrace with individual seating limits and indoor alternatives. |
 | 17. Function hall | Is there a covered space for the main function? | Show the covered venue for main functions, stage options, room layouts and rain reservations. Verify capacities by layout. |
-| 18. Photography & pre-wedding shoots | Can we book the grounds for a photo shoot? | Explain pre-wedding and family shoots, time slots, crew size, access, permissions and fees. |
+| 18. Photography & pre-wedding shoots | Can we book the grounds for a photo shoot? | Explain pre-wedding and family shoots, time slots, crew size, access, and permissions. |
 | 19. Team outings & retreats | What would a day with our team look like? | Give an example day schedule with a workshop, lunch and activities. Ask for group size, equipment and transport. |
 
 ### Photos, reviews & partners
@@ -58,7 +58,7 @@ Revision 07 expands the design review from 12 sections to 27 candidates in six g
 | 20. Photo gallery | Can I see the rooms, grounds and venues? | Use approved still photography of both room types, the pool, restaurant and event spaces. |
 | 21. Director’s tour & Instagram Reels | Can I watch a visit from arrival to evening? | Keep the director’s tour and a separate Instagram Reels row. Use approved, captioned content only. |
 | 22. Google Business Profile reviews | Where can I read reviews from other guests? | Use the verified Google Business Profile to read and write reviews. Show real permitted reviews only, with sources. Never invent ratings, counts or quotes. |
-| 23. MakeMyTrip & Goibibo | Can I compare rates and book on a travel site? | Separate MakeMyTrip and Goibibo links for reviews and room listings from the direct enquiry. Confirm property-specific URLs. |
+| 23. MakeMyTrip & Goibibo | Can I compare rooms on a travel site? | Separate MakeMyTrip and Goibibo links for reviews and room listings from the direct enquiry. Confirm property-specific URLs. |
 
 ### Directions, booking & contact
 
@@ -66,7 +66,7 @@ Revision 07 expands the design review from 12 sections to 27 candidates in six g
 |---|---|---|
 | 24. Location & directions | How do I get there and find my way around? | Use the verified Google Maps arrival pin and a separate estate map. Show road, rail and airport options. |
 | 25. Guest questions | What do I need to know before arriving? | Answer arrival, departure, family, access, swimming and cancellation questions. Keep conditions current. |
-| 26. Direct booking enquiry | How do I ask for a quote on WhatsApp? | Share one form across stays, day passes, dining, activities and events. Review the message before WhatsApp. Staff confirm manually. |
+| 26. Plan your visit | How can I contact the team on WhatsApp? | Use one form for stays, day passes, dining, activities and events. Review the message before WhatsApp. Staff confirm manually. |
 | 27. Contact & footer | Where can I find contact details and policies? | Provide a separate question form, the address, reception hours, phone, email, Instagram, privacy, terms, languages and a return to the top. |
 
 Use optional sections only when supported by approved content. Remove empty navigation links and expired offers. Keep the entire flow on one page except external services.
@@ -75,7 +75,7 @@ Use optional sections only when supported by approved content. Remove empty navi
 - One form handles the five choices for planning a visit. Keep dates and guest counts for each choice. A second form handles general questions without dates.
 - Stay enquiry — first name, arrival and departure or flexible dates, adults, children, rooms, optional room preference and notes.
 - Day pass enquiry — name, date and party size. Dining enquiry — name, date, meal time, party size and optional notes. Neither requires a room.
-- Activity enquiry — name, requested activity or outing, preferred date, group size and notes. Preselect the activity where possible. Confirm weather and fees with the team.
+- Activity enquiry — name, requested activity or outing, preferred date, group size and notes. Preselect the activity where possible. Confirm weather and access with the team.
 - Event enquiry — first name, occasion, preferred date or flexible dates, approximate attendance and optional notes. Do not require room fields.
 - General enquiry — first name, topic and question.
 - Validate dates in property local time, departure after arrival and positive counts where required. Keep guest data in memory only. Exclude contact details and notes from analytics.
@@ -97,9 +97,9 @@ Follow a guest through the actual property. A wide establishing view leads into 
 
 | Section | Selected inspiration | Adaptation |
 |---|---|---|
-| Arrival | Seaside Resort Website Concept (34) and Home (02) | One uninterrupted photograph with the property name in clear space. Keep the enquiry shortcut on a separate readable strip. Avoid overlapping small text on busy scenery. |
+| Arrival | Seaside Resort Website Concept (34) and Home (02) | One uninterrupted photograph with the property name in clear space. Keep the facility shortcuts on a separate readable strip. Avoid overlapping small text on busy scenery. |
 | Stays | Architecture portfolio (32) | Match the image proportions and facts for hotel and resort. Make comparing beds, capacity and inclusions easy without opening every detail. |
-| Experiences | Luxury Spa & Wellness (23) | A changing feature photograph beside selectable activity names. Keep facilities in a compact list and prices visible. |
+| Experiences | Luxury Spa & Wellness (23) | A changing feature photograph beside selectable activity names. Keep facilities in a compact list with direct links to reception. |
 | Dining | Miss Spa (24) | Pair a table setting with a close-up of a signature dish. Give hours and menu a fixed place. |
 | Weddings | Farm Website (13) | Use a wide venue scene with a concise capacity and enquiry block. Show the venue prepared for a real function. |
 | Gallery and reviews | Hotel Destination (14) | Group detail shots around one large photograph. Keep attributable quotes in readable text, distinct from marketing footage. |
@@ -121,27 +121,22 @@ Photo-led direction and curved portrait feature approved. Later collect the offi
 The approved creative direction is a boutique travel editorial. Let guests recognize the same place in room photographs, event scenes and the director’s walkthrough. Use landscape greens, warm plaster and clay accents. Use the client's official logo, spelling and clear space when supplied. Keep any temporary wordmark for internal review only.
 
 ## Colour roles
+
 | Role | Colour | Use |
 |---|---|---|
-| Ivory | `#FBF8F1` | Main background and reversed text |
-| Sand | `#F0E9DB` | Amenities, guest information and form backgrounds |
-| Ink | `#1F3029` | Primary text |
-| Forest | `#18483D` | Main enquiry button and footer |
-| Clay | `#974426` | Small editorial details and underlined links on light surfaces |
-| Slate | `#52635A` | Secondary text and input borders |
+| White | `#FFFFFF` | Header, reading surfaces and reversed text |
+| Mist | `#F1F6FD` | Secondary surfaces and general enquiry form |
+| Sky | `#EDF6FF` | Service and outing sections |
+| Ink | `#102C52` | Primary text |
+| Blue | `#1359B8` | Contact buttons, selected links and facility icons |
+| Navy | `#092447` | Footer |
+| Slate | `#465E7A` | Supporting copy |
 
-Calculated solid colour contrast on ivory is 13.09 to 1 for ink, 9.74 for forest, 6.24 for clay and 6.02 for slate. Keep clay off forest. Verify each photo crop separately. If the image behind a heading is busy, move the copy to a solid panel. Use a visible two-tone focus indicator and pair feedback with text.
+Check heading contrast against each photo crop. Preserve visible keyboard focus.
 
 ## Typography
-| Role | English | Hindi and Marathi | Phone / large screen starting sizes |
-|---|---|---|---|
-| Primary title | Newsreader regular | Noto Serif Devanagari medium | 44 / 96 px |
-| Section title | Newsreader regular | Noto Serif Devanagari medium | 32 / 56 px |
-| Room name | Newsreader medium | Noto Serif Devanagari medium | 26 / 34 px |
-| Body | DM Sans regular | Noto Sans Devanagari regular | 16 / 18 px |
-| Buttons and labels | DM Sans medium | Noto Sans Devanagari medium | 16 / 16 px |
 
-Scale between breakpoints and wrap naturally. Use 1.55 body line height in English and 1.7 in Devanagari. Allow extra vertical space around vowel marks. Avoid forced capitals, tracking or fixed-height text containers. Check long translations and 200% zoom. Self-host only needed licensed font files.
+Keep the drawn Aamvera signature. Use Manrope for English headings, Inter for body copy and controls, and the local Devanagari face for Hindi and Marathi. Major titles scale from 29 to 62 px and body copy from 16 to 19 px. Let headings wrap, reset tracking for Devanagari and allow extra space for vowel marks. Test long translations, narrow devices and zoom.
 
 ## Brand voice and visual treatment
 - Write like a host answering a guest. Use concrete details and verified facts. Sample action labels are “Enquire about a stay”, “ठहरने की जानकारी लें” and “मुक्कामाबद्दल चौकशी करा”. Review with local speakers.
@@ -153,14 +148,14 @@ Scale between breakpoints and wrap naturally. Use 1.55 body line height in Engli
 
 The table at the top of this file is the current homepage order. The private review PDF opens with a linked index and pairs desktop and phone layouts across 27 section pages. Mark Keep, Revise or Remove once per section and add a note when helpful. The guest sees plain headings without planning numbers. Earlier reference decisions remain background for the design.
 
-The review supports section jumps only. Photos, people, prices, hours, capacities, services, maps and enquiry fields are examples. Verify them, obtain media permissions and supply approved videos before implementation.
+The review supports section jumps only. Photos, people, hours, capacities, services, maps and enquiry fields are examples. Verify them, obtain media permissions and supply approved videos before implementation.
 
 ## Visual continuity
 - Keep the image and wordmark on arrival. Use four clear shortcuts for overnight guests, day visitors, diners and event organisers.
 - Pair facts with the relevant photograph. Separate major sections using background changes, spacing and direct headings. Keep related details under the same heading.
-- Put dates beside the room comparison. Show the day itinerary separately. Keep access rules beside the pool, service hours by the restaurant and seating beside the venue.
+- Keep dates in the visit enquiry. Show the day itinerary separately. Keep access rules beside the pool, service hours by the restaurant and seating beside the venue.
 - Show visitor information before directions and questions. Close with staff contact, enquiry steps and partner links.
-- Keep all important details readable without animation. Use text labels with icons, including for prices, additional charges and booking conditions.
+- Keep all important details readable without animation. Use text labels with icons, including for room features, services and conditions.
 - Protect personal information. Exclude access requests, dietary needs and notes from analytics.
 
 [Archived revision 02](docs/homepage-wireframes.svg)
@@ -173,7 +168,7 @@ The review supports section jumps only. Photos, people, prices, hours, capacitie
 - Maintain logical reading order and usable controls without animation. Let labels wrap in Hindi and Marathi. Use the common language selector to retain selections and the current section.
 
 ## One shared enquiry form
-1. The room comparison accepts optional dates and party size. Booking enquiry jumps to section 26 with those values. Choosing a room adds the accommodation preference. A generic enquiry link preserves any active draft.
+1. Each room contact link selects that room in the visit enquiry. Keep dates and party size in the enquiry form and retain the guest’s existing draft.
 2. Day pass, Dining and Activity select their own fields without requiring a room. Weddings selects Event, with name, occasion, preferred date or flexibility, guest estimate and notes. General asks for name and question. Retain separate in-memory drafts when switching. Only include the active draft in the message.
 3. Review opens an inline summary with Edit, Continue to WhatsApp, Copy message and Call. Invalid fields get a clear explanation. Focus the first field requiring correction.
 4. WhatsApp opens a draft addressed to the verified business number. The guest sends it manually. Never show a confirmed reservation or a successful delivery state. Keep partner links outside the form.
@@ -195,25 +190,33 @@ The quick planner and four photo shortcuts introduce the property. The 27 topics
 
 | Group | What the guest can do |
 | --- | --- |
-| 01 Overnight stays | Compare room types, photos, nightly rates, included amenities, extras and guest services. |
+| 01 Overnight stays | Compare room types, photos, views, included amenities, extras and guest services. |
 | 02 Day visits | Follow the itinerary and check admission conditions. |
 | 03 Dining | Check meal times and request a table or private dinner. |
 | 04 Activities | Check pool access, choose a guided activity or plan a seasonal outing. |
 | 05 Celebrations | Compare lawns, the function hall, photo shoots and team visits. |
 | 06 Photos and guest feedback | Explore the gallery and tour, then check review and booking options. |
 | 07 Travel | Review directions, the grounds and common guest questions. |
-| 08 Direct enquiries | Request a quote or ask reception a general question. The footer repeats contact routes, policies and key destinations. |
+| 08 Direct enquiries | Plan a visit or ask reception a general question. The footer repeats contact routes, policies and key destinations. |
 
 The visit selector synchronises dates and guest counts with the relevant form. From a phone, a selected room or experience opens the booking fields directly. Preserve separate drafts, travel dates and optional times when switching enquiry types. A guest can edit, copy or open a WhatsApp draft. Nothing is sent automatically. Use tests/smoke.py to check the responsive layouts, localisation, forms, deep links and media viewer before publishing changes.
 
-## Revision 09 | Current guest experience
+## Revision 09 | Previous guest experience
 
 Use the lake, mango orchard and verandah as the visual references. The full-width photograph sets the scene behind the drawn Aamvera lettering. The sunrise mark recurs in the footer, and the mango branch belongs in the introduction. Cormorant Garamond carries display type. Use DM Sans for booking details and the local Devanagari font for Marathi and Hindi.
 
 - The main photograph remains still until a guest uses the arrows or swipes. The photo tour opens on request. A full-width planner carries the visit type, party size and dates to the enquiry fields.
-- Lead with the place and use four text links to go straight to a stay, a day trip, dining or an event. Keep both room types directly comparable. Separate prices, included services and extras.
+- Lead with the place and use four text links to go straight to a stay, a day trip, dining or an event. Keep both room types directly comparable. Show included services and special requests.
 - The selected time in the day itinerary changes its adjacent picture. Keep restaurant hours and private dinners in the same colour band. Activity names open the corresponding image and details. Preserve the direct links into the nature and event panels.
 - Keep the gallery, photo tour and social previews distinct. Three story covers are visible at a time. Swipe or use the arrows to show the next cover. Confirm the actual Instagram, review and travel partner destinations before guest use.
 - The grounds illustration opens at a readable scale with links back to the rooms, pool, restaurant, events and reception. Verify the estate map separately from the navigation pin.
 - The booking enquiry retains five separate drafts. General questions have their own short form. Both offer review and editing before a manual WhatsApp handoff. No backend or payment step is required.
-- Recheck names, prices, route directions, permissions, availability and the demo photographs before launch. Contact buttons explain which details are still pending when the demo is unconfigured.
+- Recheck names, route directions, permissions, availability and the demo photographs before launch. Contact buttons explain which details are still pending when the demo is unconfigured.
+
+## Revision 10 | Facilities and contact
+
+- Keep prices, taxes, surcharges and requests for quotes off the website, including hidden content, translated FAQs and enquiry drafts. Staff handle pricing privately.
+- Lead with the lake view and six illustrated links. Keep dates and headcounts together in the visit form. Keep the short question form available without a visit date.
+- Highlight one contact action in the header. Show opening hours, location and contact methods alongside the question form. Guests can choose the visit form for specific plans.
+- Use white, pale blue and navy surfaces with blue actions and a consistent heading scale. Keep all 27 sections and their existing anchors.
+- Check the three languages, forms, section links and mobile layouts before publishing. The client demo still needs approved information, media, contact details and listing URLs.

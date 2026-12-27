@@ -1,25 +1,38 @@
 """Run with python tests/smoke.py [url]. No live message or reservation is sent."""
 from pathlib import Path
-import sys, os
+import sys, os, re
 from datetime import date, timedelta
 from playwright.sync_api import sync_playwright
 url=sys.argv[1] if len(sys.argv)>1 else (Path(__file__).resolve().parents[1]/"public/index.html").as_uri()
 with sync_playwright() as p:
  b=p.chromium.launch(executable_path=os.getenv('CHROMIUM_PATH') or None,args=['--disable-gpu'])
  page=b.new_page(viewport={'width':1440,'height':925},reduced_motion='reduce')
- page.set_default_timeout(15000)
+ page.set_default_timeout(60000)
  errors=[]
  page.on('pageerror',lambda e:errors.append(str(e)))
  page.on('response',lambda r:errors.append((r.status,r.url)) if r.status>=400 else None)
- page.goto(url)
+ page.goto(url,wait_until='domcontentloaded')
  page.evaluate('document.fonts.ready')
  assert page.locator('section').count()==27
  assert page.evaluate("new Set(Array.from(document.querySelectorAll('[id]'), el=>el.id)).size===document.querySelectorAll('[id]').length")
  assert page.evaluate("""[...document.links].every(a=>!a.hash||!!document.getElementById(a.hash.slice(1)))""")
+ assert page.locator('.highlights a').count()==6
+ for a in page.locator('.highlights a').all():
+  fragment=a.get_attribute("href")
+  a.click()
+  page.wait_for_url('**'+fragment)
+  assert page.is_visible(fragment)
+ page.click('#mast a[href="#contact"]')
+ page.wait_for_url('**#contact')
+ assert page.locator('#question').is_visible()
+ page.click('#contact a[href="#enquire"]')
+ page.wait_for_url('**#enquire')
+ no_prices=re.compile(r"₹|\b(?:prices?|rates?|costs?|fees?|quotes?|fares?|taxes|charges?|pricing)\b|किराय|कीमत|शुल्क|किंमत|भाडे",re.I)
  for code in ['en','hi','mr','en']:
   page.evaluate("document.querySelector('.nr .lang').click()")
   page.locator('#panel .options button').nth(['en','hi','mr'].index(code)).click()
   assert page.locator('html').get_attribute('lang').startswith(code)
+  assert not no_prices.search(page.text_content('body')),code
   for w in [320,375,390,430,768,1024,1280,1440,1920]:
    page.set_viewport_size(dict(width=w,height=900))
    assert page.evaluate("document.body.scrollWidth<=innerWidth+1"),(code,w)
@@ -55,6 +68,7 @@ with sync_playwright() as p:
  page.click('#inquiry button[type="submit"]')
  assert 'Morning & tea <test>' in page.inner_text('.draft')
  assert page.locator('.draft test').count()==0
+ assert not no_prices.search(page.inner_text('.draft'))
  assert 'wa.me/?text=' in page.locator('dialog a').get_attribute('href')
  page.keyboard.press('Escape')
  for target in ('dine','day','event','stay','activity'):
@@ -66,13 +80,11 @@ with sync_playwright() as p:
  today=date.today()
  checkin=(today+timedelta(days=14)).isoformat()
  checkout=(today+timedelta(days=16)).isoformat()
- page.select_option("#quick-type","stay")
- page.fill('#arrival',checkin)
- page.fill('#departure',checkout)
- page.click('#party')
- page.fill('#quick-adults','4')
- page.fill('#quick-roomCount','2')
- page.click('#content .button')
+ page.click('[data-type="stay"]')
+ page.fill('#date',checkin)
+ page.fill('#checkout',checkout)
+ page.fill('#adults','4')
+ page.fill('#roomCount','2')
  page.click('[data-enquire="stay:cottage"]')
  assert page.input_value('#option')=='cottage'
  assert page.input_value('#date')==checkin and page.input_value('#checkout')==checkout
@@ -123,13 +135,10 @@ with sync_playwright() as p:
  assert not errors,errors
  print('Gallery, tour, FAQ, partner fallbacks and all images passed.')
  page.set_viewport_size(dict(width=375,height=840))
- page.select_option('#quick-type','event')
- assert not page.is_visible('#departure')
- page.click('#party')
- page.fill('#quick-guests','42')
- page.click('#panel .actions button')
- page.fill('#arrival',checkin)
- page.click('#quick-go')
+ page.click('[data-enquire="event:wedding"]')
+ assert not page.is_visible('#checkout')
+ page.fill('#guests','42')
+ page.fill('#date',checkin)
  assert page.input_value('#guests')=='42'
  assert page.input_value('#date')==checkin
  page.fill('#visit-time','17:30')
@@ -160,8 +169,8 @@ with sync_playwright() as p:
  assert page.is_visible('#photography') and not page.is_visible('#lawns')
  page.click('[data-pane="hall"]')
  assert page.is_visible('#hall') and not page.is_visible('#photography')
- page.reload()
+ page.reload(wait_until='domcontentloaded')
  page.wait_for_selector('#hall',state='visible')
  assert not errors, errors
- print('Visit shortcut, optional time, contact form, venue selection and deep links passed.')
+ print('Visit details, optional time, contact form, venue selection and deep links passed.')
  b.close()

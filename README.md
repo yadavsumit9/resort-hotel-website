@@ -1,6 +1,6 @@
 # Aamvera · Resort and Hotel
 
-A single-page client demo for a resort and hotel in Mulshi. Revision 09 retains 27 addressable topics and groups them by the type of visit. It runs without a backend, build step, API keys, accounts, analytics or payment processing.
+A single-page client demo for a resort and hotel in Mulshi. Revision 10 highlights facilities across 27 linked topics. Contact us opens a short question form. Six shortcuts lead to rooms, the pool, dining, day visits, nature walks and events. It runs without a backend, build step, API keys, accounts, analytics or payment processing.
 
 ## Preview
 
@@ -12,16 +12,18 @@ Visit http://localhost:4173/. Vercel serves the public folder directly. Only fil
 
 ## Editing
 
-- public/index.html contains the 27 sections, prices and English content. Preserve section IDs when editing shortcuts. PLAN.md describes the intended order.
+- public/index.html contains the 27 sections, facility shortcuts and English content. Preserve section IDs when editing shortcuts. PLAN.md describes the intended order.
 - public/style.css defines the base layouts. public/interactive.css supplies the shared responsive controls and dialogs. public/estate.css holds the current identity, section layouts, mobile rules and motion preferences.
 - public/app.js manages navigation, touch and keyboard galleries, sample stories, the interactive schedule, the expandable map, five visit enquiry drafts, general reception questions, date validation and the WhatsApp preview. There is no database or availability check. A guest must send the message themselves.
 - public/languages.js maps English text to Hindi and Marathi. Update corresponding keys after any edits. Get native-speaker approval before publication.
 - public/settings.js collects property contacts and destinations. Zero links are required for the demo. Only verified property-specific links should be added. Use the number with country code and digits only for WhatsApp.
-- public/photos contains illustrative AI-generated photography. The lake view and people shown are examples. Replace them with approved property photographs before opening to guests. public/fonts and public/licenses.txt include local fonts and icon notices, including Cormorant Garamond. The wordmark and lake emblem are custom SVG elements.
+- public/photos contains illustrative AI-generated photography. The lake view and people shown are examples. Replace them with approved property photographs before opening to guests. public/fonts and public/licenses.txt include local fonts and icon notices, including Manrope and Inter. The wordmark and lake emblem are custom SVG elements.
+
+The property handles all pricing privately. Keep public content, translations, partner descriptions and WhatsApp drafts free of amounts and pricing language. Visitors can use the visit form to share dates, party size and preferences or use Contact us without dates.
 
 ## Before accepting real guests
 
-Confirm the property identity, exact location and entrance pin, all room facts, rates, taxes, dates, permissions, services, venues, capacity, hours, cancellation policies and accessibility. Replace sample media, maps and descriptions with approved content. Set Google Business Profile, MakeMyTrip, Goibibo, email, phone and Instagram links and verify ownership. The demo shows the area on Google Maps and does not invent reviews or a reception number.
+Confirm the property identity, exact location and entrance pin, all room facts, dates, permissions, services, venues, capacity, hours, cancellation policies and accessibility. Replace sample media, maps and descriptions with approved content. Set Google Business Profile, MakeMyTrip, Goibibo, email, phone and Instagram links and verify ownership. The demo shows the area on Google Maps and does not invent reviews or a reception number.
 
 Supply a local, captioned tour video and approved public Reel links, then update the preview labels, alt text, metadata, privacy and terms. Recheck all three languages. Change demo to false only when the designated WhatsApp recipient has been confirmed. Remove the noindex directives in the page and Vercel configuration when the client approves search indexing.
 

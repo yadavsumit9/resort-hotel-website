@@ -40,7 +40,7 @@
     "Home",
     "About the property",
     "Rooms & cottages",
-    "Room inclusions",
+    "Room amenities",
     "Guest services",
     "Day pass",
     "Dining",
@@ -62,7 +62,7 @@
     "Booking partners",
     "Location",
     "FAQs",
-    "Booking enquiry",
+    "Visit enquiry",
     "Contact",
   ];
   const helperNames = [
@@ -186,7 +186,7 @@
     if (
       !norm(node.data) ||
       el.closest(
-        "script,style,svg:not(.atlas),dialog,.lang,h2,.prompt,#party,.date-display,.dates em,.pager,.other-photo",
+        "script,style,svg:not(.atlas),dialog,.lang,h2,.prompt,.pager,.other-photo",
       )
     )
       continue;
@@ -217,7 +217,6 @@
     $("#error").textContent = "";
     $("#contact-error").textContent = "";
     renderType(type);
-    partyLabel();
     updateRail();
     if (anchor !== sections[0])
       window.scrollBy({
@@ -404,7 +403,7 @@
         any: "Any room",
         cottage: "Garden Cottage",
         courtyard: "Courtyard Room",
-        packages: "Overnight packages",
+        packages: "Ways to stay",
       },
     ],
     day: ["Day pass", { day: "Day pass" }],
@@ -463,7 +462,7 @@
     rooms: ["Rooms", 1, 99],
     guests: ["Guests", 1, 5000],
   };
-  function numberField(k, value, prefix) {
+  function numberField(k, value) {
     const [name, min, max] = numberSpec[k],
       label = make("label", null, "field"),
       input = make("input");
@@ -474,63 +473,12 @@
       min,
       max,
       step: 1,
-      id: prefix + (k === "rooms" ? "roomCount" : k),
+      id: k === "rooms" ? "roomCount" : k,
       required: true,
     });
-    if (!prefix) input.setAttribute("aria-describedby", "error");
+    input.setAttribute("aria-describedby", "error");
     label.append(make("span", tr(name)), input);
     return label;
-  }
-  const fieldId = (k) => (k === "rooms" ? "roomCount" : k);
-  function partyLabel() {
-    const stay = type === "stay";
-    const n = stay
-      ? +$("#adults").value + +$("#children").value
-      : +$("#guests").value;
-    const r = stay ? +$("#roomCount").value : 0;
-    $("#party").textContent =
-      n +
-      " " +
-      tr(n === 1 ? "Guest" : "Guests") +
-      (stay ? " · " + r + " " + tr(r === 1 ? "Room" : "Rooms") : "");
-  }
-  function editParty() {
-    const stay = type === "stay",
-      fields = stay ? Object.keys(counts) : ["guests"];
-    modal(stay ? "Guests & rooms" : "Guests");
-    const group = make("div", null, "partyform");
-    for (const k of fields)
-      group.append(numberField(k, $("#" + fieldId(k)).value, "quick-"));
-    const actions = make("div", null, "actions");
-    const error = make("p", null, "form-help");
-    error.setAttribute("role", "alert");
-    actions.append(
-      btn(
-        "Apply",
-        () => {
-          for (const input of $$("input", group))
-            if (!input.reportValidity()) return;
-          if (
-            stay &&
-            +$("#quick-roomCount").value > +$("#quick-adults").value
-          ) {
-            error.textContent = tr("Choose at least one adult per room.");
-            $("#quick-roomCount").focus();
-            return;
-          }
-          for (const k of fields) {
-            const el = $("#" + fieldId(k));
-            el.value = $("#quick-" + fieldId(k)).value;
-            el.removeAttribute("aria-invalid");
-          }
-          $("#error").textContent = "";
-          partyLabel();
-          close();
-        },
-        "button",
-      ),
-    );
-    content.append(group, error, actions);
   }
   let started = false;
   function saveDraft() {
@@ -543,26 +491,13 @@
   }
   function limits() {
     const today = localDate();
-    $("#arrival").min = $("#date").min = today;
-    for (const [a, b] of [
-      ["arrival", "departure"],
-      ["date", "checkout"],
-    ]) {
-      const first = $("#" + a).value;
-      $("#" + b).min = nextDay(
-        first >= today && first < "9999-12-31" ? first : today,
-      );
-    }
+    $("#date").min = today;
+    const first = $("#date").value;
+    $("#checkout").min = nextDay(
+      first >= today && first < "9999-12-31" ? first : today,
+    );
     $("#date").disabled = $("#flex").checked;
     $("#checkout").disabled = type !== "stay" || $("#flex").checked;
-    for (const input of $$(".dates input")) {
-      const txt = $("#flex").checked
-        ? tr("Flexible")
-        : input.value
-          ? dateStr(input.value)
-          : tr("Select date");
-      $(".date-display", input.parentElement).textContent = txt;
-    }
   }
   function dateStr(v) {
     return new Intl.DateTimeFormat(lang + "-IN", {
@@ -590,21 +525,8 @@
       ...Object.entries(list).map(([v, label]) => new Option(tr(label), v)),
     );
     $("#option").value = preferred || d.option || Object.keys(list)[0];
-    $("#quick-type").value = type;
-    $("#departure").closest("label").hidden = !stay;
-    $(".dates").classList.toggle("other", !stay);
-    $(".partywrap em").textContent = tr(stay ? "Guests & rooms" : "Guests");
-    $("em", $("#arrival").parentElement).textContent = tr(
-      stay ? "Check-in" : "Visit date",
-    );
-    $("em", $("#departure").parentElement).textContent = tr("Check-out");
-    $(".visitpick em").textContent = tr("Type of visit");
-    $("#arrival").setAttribute(
-      "aria-label",
-      tr(stay ? "Check-in" : "Visit date"),
-    );
-    $("#date").value = $("#arrival").value = d.date || "";
-    $("#checkout").value = $("#departure").value = stay ? d.checkout || "" : "";
+    $("#date").value = d.date || "";
+    $("#checkout").value = stay ? d.checkout || "" : "";
     $("#time-wrap").hidden = stay || type === "day";
     $("#visit-time").value = d["visit-time"] || "";
     $$("[aria-invalid]", form).forEach((el) =>
@@ -615,51 +537,24 @@
     const fields = stay ? Object.keys(counts) : ["guests"];
     $("#partyFields").replaceChildren(
       ...fields.map((k) =>
-        numberField(
-          k,
-          d[k === "rooms" ? "roomCount" : k] ?? counts[k] ?? 2,
-          "",
-        ),
+        numberField(k, d[k === "rooms" ? "roomCount" : k] ?? counts[k] ?? 2),
       ),
     );
-    partyLabel();
     limits();
   }
-  function syncDates(source) {
-    const quick = ["arrival", "departure"].includes(source);
-    const a = $(quick ? "#arrival" : "#date"),
-      b = $(quick ? "#departure" : "#checkout");
-    if (["arrival", "date"].includes(source) && b.value && b.value <= a.value)
-      b.value = "";
-    $(quick ? "#date" : "#arrival").value = a.value;
-    $(quick ? "#checkout" : "#departure").value = b.value;
-    if (quick) $("#flex").checked = false;
-    $("#error").textContent = "";
-    for (const el of [$("#date"), $("#checkout")])
-      el.removeAttribute("aria-invalid");
+  $("#date").onchange = () => {
+    if ($("#checkout").value && $("#checkout").value <= $("#date").value)
+      $("#checkout").value = "";
     limits();
-  }
-  $(".partywrap").onclick = (e) => {
-    if (!e.target.closest("#party")) $("#party").click();
   };
-  $(".visitpick").onclick = (e) => {
-    const select = $("#quick-type");
-    if (!e.target.closest("select") && select.showPicker) {
-      try {
-        select.showPicker();
-        e.preventDefault();
-      } catch {}
-    }
+  $("#flex").onchange = () => {
+    $("#date").removeAttribute("aria-invalid");
+    $("#checkout").removeAttribute("aria-invalid");
+    limits();
   };
-  $("#quick-type").onchange = (e) => renderType(e.target.value);
-  for (const id of ["arrival", "departure", "date", "checkout"])
-    $("#" + id).onchange = () => syncDates(id);
-  $("#flex").onchange = () => syncDates("flex");
   form.addEventListener("input", (e) => {
     $("#error").textContent = "";
     e.target.removeAttribute("aria-invalid");
-    if (e.target.closest("#partyFields") && e.target.validity.valid)
-      partyLabel();
   });
   function review(e) {
     e.preventDefault();
@@ -716,7 +611,7 @@
       );
     if ($("#notes").value.trim())
       lines.push(tr("Requests") + " — " + $("#notes").value.trim());
-    lines.push(tr("Please confirm availability and the total price."));
+    lines.push(tr("Please let me know what’s available for my visit."));
     present(lines, "Review your enquiry");
   }
   const question = $("#question");
@@ -839,7 +734,7 @@
           ? "Instagram"
           : ["google", "write"].includes(key)
             ? "Google reviews"
-            : "Contact reception";
+            : "Contact our team";
     info(
       title,
       key === "instagram"
@@ -853,7 +748,7 @@
         ? "Resort tour"
         : ["call", "email"].includes(key)
           ? "Send a question"
-          : "Booking enquiry",
+          : "Visit enquiry",
       key === "instagram"
         ? "films"
         : ["call", "email"].includes(key)
@@ -885,9 +780,7 @@
       case "close":
         close();
         break;
-      case "party":
-        editParty();
-        break;
+
       case "grounds":
         openGrounds();
         break;
@@ -907,7 +800,7 @@
       case "demo":
         info(
           "Demo property",
-          "This is a design preview. Photos, services, prices and locations are illustrative. No reservations or payments are accepted.",
+          "This is a design preview. Photos, services and locations are illustrative. Enquiries here do not confirm a reservation.",
           "Explore rooms",
           "rooms",
         );
@@ -921,7 +814,7 @@
       case "terms":
         info(
           "Stay policies",
-          "Requests are subject to availability. Confirm dates, total charges and cancellation terms with the property. For a partner booking, check your original itinerary.",
+          "Please confirm dates and cancellation terms with reception. For a partner booking, check your original itinerary.",
           "FAQs",
           "faq",
         );
@@ -960,10 +853,22 @@
     )
       return;
     activate(a.hash.slice(1));
-    if (a.hash === "#enquire" && matchMedia("(max-width:759px)").matches) {
+    if (a.hash === "#contact" || a.hash === "#enquire") {
       e.preventDefault();
-      if (location.hash !== "#enquire") history.pushState(null, "", "#enquire");
-      jump("inquiry");
+      if (location.hash !== a.hash) {
+        try {
+          history.pushState(null, "", a.hash);
+        } catch {
+          location.hash = a.hash;
+        }
+      }
+      const target =
+        a.hash === "#enquire" && matchMedia("(max-width:759px)").matches
+          ? form
+          : $(a.hash);
+      target.tabIndex = -1;
+      target.focus({ preventScroll: true });
+      target.scrollIntoView({ behavior: "instant", block: "start" });
       return;
     }
     if (a.dataset.pane) {
@@ -1006,6 +911,24 @@
         : "1 / 2";
     };
   }
+  // Link each topic to its section in the compact desktop navigation.
+  const navGroups = new Map();
+  for (const [group, ids] of Object.entries({
+    about: ["about", "rooms"],
+    included: ["included", "services", "day-pass", "dining", "dinner"],
+    activities: [
+      "activities",
+      "trekking",
+      "birdwatching",
+      "bonfire",
+      "nearby",
+      "seasons",
+    ],
+    events: ["events", "lawns", "hall", "photography", "teams"],
+    gallery: ["gallery", "films", "reviews", "partners"],
+    directions: ["directions"],
+  }))
+    for (const id of ids) navGroups.set(id, group);
   function updateRail() {
     $("#mast").classList.toggle("scrolled", scrollY > 45);
     rail.hidden = scrollY < 45;
@@ -1015,24 +938,7 @@
     const i = sections.findLastIndex(
       (el) => !el.hidden && el.getBoundingClientRect().top <= innerHeight * 0.3,
     );
-    const group =
-      i < 2
-        ? ""
-        : i < 5
-          ? "rooms"
-          : i < 6
-            ? "day-pass"
-            : i < 8
-              ? "dining"
-              : i < 14
-                ? "activities"
-                : i < 19
-                  ? "events"
-                  : i < 23
-                    ? "gallery"
-                    : i === 26
-                      ? "contact"
-                      : "";
+    const group = navGroups.get(sections[i]?.id);
     for (const a of $$(".navlinks a")) {
       if (a.hash === "#" + group) a.setAttribute("aria-current", "location");
       else if (a.hasAttribute("aria-current"))
