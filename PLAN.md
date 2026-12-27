@@ -1,6 +1,6 @@
 # Resort and hotel | Homepage and brand plan
 
-Phase 2 approved with one addition, a dedicated Instagram Reels section. Phase 3 approved. Phase 4 approved. The interactive demo now uses revision 10 and preserves all 27 section links. The current design decisions are at the end of this document. Production details are pending verification.
+Phase 2 approved with one addition, a dedicated Instagram Reels section. Phase 3 approved. Phase 4 approved. The interactive demo now uses revision 11 and preserves all 27 section links. The current design decisions are at the end of this document. Production details are pending verification.
 
 ## Agreed scope
 One multilingual homepage for one property. Resort and hotel accommodation share the same navigation and enquiry process. Include weddings and events, direct booking-platform links and manual follow-up by staff. Support English, Hindi and Marathi. No separate detail pages, backend, admin panel, accounts, live inventory, payments or hotel operations software.
@@ -122,15 +122,24 @@ The approved creative direction is a boutique travel editorial. Let guests recog
 
 ## Colour roles
 
+Use the client logo as a colour reference. The light tints are for large surfaces, with deeper shades for text, icons and interactive controls. Keep the existing demo identity until the property identity is confirmed.
+
 | Role | Colour | Use |
 |---|---|---|
-| White | `#FFFFFF` | Header, reading surfaces and reversed text |
-| Mist | `#F1F6FD` | Secondary surfaces and general enquiry form |
-| Sky | `#EDF6FF` | Service and outing sections |
-| Ink | `#102C52` | Primary text |
-| Blue | `#1359B8` | Contact buttons, selected links and facility icons |
-| Navy | `#092447` | Footer |
-| Slate | `#465E7A` | Supporting copy |
+| White | `#FFFFFF` | Reading surfaces, inputs and reversed text |
+| Haze | `#F6FBFE` | Fixed navigation |
+| Mist | `#EFF8FD` | Facilities strip, venues and map surround |
+| Sky | `#E5F5FD` | Services and visit enquiry |
+| Meadow | `#F1F9EC` | Dining, nature, guest reviews and partners |
+| Soft meadow | `#F6FBF2` | Nearby outings and contact form |
+| Ink | `#113D56` | Primary text |
+| Slate | `#456473` | Secondary text |
+| Lake blue | `#0775AD` | Primary action, facility icons and selected options |
+| Strong blue | `#055B89` | Contact links, hover and keyboard focus |
+| Deep blue | `#0B5076` | Footer |
+| Leaf | `#509938` | Illustrations, progress indicator and active underlines |
+| Deep leaf | `#366F32` | Small labels and selected icons |
+| Light leaf | `#C7F1AC` | Photo tour, lake emblem and selection highlights |
 
 Check heading contrast against each photo crop. Preserve visible keyboard focus.
 
@@ -220,3 +229,9 @@ Use the lake, mango orchard and verandah as the visual references. The full-widt
 - Highlight one contact action in the header. Show opening hours, location and contact methods alongside the question form. Guests can choose the visit form for specific plans.
 - Use white, pale blue and navy surfaces with blue actions and a consistent heading scale. Keep all 27 sections and their existing anchors.
 - Check the three languages, forms, section links and mobile layouts before publishing. The client demo still needs approved information, media, contact details and listing URLs.
+
+## Revision 11 | Logo-inspired palette
+
+- Follow the blue and green colour roles above across the 27 topics, mobile menu, photo viewer, property map and visit forms. Keep the six shortcuts, navigation order, wording and contact flow unchanged.
+- Set shared colours in the root variables in public/style.css. Keep the browser theme, favicon and embedded map in sync with the palette.
+- Check desktop and mobile views in English, Hindi and Marathi, including controls on light surfaces, selected states and text over photos.

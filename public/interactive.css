@@ -12,10 +12,10 @@
   border: 0;
   background: var(--paper);
   color: var(--ink);
-  box-shadow: 0 32px 85px #00160e35;
+  box-shadow: 0 32px 85px #002b4038;
 }
 #panel::backdrop {
-  background: #03170fc4;
+  background: #042b40b8;
   backdrop-filter: blur(7px);
 }
 #panel[open] {
@@ -87,7 +87,7 @@ html:has(dialog[open]) {
 }
 #panel .draft {
   padding: 18px;
-  background: #f1f6fd;
+  background: var(--mist);
   white-space: pre-wrap;
   overflow-wrap: anywhere;
   font:
@@ -117,8 +117,8 @@ html:has(dialog[open]) {
 #panel.media {
   width: min(980px, 95vw);
   max-height: 95dvh;
-  background: #102b23;
-  color: ivory;
+  background: #0a394f;
+  color: var(--paper);
 }
 #panel.media .modal {
   padding: 0;
@@ -131,7 +131,7 @@ html:has(dialog[open]) {
   object-fit: contain;
   width: 100%;
   height: 68dvh;
-  background: #081911;
+  background: #082938;
 }
 #panel.media.portrait img {
   object-fit: cover;
@@ -155,7 +155,7 @@ html:has(dialog[open]) {
   min-height: 42px;
 }
 .media small {
-  color: #c6e3ff;
+  color: var(--leaf-light);
   font-size: 13px;
   white-space: nowrap;
 }
@@ -213,7 +213,7 @@ html:has(dialog[open]) {
   .button:hover,
   .outline:hover,
   .form .button:hover {
-    background: #083e88;
+    background: var(--blue-strong);
     color: #fff;
   }
   .link:hover,
@@ -231,7 +231,7 @@ html:has(dialog[open]) {
   }
   .ftypes button[aria-pressed="false"]:hover,
   .switch-head a:not([aria-current]):hover {
-    background: #e2efff;
+    background: var(--meadow);
     color: var(--ink);
   }
 }
