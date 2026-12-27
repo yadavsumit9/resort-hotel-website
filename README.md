@@ -1,6 +1,6 @@
 # Aamvera · Resort and Hotel
 
-A single-page client demo for a resort and hotel in Mulshi. The design follows revision 07. It runs without a backend, build step, API keys, accounts, analytics or payment processing.
+A single-page client demo for a resort and hotel in Mulshi. Revision 08 presents the 27 topics in eight main groups. It runs without a backend, build step, API keys, accounts, analytics or payment processing.
 
 ## Preview
 
@@ -14,7 +14,7 @@ Visit http://localhost:4173/. Vercel serves the public folder directly. Only fil
 
 - public/index.html contains the 27 sections, prices and English content. Preserve section IDs when editing shortcuts. PLAN.md describes the intended order.
 - public/style.css defines the base layouts. public/interactive.css adds the responsive controls, motion and language overrides.
-- public/app.js manages navigation, touch and keyboard galleries, sample stories, enquiry drafts, date validation and the message preview. There is no database or availability check. A guest must send the message themselves.
+- public/app.js manages navigation, touch and keyboard galleries, sample stories, five visit enquiry drafts, general reception questions, date validation and the WhatsApp preview. There is no database or availability check. A guest must send the message themselves.
 - public/languages.js maps English text to Hindi and Marathi. Update corresponding keys after any edits. Get native-speaker approval before publication.
 - public/settings.js collects property contacts and destinations. Zero links are required for the demo. Only verified property-specific links should be added. Use the number with country code and digits only for WhatsApp.
 - public/photos contains illustrative AI-generated photography. public/fonts and public/licenses.txt include local fonts and icon notices.

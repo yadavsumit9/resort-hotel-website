@@ -113,7 +113,7 @@
     if (
       !norm(node.data) ||
       el.closest(
-        "script,style,svg:not(.atlas),dialog,.lang,h2,.prompt,#party,#current",
+        "script,style,svg:not(.atlas),dialog,.lang,h2,.prompt,#party,.date-display,.dates em,.pager,.other-photo",
       )
     )
       continue;
@@ -125,8 +125,9 @@
     labels.push([el, el.getAttribute("aria-label")]);
   function setLang(code) {
     const anchor =
-      sections.filter((el) => el.getBoundingClientRect().top < 100).at(-1) ||
-      sections[0];
+      sections
+        .filter((el) => !el.hidden && el.getBoundingClientRect().top < 100)
+        .at(-1) || sections[0];
     const before = anchor.getBoundingClientRect().top;
     lang = code;
     document.documentElement.lang = code === "en" ? "en-IN" : code;
@@ -143,6 +144,7 @@
       el.setAttribute("aria-label", tr(helperNames[i])),
     );
     $("#error").textContent = "";
+    $("#contact-error").textContent = "";
     renderType(type);
     partyLabel();
     updateRail();
@@ -207,13 +209,27 @@
   function menu() {
     modal("Explore Aamvera", "menu");
     const list = make("div", null, "options");
-    for (const i of [
-      0, 2, 4, 5, 6, 8, 9, 12, 14, 16, 19, 20, 21, 22, 23, 24, 25, 26,
+    for (const [title, start, end] of [
+      ["Stays", 0, 5],
+      ["Food & leisure", 6, 8],
+      ["Outdoors", 9, 13],
+      ["Events", 14, 18],
+      ["Photos & reviews", 19, 22],
+      ["Plan your visit", 23, 26],
     ]) {
-      const link = make("a", tr(menuNames[i]));
-      link.href = "#" + sections[i].id;
-      link.addEventListener("click", () => close());
-      list.append(link);
+      const group = make("div");
+      group.append(make("h3", tr(title)));
+      for (let i = start; i <= end; i++) {
+        const link = make("a", tr(menuNames[i]));
+        link.href = "#" + sections[i].id;
+        link.onclick = (e) => {
+          e.preventDefault();
+          close();
+          navigate(sections[i].id);
+        };
+        group.append(link);
+      }
+      list.append(group);
     }
     content.append(list);
   }
@@ -390,47 +406,60 @@
       id: prefix + (k === "rooms" ? "roomCount" : k),
       required: true,
     });
+    if (!prefix) input.setAttribute("aria-describedby", "error");
     label.append(make("span", tr(name)), input);
     return label;
   }
+  const fieldId = (k) => (k === "rooms" ? "roomCount" : k);
   function partyLabel() {
+    const stay = type === "stay";
+    const n = stay
+      ? +$("#adults").value + +$("#children").value
+      : +$("#guests").value;
+    const r = stay ? +$("#roomCount").value : 0;
     $("#party").textContent =
-      +counts.adults +
-      +counts.children +
+      n +
       " " +
-      tr("Guests") +
-      " · " +
-      counts.rooms +
-      " " +
-      tr("Rooms");
+      tr(n === 1 ? "Guest" : "Guests") +
+      (stay ? " · " + r + " " + tr(r === 1 ? "Room" : "Rooms") : "");
   }
   function editParty() {
-    modal("Guests & rooms");
+    const stay = type === "stay",
+      fields = stay ? Object.keys(counts) : ["guests"];
+    modal(stay ? "Guests & rooms" : "Guests");
     const group = make("div", null, "partyform");
-    Object.keys(counts).forEach((k) =>
-      group.append(numberField(k, counts[k], "quick-")),
-    );
+    for (const k of fields)
+      group.append(numberField(k, $("#" + fieldId(k)).value, "quick-"));
     const actions = make("div", null, "actions");
+    const error = make("p", null, "form-help");
+    error.setAttribute("role", "alert");
     actions.append(
       btn(
         "Apply",
         () => {
           for (const input of $$("input", group))
             if (!input.reportValidity()) return;
-          for (const k of Object.keys(counts)) {
-            counts[k] = +$("#quick-" + (k === "rooms" ? "roomCount" : k)).value;
-            if (type === "stay")
-              $("#" + (k === "rooms" ? "roomCount" : k)).value = counts[k];
-            else if (drafts.stay)
-              drafts.stay[k === "rooms" ? "roomCount" : k] = String(counts[k]);
+          if (
+            stay &&
+            +$("#quick-roomCount").value > +$("#quick-adults").value
+          ) {
+            error.textContent = tr("Choose at least one adult per room.");
+            $("#quick-roomCount").focus();
+            return;
           }
+          for (const k of fields) {
+            const el = $("#" + fieldId(k));
+            el.value = $("#quick-" + fieldId(k)).value;
+            el.removeAttribute("aria-invalid");
+          }
+          $("#error").textContent = "";
           partyLabel();
           close();
         },
         "button",
       ),
     );
-    content.append(group, actions);
+    content.append(group, error, actions);
   }
   let started = false;
   function saveDraft() {
@@ -455,6 +484,22 @@
     }
     $("#date").disabled = $("#flex").checked;
     $("#checkout").disabled = type !== "stay" || $("#flex").checked;
+    for (const input of $$(".dates input")) {
+      const txt = $("#flex").checked
+        ? tr("Flexible")
+        : input.value
+          ? dateStr(input.value)
+          : tr("Select date");
+      $(".date-display", input.parentElement).textContent = txt;
+    }
+  }
+  function dateStr(v) {
+    return new Intl.DateTimeFormat(lang + "-IN", {
+      year: "numeric",
+      month: "short",
+      day: "numeric",
+      timeZone: "UTC",
+    }).format(new Date(v + "T00:00:00Z"));
   }
   function renderType(target, preferred) {
     saveDraft();
@@ -474,8 +519,26 @@
       ...Object.entries(list).map(([v, label]) => new Option(tr(label), v)),
     );
     $("#option").value = preferred || d.option || Object.keys(list)[0];
-    $("#date").value = d.date ?? (stay ? $("#arrival").value : "");
-    $("#checkout").value = stay ? (d.checkout ?? $("#departure").value) : "";
+    $("#quick-type").value = type;
+    $("#departure").closest("label").hidden = !stay;
+    $(".dates").classList.toggle("other", !stay);
+    $(".partywrap em").textContent = tr(stay ? "Guests & rooms" : "Guests");
+    $("em", $("#arrival").parentElement).textContent = tr(
+      stay ? "Check-in" : "Visit date",
+    );
+    $("em", $("#departure").parentElement).textContent = tr("Check-out");
+    $(".visitpick em").textContent = tr("Type of visit");
+    $("#arrival").setAttribute(
+      "aria-label",
+      tr(stay ? "Check-in" : "Visit date"),
+    );
+    $("#date").value = $("#arrival").value = d.date || "";
+    $("#checkout").value = $("#departure").value = stay ? d.checkout || "" : "";
+    $("#time-wrap").hidden = stay || type === "day";
+    $("#visit-time").value = d["visit-time"] || "";
+    $$("[aria-invalid]", form).forEach((el) =>
+      el.removeAttribute("aria-invalid"),
+    );
     $("#flex").checked = d.flex || false;
     $("#notes").value = d.notes ?? "";
     const fields = stay ? Object.keys(counts) : ["guests"];
@@ -488,58 +551,56 @@
         ),
       ),
     );
+    partyLabel();
     limits();
   }
   function syncDates(source) {
-    const fromQuick = source === "arrival" || source === "departure";
-    if (!fromQuick && type !== "stay") {
-      limits();
-      return;
-    }
-    const a = $(fromQuick ? "#arrival" : "#date"),
-      b = $(fromQuick ? "#departure" : "#checkout");
-    if (
-      (source === "date" || source === "arrival") &&
-      b.value &&
-      b.value <= a.value
-    )
+    const quick = ["arrival", "departure"].includes(source);
+    const a = $(quick ? "#arrival" : "#date"),
+      b = $(quick ? "#departure" : "#checkout");
+    if (["arrival", "date"].includes(source) && b.value && b.value <= a.value)
       b.value = "";
-    if (fromQuick && type !== "stay") {
-      drafts.stay = {
-        ...drafts.stay,
-        date: a.value,
-        checkout: b.value,
-        flex: false,
-      };
-    } else {
-      $(fromQuick ? "#date" : "#arrival").value = a.value;
-      $(fromQuick ? "#checkout" : "#departure").value = b.value;
-      if (fromQuick) $("#flex").checked = false;
-    }
+    $(quick ? "#date" : "#arrival").value = a.value;
+    $(quick ? "#checkout" : "#departure").value = b.value;
+    if (quick) $("#flex").checked = false;
+    $("#error").textContent = "";
+    for (const el of [$("#date"), $("#checkout")])
+      el.removeAttribute("aria-invalid");
     limits();
   }
+  $(".partywrap").onclick = (e) => {
+    if (!e.target.closest("#party")) $("#party").click();
+  };
+  $(".visitpick").onclick = (e) => {
+    const select = $("#quick-type");
+    if (!e.target.closest("select") && select.showPicker) {
+      try {
+        select.showPicker();
+        e.preventDefault();
+      } catch {}
+    }
+  };
+  $("#quick-type").onchange = (e) => renderType(e.target.value);
   for (const id of ["arrival", "departure", "date", "checkout"])
     $("#" + id).onchange = () => syncDates(id);
-  $("#flex").onchange = limits;
+  $("#flex").onchange = () => syncDates("flex");
   form.addEventListener("input", (e) => {
     $("#error").textContent = "";
-    if (
-      type === "stay" &&
-      ["adults", "children", "roomCount"].includes(e.target.id) &&
-      e.target.validity.valid
-    ) {
-      counts[e.target.id === "roomCount" ? "rooms" : e.target.id] =
-        +e.target.value;
+    e.target.removeAttribute("aria-invalid");
+    if (e.target.closest("#partyFields") && e.target.validity.valid)
       partyLabel();
-    }
   });
   function review(e) {
     e.preventDefault();
     limits();
     const fail = (el, msg) => {
       $("#error").textContent = tr(msg);
+      el.setAttribute("aria-invalid", "true");
       el.focus();
     };
+    $$("#inquiry [aria-invalid]").forEach((el) =>
+      el.removeAttribute("aria-invalid"),
+    );
     const name = $("#guest").value.trim();
     if (!name) return fail($("#guest"), "Please enter your name.");
     const stay = type === "stay",
@@ -550,22 +611,17 @@
       return fail(start, "Choose today or a future date.");
     if (stay && !flex && !end.checkValidity())
       return fail(end, "Check-out must be after check-in.");
+    if (!$("#time-wrap").hidden && !$("#visit-time").checkValidity())
+      return fail($("#visit-time"), "Choose a valid time or leave it blank.");
     const party = $$("#partyFields input");
     for (const n of party)
       if (!n.checkValidity()) return fail(n, "Check your guest count.");
     if (stay && +$("#roomCount").value > +$("#adults").value)
       return fail($("#roomCount"), "Choose at least one adult per room.");
-    const dateStr = (v) =>
-      new Intl.DateTimeFormat(lang + "-IN", {
-        year: "numeric",
-        month: "short",
-        day: "numeric",
-        timeZone: "UTC",
-      }).format(new Date(v + "T00:00:00Z"));
     const lines = [
       tr("Hello") + " " + cfg.name + "!",
       tr("Name") + " — " + name,
-      tr("Visit") + " — " + $(".ftypes [aria-pressed=true]").textContent,
+      tr("Visit") + " — " + norm($(".ftypes [aria-pressed=true]").textContent),
     ];
     if (type !== "day")
       lines.push(
@@ -579,6 +635,8 @@
         : tr(stay ? "Check-in" : "Visit date") + " — " + dateStr(start.value),
     );
     if (stay && !flex) lines.push(tr("Check-out") + " — " + dateStr(end.value));
+    if (!$("#time-wrap").hidden && $("#visit-time").value)
+      lines.push(tr("Preferred time") + " — " + $("#visit-time").value);
     for (const input of party)
       lines.push(
         tr(numberSpec[input.id === "roomCount" ? "rooms" : input.id][0]) +
@@ -588,8 +646,42 @@
     if ($("#notes").value.trim())
       lines.push(tr("Requests") + " — " + $("#notes").value.trim());
     lines.push(tr("Please confirm availability and the total price."));
+    present(lines, "Review your enquiry");
+  }
+  const question = $("#question");
+  question.oninput = (e) => {
+    $("#contact-error").textContent = "";
+    e.target.removeAttribute("aria-invalid");
+  };
+  for (const el of [$("#from"), $("#question-text")])
+    el.setAttribute("aria-describedby", "contact-error");
+  question.onsubmit = (e) => {
+    e.preventDefault();
+    for (const [sel, msg] of [
+      ["#from", "Please enter your name."],
+      ["#question-text", "Please enter your question."],
+    ]) {
+      const el = $(sel);
+      if (!el.value.trim()) {
+        $("#contact-error").textContent = tr(msg);
+        el.setAttribute("aria-invalid", "true");
+        el.focus();
+        return;
+      }
+    }
+    present(
+      [
+        tr("Hello") + " " + cfg.name + "!",
+        tr("Name") + " — " + $("#from").value.trim(),
+        tr("Topic") + " — " + $("#topic").value,
+        $("#question-text").value.trim(),
+      ],
+      "Review your question",
+    );
+  };
+  function present(lines, title) {
     const text = lines.join("\n");
-    modal("Review your enquiry");
+    modal(title);
     const msg = make("div", text, "draft");
     const actions = make("div", null, "actions");
     const direct = !cfg.demo && /^\d{7,15}$/.test(cfg.whatsapp);
@@ -631,9 +723,9 @@
   }
   form.onsubmit = review;
   function openDestination(key) {
-    if (key === "whatsapp" && !cfg.whatsapp) {
-      jump("enquire");
-      $("#guest").focus({ preventScroll: true });
+    if (key === "whatsapp" && (cfg.demo || !cfg.whatsapp)) {
+      jump("contact");
+      $("#from").focus({ preventScroll: true });
       return;
     }
     let dest = cfg.links[key];
@@ -659,8 +751,16 @@
     info(
       title,
       "The property has not supplied this contact or listing. You can still explore the demo.",
-      key === "instagram" ? "Resort tour" : "Booking enquiry",
-      key === "instagram" ? "films" : "enquire",
+      key === "instagram"
+        ? "Resort tour"
+        : ["call", "email"].includes(key)
+          ? "Send a question"
+          : "Booking enquiry",
+      key === "instagram"
+        ? "films"
+        : ["call", "email"].includes(key)
+          ? "contact"
+          : "enquire",
     );
   }
   document.addEventListener("click", (e) => {
@@ -729,26 +829,116 @@
         openDestination(key);
     }
   });
+  // A plain hash is enough to open and share a specific activity or venue.
+  function activate(id) {
+    const pane = document.getElementById(id);
+    const group = pane?.closest(".switcher");
+    if (!group || !pane.matches(".chapter")) return;
+    for (const el of $$(".chapter", group)) el.hidden = el !== pane;
+    for (const a of $$("[data-pane]", group)) {
+      a.setAttribute("aria-controls", a.dataset.pane);
+      if (a.dataset.pane === id) a.setAttribute("aria-current", "true");
+      else a.removeAttribute("aria-current");
+    }
+    tick();
+  }
+  function navigate(id) {
+    activate(id);
+    if (location.hash !== "#" + id) location.hash = id;
+    else jump(id);
+  }
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest('a[href^="#"]');
+    if (
+      !a ||
+      e.defaultPrevented ||
+      e.ctrlKey ||
+      e.metaKey ||
+      e.shiftKey ||
+      e.altKey
+    )
+      return;
+    activate(a.hash.slice(1));
+    if (a.hash === "#enquire" && matchMedia("(max-width:759px)").matches) {
+      e.preventDefault();
+      if (location.hash !== "#enquire") history.pushState(null, "", "#enquire");
+      jump("inquiry");
+      return;
+    }
+    if (a.dataset.pane) {
+      e.preventDefault();
+      try {
+        history.replaceState(null, "", a.hash);
+      } catch {}
+      const header = a.closest(".switch-head");
+      const y = header.getBoundingClientRect().top;
+      if (y < $("#mast").offsetHeight || y > innerHeight * 0.48)
+        header.scrollIntoView({ block: "start" });
+    }
+  });
+  let pending = false;
+  for (const g of $$(".switcher")) activate($(".chapter", g).id);
+  function revealHash() {
+    const id = location.hash.slice(1);
+    const el = document.getElementById(id);
+    if (!el?.closest(".switcher")) return;
+    activate(id);
+    el.scrollIntoView({ block: "start", behavior: "instant" });
+  }
+  addEventListener("hashchange", revealHash);
+  if (location.hash) requestAnimationFrame(revealHash);
+  let frame = 0;
+  const pictures = $$(".hero-frames img");
+  for (const el of $$("[data-frame]"))
+    el.onclick = () => {
+      frame = (frame + +el.dataset.frame + pictures.length) % pictures.length;
+      pictures[0].classList.toggle("inactive", frame !== 0);
+      pictures.forEach((img, i) => img.classList.toggle("active", frame === i));
+      $(".pager span").textContent = String(frame + 1).padStart(2, "0");
+    };
+  for (const fig of $$(".rooms figure")) {
+    const images = $$("img", fig);
+    fig.onclick = () => {
+      for (const img of images) img.hidden = !img.hidden;
+      $(".other-photo span", fig).textContent = images[0].hidden
+        ? "2 / 2"
+        : "1 / 2";
+    };
+  }
   function updateRail() {
-    const i = Math.max(
-      0,
-      sections.findLastIndex(
-        (el) => el.getBoundingClientRect().top <= innerHeight * 0.32,
-      ),
+    $("#mast").classList.toggle("scrolled", scrollY > 45);
+    rail.hidden = scrollY < 45;
+    rail.value =
+      scrollY /
+      Math.max(1, document.documentElement.scrollHeight - innerHeight);
+    const i = sections.findLastIndex(
+      (el) => !el.hidden && el.getBoundingClientRect().top <= innerHeight * 0.3,
     );
-    const shown =
-      scrollY > $(".mainphoto").offsetHeight &&
-      $("#enquire").getBoundingClientRect().top > 90;
-    rail.hidden = !shown;
-    if (shown) {
-      const txt = tr(menuNames[i]);
-      if ($("#current").textContent !== txt) $("#current").textContent = txt;
-      $("progress", rail).value =
-        scrollY /
-        Math.max(1, document.documentElement.scrollHeight - innerHeight);
+    const group =
+      i < 2
+        ? ""
+        : i < 5
+          ? "rooms"
+          : i < 6
+            ? "day-pass"
+            : i < 8
+              ? "dining"
+              : i < 14
+                ? "activities"
+                : i < 19
+                  ? "events"
+                  : i < 23
+                    ? "gallery"
+                    : i === 26
+                      ? "contact"
+                      : "";
+    for (const a of $$(".navlinks a")) {
+      if (a.hash === "#" + group) a.setAttribute("aria-current", "location");
+      else if (a.hasAttribute("aria-current"))
+        a.removeAttribute("aria-current");
     }
   }
-  let pending = false;
+
   function tick() {
     if (!pending) {
       pending = true;

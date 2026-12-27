@@ -1,12 +1,12 @@
 # Resort and hotel | Homepage and brand plan
 
-Phase 2 approved with one addition, a dedicated Instagram Reels section. Phase 3 approved. Phase 4 approved. Phase 5 revision 07 is the basis of the 27-section interactive demo. Production details are pending verification.
+Phase 2 approved with one addition, a dedicated Instagram Reels section. Phase 3 approved. Phase 4 approved. The interactive demo now uses revision 08 with 27 topics in eight main groups. Production details are pending verification.
 
 ## Agreed scope
 One multilingual homepage for one property. Resort and hotel accommodation share the same navigation and enquiry process. Include weddings and events, direct booking-platform links and manual follow-up by staff. Support English, Hindi and Marathi. No separate detail pages, backend, admin panel, accounts, live inventory, payments or hotel operations software.
 
 ## Navigation
-The logo returns to the beginning. Show Rooms, Services, Day pass, Dining, Activities, Events, Gallery and Location when supported by verified content. Keep language and Booking enquiry available on phones. Preserve the guest’s place and draft when switching languages. Localize controls, errors, dates, terms and messages.
+The logo returns to the beginning. Show Stays, Day pass, Dining, Experiences, Events, Gallery and Contact. Give the full menu an entry for every section, including location and services. Keep language and Booking enquiry available on phones. Preserve the guest’s place and draft when switching languages. Localize controls, errors, dates, terms and messages.
 
 ## Homepage content in reading order
 
@@ -18,7 +18,7 @@ Revision 07 expands the design review from 12 sections to 27 candidates in six g
 |---|---|---|
 | 1. Welcome to Aamvera | Where is Aamvera, and what can I do here? | Show the name, place and shortcuts for stays, day visits, dining and events. Booking enquiry goes straight to section 26. |
 | 2. About the property | Are the hotel and resort in the same place? | Use a view over the grounds to show that the hotel and resort share a restaurant, pool and orchard. |
-| 3. Rooms & cottages | Which room suits me and how much does it cost? | Match room and cottage photos, rates, taxes, occupancy and bed types. Keep optional dates and guests beside the comparison. |
+| 3. Rooms & cottages | Which room suits me and how much does it cost? | Match room and cottage photos, rates, taxes, occupancy and bed types. Carry the visit dates and guest count from the opening visit selector into the enquiry. |
 | 4. What both rates include | What does the overnight rate include? | Separate inclusions, chargeable extras and packages. Link to access and family questions. |
 | 5. Guest services | What can the team arrange for my visit? | Identify how reception can help with housekeeping, luggage, pickups, meals and access. Confirm the availability and cost of each service. |
 | 6. Resort day pass | Can I visit without booking a room? | List the visit window, tea, pool time, lunch, walk and exclusions. Start a day enquiry without requiring a room. |
@@ -67,17 +67,17 @@ Revision 07 expands the design review from 12 sections to 27 candidates in six g
 | 24. Location & directions | How do I get there and find my way around? | Use the verified Google Maps arrival pin and a separate estate map. Show road, rail and airport options. |
 | 25. Guest questions | What do I need to know before arriving? | Answer arrival, departure, family, access, swimming and cancellation questions. Keep conditions current. |
 | 26. Direct booking enquiry | How do I ask for a quote on WhatsApp? | Share one form across stays, day passes, dining, activities and events. Review the message before WhatsApp. Staff confirm manually. |
-| 27. Contact & footer | Where can I find contact details and policies? | Provide the address, reception hours, phone, email, Instagram, privacy, terms, languages and a return to the top. |
+| 27. Contact & footer | Where can I find contact details and policies? | Provide a separate question form, the address, reception hours, phone, email, Instagram, privacy, terms, languages and a return to the top. |
 
 Use optional sections only when supported by approved content. Remove empty navigation links and expired offers. Keep the entire flow on one page except external services.
 
 ## Proposed enquiry flow
-- One shared form. Every entry point retains dates and guest counts and selects the appropriate interest. Allow general questions without dates.
+- One form handles the five choices for planning a visit. Keep dates and guest counts for each choice. A second form handles general questions without dates.
 - Stay enquiry — first name, arrival and departure or flexible dates, adults, children, rooms, optional room preference and notes.
 - Day pass enquiry — name, date and party size. Dining enquiry — name, date, meal time, party size and optional notes. Neither requires a room.
 - Activity enquiry — name, requested activity or outing, preferred date, group size and notes. Preselect the activity where possible. Confirm weather and fees with the team.
 - Event enquiry — first name, occasion, preferred date or flexible dates, approximate attendance and optional notes. Do not require room fields.
-- General enquiry — first name and question. Request a callback number only if different from the WhatsApp sender.
+- General enquiry — first name, topic and question.
 - Validate dates in property local time, departure after arrival and positive counts where required. Keep guest data in memory only. Exclude contact details and notes from analytics.
 - Show an editable message summary and explain the WhatsApp handoff. Continue to WhatsApp opens a draft for the verified business number. Guests must press Send there. Do not claim delivery, availability or confirmation. Provide copy and call alternatives.
 - MakeMyTrip and Goibibo links go to verified property listings. Staff handle direct follow-up. Partner bookings follow partner rules.
@@ -149,7 +149,7 @@ Scale between breakpoints and wrap naturally. Use 1.55 body line height in Engli
 - Let photographs run to clean edges. Use a 4 px radius on controls, 48 px minimum touch height, 8 px spacing increments and readable line lengths. Use simple Lucide outline icons alongside labels. Primary enquiry buttons use forest with ivory text. Secondary links use a visible underline. The language switcher reads English / हिंदी / मराठी.
 - Prefer one clear action per section. WhatsApp branding belongs on the handoff. Avoid implied instant confirmation.
 
-# Phase 5 | Revision 07 for review
+# Phase 5 | Archived revision 07 for review
 
 The table at the top of this file is the current homepage order. The private review PDF opens with a linked index and pairs desktop and phone layouts across 27 section pages. Mark Keep, Revise or Remove once per section and add a note when helpful. The guest sees plain headings without planning numbers. Earlier reference decisions remain background for the design.
 
@@ -184,7 +184,24 @@ Review the 27 candidates, remove unapproved options and update links and navigat
 # Phase 6 | Interactive landing page
 
 - The current static build lives in public/. All 27 sections follow the Phase 5 order. The design PDF remains a historical mockup.
-- The enquiry rail follows the active section. Use the menu and shortcuts to jump directly to an activity, venue, stay or meal. Photos use a keyboard and touch viewer. The director tour and reels use sample photographs until actual media is available.
+- A fixed header highlights the current area and keeps the enquiry link in view. Use the menu and shortcuts to jump directly to an activity, venue, stay or meal. Photos use a keyboard and touch viewer. The director tour and reels use sample photographs until actual media is available.
 - English, Hindi and Marathi share the same page, gallery and five enquiry types. Only the language preference is stored between visits. Validate dates in India time, preserve form drafts within a visit and present a readable summary before opening WhatsApp.
 - Until the team supplies a verified WhatsApp number, sharing opens the recipient chooser. No enquiry is automatically sent. Demo enquiries are not reservations. External review and partner actions explain missing listings.
 - Short entrance animations respect reduced motion. Release checks and configuration are documented in README.md. Supply authentic media, feedback, links, translations, contacts and policies before switching to guest use.
+
+## Revision 08 | Guest journey
+
+The quick planner and four photo shortcuts introduce the property. The 27 topics remain individually addressable. Each numbered heading marks a new part of the visit.
+
+| Group | What the guest can do |
+| --- | --- |
+| 01 Overnight stays | Compare room types, photos, nightly rates, included amenities, extras and guest services. |
+| 02 Day visits | Follow the itinerary and check admission conditions. |
+| 03 Dining | Check meal times and request a table or private dinner. |
+| 04 Activities | Check pool access, choose a guided activity or plan a seasonal outing. |
+| 05 Celebrations | Compare lawns, the function hall, photo shoots and team visits. |
+| 06 Photos and guest feedback | Explore the gallery and tour, then check review and booking options. |
+| 07 Travel | Review directions, the grounds and common guest questions. |
+| 08 Direct enquiries | Request a quote or ask reception a general question. The footer repeats contact routes, policies and key destinations. |
+
+The visit selector synchronises dates and guest counts with the relevant form. From a phone, a selected room or experience opens the booking fields directly. Preserve separate drafts, travel dates and optional times when switching enquiry types. A guest can edit, copy or open a WhatsApp draft. Nothing is sent automatically. Use tests/smoke.py to check the responsive layouts, localisation, forms, deep links and media viewer before publishing changes.
