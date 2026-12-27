@@ -19,60 +19,17 @@
     step = 0,
     frame = 0,
     last = 0;
-  const toggle = get(".toggle");
-  const icon = (d, size = 18) =>
-    '<svg aria-hidden="true" width="' +
-    size +
-    '" height="' +
-    size +
-    '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="' +
-    d +
-    '"/></svg>';
   const lang = (en, hi, mr) =>
     ({ hi, mr })[document.documentElement.lang] || en;
-  function controls() {
-    toggle.innerHTML = icon(
-      paused ? "M7 4L20 12 7 20Z" : "M9 5v14M15 5v14",
-      16,
-    );
-    toggle.setAttribute(
-      "aria-label",
-      paused
-        ? lang("Play", "चलाएँ", "सुरू करा")
-        : lang("Pause", "रोकें", "थांबवा"),
-    );
-  }
   function render() {
     get("h2").textContent = lang(
       "Loved by our guests.",
       "मेहमानों की पसंद",
       "पाहुण्यांची पसंती",
     );
-    get("p").textContent = lang(
-      "Across leading travel platforms.",
-      "प्रमुख ट्रैवल प्लेटफ़ॉर्म पर",
-      "प्रमुख प्रवास संकेतस्थळांवर",
-    );
     get("small").textContent = cfg.demo
       ? lang("Sample ratings", "नमूना रेटिंग", "नमुना रेटिंग")
       : "";
-    for (const [selector, label, path] of [
-      [
-        ".previous",
-        lang("Previous platform", "पिछला", "मागील"),
-        "M20 12H4m7-7-7 7 7 7",
-      ],
-      [
-        ".next",
-        lang("Next platform", "अगला", "पुढील"),
-        "M4 12h16m-7-7 7 7-7 7",
-      ],
-    ]) {
-      const button = get(selector);
-      button.setAttribute("aria-label", label);
-      button.innerHTML = icon(path);
-    }
-    controls();
     track.replaceChildren();
     for (const p of items) {
       const a = document.createElement("a");
@@ -89,11 +46,8 @@
               cfg.name +
               " reviews",
           );
-      const [score, total] = cfg.demo ? p.sample : [p.score, p.total];
-      const rated = score > 0 && score <= p.scale && total > 0;
-      const detail = rated
-        ? total + " " + lang("reviews", "समीक्षाएँ", "अभिप्राय")
-        : lang("View listing", "विवरण देखें", "तपशील पहा");
+      const score = cfg.demo ? p.sample[0] : p.score;
+      const rated = Number.isFinite(score) && score > 0 && score <= p.scale;
       const action = verified
         ? lang("Open listing", "विवरण खोलें", "तपशील उघडा")
         : lang("Search for reviews", "समीक्षाएँ खोजें", "अभिप्राय शोधा");
@@ -104,7 +58,6 @@
           p.name,
           get("small").textContent,
           rated ? score + "/" + p.scale : "",
-          detail,
           action,
         ]
           .filter(Boolean)
@@ -122,11 +75,6 @@
           p.scale +
           "</span>";
       }
-      a.innerHTML +=
-        '<span class="rating-detail">' +
-        detail +
-        icon("M5 19 19 5M6 5h13v13", 13) +
-        "</span>";
       a.querySelectorAll(".rating-stars i").forEach((star, i) =>
         star.style.setProperty(
           "--amount",
@@ -171,32 +119,13 @@
       !hover &&
       !drag &&
       !document.hidden &&
-      !track.matches(":focus-within") &&
+      !track.matches(":has(:focus-visible)") &&
       !document.querySelector("dialog[open]")
     ) {
       last = performance.now();
       frame = requestAnimationFrame(tick);
     }
   }
-  function stop() {
-    paused = true;
-    controls();
-    sync();
-  }
-  toggle.onclick = () => {
-    paused = !paused;
-    controls();
-    sync();
-  };
-  for (const [sel, dir] of [
-    [".previous", -1],
-    [".next", 1],
-  ])
-    get(sel).onclick = () => {
-      stop();
-      offset = (Math.round(offset / step) + dir) * step;
-      paint();
-    };
   view.onpointerenter = (e) => {
     hover = e.pointerType === "mouse";
     sync();
@@ -249,7 +178,8 @@
   };
   track.onfocusout = () => requestAnimationFrame(sync);
   motion.onchange = () => {
-    if (motion.matches) stop();
+    paused = motion.matches;
+    sync();
   };
   document.addEventListener("visibilitychange", sync);
   render();
