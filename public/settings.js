@@ -1,7 +1,7 @@
 // Replace demo content, verify each listing, then set demo to false.
 window.property = {
   demo: true,
-  name: "Aamvera Resort & Hotel",
+  name: "Paresh Holiday Resort",
   whatsapp: "", // international number, digits only
   phone: "",
   email: "",

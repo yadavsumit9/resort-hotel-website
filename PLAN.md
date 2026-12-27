@@ -1,12 +1,13 @@
 # Resort and hotel | Homepage and brand plan
 
-Phase 2 approved with one addition, a dedicated Instagram Reels section. Phase 3 approved. Phase 4 approved. The interactive demo now uses revision 11 and preserves all 27 section links. The current design decisions are at the end of this document. Production details are pending verification.
+Phase 2 approved with one addition, a dedicated Instagram Reels section. Phase 3 approved. Phase 4 approved. The interactive demo now uses revision 12 and preserves all 27 section links. The current design decisions are at the end of this document. Production details are pending verification.
 
 ## Agreed scope
 One multilingual homepage for one property. Resort and hotel accommodation share the same navigation and enquiry process. Include weddings and events, direct booking-platform links and manual follow-up by staff. Support English, Hindi and Marathi. No separate detail pages, backend, admin panel, accounts, live inventory, payments or hotel operations software.
 
 ## Navigation
-The logo returns to the beginning. Desktop navigation leads to the resort, facilities, experiences, events, gallery and location. Keep the full menu, language switcher and Contact us visible across device sizes. Contact us opens the general enquiry area. The six shortcuts below the lake photograph lead directly to the most requested facilities.
+
+The centred Paresh Holiday Resort name returns to the beginning. Stays and Experiences are quick links on wide screens. At every size, keep the full menu, language switcher and Contact us available. Four links above the title lead to rooms, dining, nature and events. The date and guest controls open a stay enquiry. The six facility shortcuts follow the opening photograph.
 
 ## Homepage content in reading order
 
@@ -16,7 +17,7 @@ Revision 07 expands the design review from 12 sections to 27 candidates in six g
 
 | Section | Guest question | Proposed content and action |
 |---|---|---|
-| 1. Welcome to Aamvera | Where is Aamvera and what can I do there? | Show the property name and location, photo tour, six facility shortcuts and Contact us. |
+| 1. Welcome to Paresh Holiday Resort | Where is Paresh Holiday Resort and what can I do there? | Show the property name and location, photo tour, six facility shortcuts and Contact us. |
 | 2. About the property | Are the hotel and resort in the same place? | Use a view over the grounds to show that the hotel and resort share a restaurant, pool and orchard. |
 | 3. Rooms & cottages | Which room suits me? | Show both rooms with photos, occupancy, bed type, view and a contact link that selects the room in the enquiry. |
 | 4. Amenities with every stay | What can I use during my stay? | List amenities, access information and ways to stay. Refer special requests to the team. |
@@ -122,7 +123,7 @@ The approved creative direction is a boutique travel editorial. Let guests recog
 
 ## Colour roles
 
-Use the client logo as a colour reference. The light tints are for large surfaces, with deeper shades for text, icons and interactive controls. Keep the existing demo identity until the property identity is confirmed.
+Use the client logo as a colour reference. The light tints are for large surfaces, with deeper shades for text, icons and interactive controls. The confirmed name is Paresh Holiday Resort. Keep unverified property details in demo mode.
 
 | Role | Colour | Use |
 |---|---|---|
@@ -145,7 +146,7 @@ Check heading contrast against each photo crop. Preserve visible keyboard focus.
 
 ## Typography
 
-Keep the drawn Aamvera signature. Use Manrope for English headings, Inter for body copy and controls, and the local Devanagari face for Hindi and Marathi. Major titles scale from 29 to 62 px and body copy from 16 to 19 px. Let headings wrap, reset tracking for Devanagari and allow extra space for vowel marks. Test long translations, narrow devices and zoom.
+Keep the drawn Paresh Holiday Resort signature. Use Manrope for English headings, Inter for body copy and controls, and the local Devanagari face for Hindi and Marathi. Major titles scale from 29 to 62 px and body copy from 16 to 19 px. Let headings wrap, reset tracking for Devanagari and allow extra space for vowel marks. Test long translations, narrow devices and zoom.
 
 ## Brand voice and visual treatment
 - Write like a host answering a guest. Use concrete details and verified facts. Sample action labels are “Enquire about a stay”, “ठहरने की जानकारी लें” and “मुक्कामाबद्दल चौकशी करा”. Review with local speakers.
@@ -212,7 +213,7 @@ The visit selector synchronises dates and guest counts with the relevant form. F
 
 ## Revision 09 | Previous guest experience
 
-Use the lake, mango orchard and verandah as the visual references. The full-width photograph sets the scene behind the drawn Aamvera lettering. The sunrise mark recurs in the footer, and the mango branch belongs in the introduction. Cormorant Garamond carries display type. Use DM Sans for booking details and the local Devanagari font for Marathi and Hindi.
+Use the lake, mango orchard and verandah as the visual references. The full-width photograph sets the scene behind the drawn Paresh Holiday Resort lettering. The sunrise mark recurs in the footer, and the mango branch belongs in the introduction. Cormorant Garamond carries display type. Use DM Sans for booking details and the local Devanagari font for Marathi and Hindi.
 
 - The main photograph remains still until a guest uses the arrows or swipes. The photo tour opens on request. A full-width planner carries the visit type, party size and dates to the enquiry fields.
 - Lead with the place and use four text links to go straight to a stay, a day trip, dining or an event. Keep both room types directly comparable. Show included services and special requests.
@@ -235,3 +236,12 @@ Use the lake, mango orchard and verandah as the visual references. The full-widt
 - Follow the blue and green colour roles above across the 27 topics, mobile menu, photo viewer, property map and visit forms. Keep the six shortcuts, navigation order, wording and contact flow unchanged.
 - Set shared colours in the root variables in public/style.css. Keep the browser theme, favicon and embedded map in sync with the palette.
 - Check desktop and mobile views in English, Hindi and Marathi, including controls on light surfaces, selected states and text over photos.
+
+
+## Revision 12 | Paresh Holiday Resort
+
+- The new name appears in the masthead, hero, site title, menu, photo tour, footer, translations and WhatsApp drafts. The remaining property information and imagery are illustrative.
+- Use the client reference for the ivory frame, central wordmark, fine white capitals, transparent navigation and floating enquiry bar. Preserve the blue and green theme below the hero.
+- The first photo has separate horizontal and vertical compositions. Use two title lines in landscape and three in portrait. Keep the title as scalable lettering over the image, with the full name available to screen readers.
+- Check-in, check-out, flexible dates, adults, children and rooms share the existing stay draft. Apply commits edits only to the local form. The arrow opens that form for review. Other visit types keep independent drafts. No automatic submission, payment or availability claim.
+- Test phone rotation, tablet, ultrawide and desktop layouts across all three languages. Verify the property location, images, contact number and listing links before enabling live guest enquiries.

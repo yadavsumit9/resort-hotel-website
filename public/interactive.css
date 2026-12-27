@@ -206,12 +206,10 @@ html:has(dialog[open]) {
 }
 @media (hover: hover) {
   .link:hover svg,
-  .outline:hover svg,
   .button:hover svg {
     transform: translate(2px, -2px);
   }
   .button:hover,
-  .outline:hover,
   .form .button:hover {
     background: var(--blue-strong);
     color: #fff;
@@ -225,9 +223,6 @@ html:has(dialog[open]) {
   .mosaic button:hover img,
   .reelshots button:hover img {
     transform: scale(1.055);
-  }
-  .pager button:hover {
-    background: #fff3;
   }
   .ftypes button[aria-pressed="false"]:hover,
   .switch-head a:not([aria-current]):hover {
@@ -253,13 +248,6 @@ html:has(dialog[open]) {
   }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .hero {
-    animation: rise 0.86s cubic-bezier(0.2, 0.5, 0.28, 1) both;
-  }
-  .hero-frames img:first-child {
-    animation: settle 3.2s ease-out;
-  }
-
   .switcher .chapter:not([hidden]) {
     animation: slide 0.45s ease-out;
   }
@@ -278,10 +266,6 @@ html:not([lang^="en"])
   letter-spacing: 0;
   line-height: 1.3;
   font-family: Dev, Inter;
-}
-html:not([lang^="en"]) .hero h1 {
-  font-size: clamp(44px, 6vw, 102px);
-  max-width: 13em;
 }
 html:not([lang^="en"]) h2 {
   font-size: clamp(32px, 3.95vw, 70px);
@@ -304,15 +288,6 @@ html:not([lang^="en"]) .ftypes button {
   font-size: 13px;
 }
 @media (max-width: 1220px) {
-  #mast {
-    height: 80px;
-  }
-  .navlinks {
-    display: none;
-  }
-  .nr {
-    gap: 22px;
-  }
   .service .row {
     gap: 12px;
   }
@@ -353,15 +328,6 @@ html:not([lang^="en"]) .ftypes button {
 @media (max-width: 990px) {
   :root {
     --edge: 5vw;
-  }
-  .mainphoto {
-    min-height: max(690px, 87svh);
-  }
-  .hero-frames img {
-    object-position: 60% center;
-  }
-  .pager {
-    bottom: 120px;
   }
   .welcome > div {
     grid-template-columns: 1fr 1fr;
@@ -499,72 +465,8 @@ html:not([lang^="en"]) .ftypes button {
   .brand span {
     font-size: 7px;
   }
-  #mast,
-  #mast.scrolled {
-    padding: 0 var(--edge);
-    gap: 8px;
-    height: 70px;
-  }
-  #mast.scrolled {
-    height: 62px;
-  }
-  #mast:after {
-    left: var(--edge);
-    right: var(--edge);
-    width: auto;
-  }
   #rail {
     top: 60px;
-  }
-  .nr {
-    gap: 13px;
-    font-size: 13px;
-  }
-  .nr .outline {
-    font-size: 13px;
-    padding: 10px 15px;
-    min-height: 38px;
-    gap: 6px;
-  }
-  .nr .outline svg {
-    width: 15px;
-    height: 15px;
-  }
-  .mob {
-    width: 24px;
-  }
-  .lang {
-    gap: 3px;
-  }
-  .mainphoto {
-    min-height: clamp(595px, 78svh, 780px);
-    padding: 135px var(--edge) 188px;
-    align-items: flex-end;
-  }
-  .hero-frames img {
-    object-position: 62% center;
-  }
-  .mainphoto:before {
-    background: linear-gradient(
-      #001b13a6,
-      #02181269 29%,
-      #021c1780 45%,
-      #031d18e3 94%
-    );
-  }
-  .hero h1 {
-    font-size: clamp(55px, 12.9vw, 94px);
-    line-height: 1.01;
-  }
-  .hero .locator {
-    font-size: 10.5px;
-    letter-spacing: 0.14em;
-    margin-bottom: 18px;
-  }
-  .hero .subtitle {
-    font-size: 16px;
-    max-width: 34ch;
-    margin: 14px 0 22px;
   }
   .heroactions {
     gap: 20px;
@@ -581,20 +483,6 @@ html:not([lang^="en"]) .ftypes button {
   .heroactions .film svg {
     width: 26px;
     height: 26px;
-  }
-  .pager {
-    bottom: 124px;
-    left: var(--edge);
-    right: auto;
-    gap: 10px;
-    font-size: 12px;
-  }
-  .pager button {
-    width: 36px;
-    height: 36px;
-  }
-  .pager em {
-    width: 36px;
   }
   .welcomeWrap {
     padding-top: 75px;
@@ -1009,22 +897,8 @@ html:not([lang^="en"]) .ftypes button {
   html:not([lang^="en"]) .ftypes {
     grid-template-columns: repeat(3, 1fr);
   }
-  html:not([lang^="en"]) .nr .outline {
-    font-size: 13px;
-    white-space: nowrap;
-  }
-  html:not([lang^="en"]) .hero h1 {
-    max-width: 11em;
-  }
 }
 @media (max-width: 405px) {
-  .nr .outline svg,
-  .nr .lang svg {
-    display: none;
-  }
-  .nr {
-    gap: 10px;
-  }
   .brand {
     font-size: 23px;
   }
@@ -1067,10 +941,6 @@ html:not([lang^="en"]) .ftypes button {
 }
 
 @media (max-width: 759px) {
-  .hero h1,
-  .hero .locator {
-    text-shadow: 0 1px 12px #071a1666;
-  }
   .ftypes,
   html:not([lang^="en"]) .ftypes {
     grid-template-columns: repeat(6, minmax(0, 1fr));
@@ -1088,13 +958,6 @@ html:not([lang^="en"]) .ftypes button {
   .trailsNav a,
   .occasionlinks a {
     text-align: center;
-  }
-  .nr .lang {
-    min-height: 44px;
-  }
-  .pager button {
-    height: 40px;
-    width: 40px;
   }
   .switcher .chapter {
     scroll-margin-top: 148px;

@@ -1,7 +1,6 @@
 // English keys map to Hindi and Marathi.
 window.localized = {
   "Skip to rooms": ["कमरे देखें", "खोल्या पाहा"],
-  "RESORT & HOTEL": ["रिसॉर्ट और होटल", "रिसॉर्ट व हॉटेल"],
   Rooms: ["कमरे", "खोल्या"],
   Services: ["सेवाएँ", "सेवा"],
   "Day pass": ["डे पास", "डे पास"],
@@ -22,10 +21,10 @@ window.localized = {
   "Dine with us": ["भोजन करें", "जेवण"],
   "Host an event": ["आयोजन करें", "समारंभ"],
   "About the resort & hotel": ["हमारे बारे में", "आमच्याविषयी"],
-  "Aamvera sits among mango trees above Mulshi Lake. Stay in a garden cottage or a courtyard room. Both are a short walk from the restaurant, pool and orchard.":
+  "Paresh Holiday Resort sits among mango trees above Mulshi Lake. Stay in a garden cottage or a courtyard room. Both are a short walk from the restaurant, pool and orchard.":
     [
-      "मुलशी झील के ऊपर आम के बाग में बसे आमवेरा में कॉटेज और होटल के कमरे हैं। दोनों से पूल, रेस्तराँ और बाग पास हैं।",
-      "मुळशी तलावाजवळच्या आमराईत आमवेरा वसले आहे. कॉटेज आणि हॉटेलच्या खोल्यांपासून पूल, उपाहारगृह व बाग जवळ आहेत.",
+      "मुलशी झील के ऊपर आम के बाग में बसे परेश हॉलिडे रिसॉर्ट में कॉटेज और होटल के कमरे हैं। दोनों से पूल, रेस्तराँ और बाग पास हैं।",
+      "मुळशी तलावाजवळच्या आमराईत परेश हॉलिडे रिसॉर्ट वसले आहे. कॉटेज आणि हॉटेलच्या खोल्यांपासून पूल, उपाहारगृह व बाग जवळ आहेत.",
     ],
   "See the estate map": ["परिसर का नक्शा", "परिसराचा नकाशा"],
   "Meet our hosts": ["मेज़बानों से मिलें", "यजमानांना भेटा"],
@@ -51,7 +50,7 @@ window.localized = {
   "Queen bed": ["क्वीन बेड", "क्वीन बेड"],
   "Check-in": ["आगमन", "आगमन"],
   "Check-out": ["प्रस्थान", "प्रस्थान"],
-  "Guests & rooms": ["मेहमान व कमरे", "पाहुणे व खोल्या"],
+  "Guests & rooms": ["मेहमान और कमरे", "पाहुणे आणि खोल्या"],
   "Ask about dates": ["तारीख पूछें", "तारखा विचारा"],
   Breakfast: ["नाश्ता", "नाश्ता"],
   "Pool access": ["पूल का उपयोग", "पूलचा वापर"],
@@ -264,7 +263,10 @@ window.localized = {
     "ठंडी शाम के लिए हल्के गर्म कपड़े लाएँ।",
     "थंड संध्याकाळसाठी हलके उबदार कपडे आणा.",
   ],
-  "Occasions at Aamvera": ["आमवेरा में समारोह", "आमवेरातील समारंभ"],
+  "Occasions at Paresh Holiday Resort": [
+    "परेश हॉलिडे रिसॉर्ट में समारोह",
+    "परेश हॉलिडे रिसॉर्टतील समारंभ",
+  ],
   "From a morning ceremony to an anniversary dinner, plan the venue, food and guest rooms with a single point of contact.":
     [
       "शादी से लेकर सालगिरह तक, जगह, भोजन और कमरों की व्यवस्था एक ही टीम से करें।",
@@ -325,7 +327,10 @@ window.localized = {
     "लॉनसोबत हॉलही राखून ठेवा",
   ],
   "Request a hall layout": ["हॉल का नक्शा माँगें", "हॉलचा आराखडा मागवा"],
-  "Photography at Aamvera": ["आमवेरा में फोटोग्राफी", "आमवेरात छायाचित्रण"],
+  "Photography at Paresh Holiday Resort": [
+    "परेश हॉलिडे रिसॉर्ट में फोटोग्राफी",
+    "परेश हॉलिडे रिसॉर्टत छायाचित्रण",
+  ],
   "Plan portraits in the courtyard or under the mango trees. Bring your photographer or ask our team for local recommendations.":
     [
       "आँगन या बाग में फोटो लें। अपना फोटोग्राफर लाएँ या स्थानीय सुझाव माँगें।",
@@ -354,7 +359,10 @@ window.localized = {
   "The Verandah": ["द वरांडा", "द व्हरांडा"],
   "Outdoor receptions": ["खुले में स्वागत", "खुल्या जागेतील स्वागत"],
   "Orchard paths": ["बाग के रास्ते", "बागेतील वाटा"],
-  "A walk through Aamvera": ["आमवेरा की सैर", "आमवेराची सफर"],
+  "A walk through Paresh Holiday Resort": [
+    "परेश हॉलिडे रिसॉर्ट की सैर",
+    "परेश हॉलिडे रिसॉर्टची सफर",
+  ],
   "Director’s tour · Preview": [
     "निर्देशक की सैर · झलक",
     "संचालकांसोबत सफर · झलक",
@@ -368,7 +376,10 @@ window.localized = {
     "इंस्टाग्राम रील्स · झलक",
     "इन्स्टाग्राम रील्स · झलक",
   ],
-  "A day at Aamvera": ["आमवेरा में एक दिन", "आमवेरातील एक दिवस"],
+  "A day at Paresh Holiday Resort": [
+    "परेश हॉलिडे रिसॉर्ट में एक दिन",
+    "परेश हॉलिडे रिसॉर्टतील एक दिवस",
+  ],
   "Morning rounds, the lunch rush and an evening under the lights.": [
     "सुबह की सैर, दोपहर का भोजन और रोशन शाम।",
     "सकाळचा फेरफटका, दुपारचे जेवण व दिव्यांची संध्याकाळ.",
@@ -539,10 +550,7 @@ window.localized = {
   "Booking partners": ["बुकिंग साझेदार", "बुकिंग भागीदार"],
   "Location & directions": ["स्थान और रास्ता", "ठिकाण व मार्ग"],
   "Guest questions": ["आम सवाल", "नेहमीचे प्रश्न"],
-  "Aamvera Resort & Hotel": [
-    "आमवेरा रिसॉर्ट और होटल",
-    "आमवेरा रिसॉर्ट व हॉटेल",
-  ],
+  "Paresh Holiday Resort": ["परेश हॉलिडे रिसॉर्ट", "परेश हॉलिडे रिसॉर्ट"],
   "Change language": ["भाषा बदलें", "भाषा बदला"],
   "Open menu": ["मेनू खोलें", "मेनू उघडा"],
   "Enquire about Garden Cottage": [
@@ -568,7 +576,10 @@ window.localized = {
   "Morning rounds": ["सुबह की सैर", "सकाळची फेरी"],
   "In the kitchen": ["रसोई में", "स्वयंपाकघरात"],
   "Wedding day": ["शादी का दिन", "लग्नाचा दिवस"],
-  "Explore Aamvera": ["आमवेरा की सैर", "आमवेराची सफर"],
+  "Explore Paresh Holiday Resort": [
+    "परेश हॉलिडे रिसॉर्ट की सैर",
+    "परेश हॉलिडे रिसॉर्टची सफर",
+  ],
   "Choose language": ["भाषा चुनें", "भाषा निवडा"],
   Previous: ["पिछला", "मागील"],
   Next: ["अगला", "पुढील"],
@@ -698,7 +709,10 @@ window.localized = {
     "खुली जगहों का परिवेश और बैठने की क्षमता देखें।",
     "मोकळ्या जागांचा परिसर आणि आसनक्षमता पाहा.",
   ],
-  "Inside Aamvera": ["आमवेरा की झलक", "आमवेराची झलक"],
+  "Inside Paresh Holiday Resort": [
+    "परेश हॉलिडे रिसॉर्ट की झलक",
+    "परेश हॉलिडे रिसॉर्टची झलक",
+  ],
   "Photo tour": ["तस्वीरों में सैर", "फोटोंमधून फेरफटका"],
   "Read guests’ comments and see their photos on our Google Business Profile.":
     [
@@ -940,4 +954,27 @@ window.localized = {
   "Show story 3": ["झलक 3 देखें", "झलक 3 पाहा"],
   "Show story 4": ["झलक 4 देखें", "झलक 4 पाहा"],
   "Show story 5": ["झलक 5 देखें", "झलक 5 पाहा"],
+  "Main navigation": ["मुख्य मेन्यू", "मुख्य मेनू"],
+  Nature: ["प्रकृति", "निसर्ग"],
+  "Plan your stay": ["ठहरने की योजना बनाएँ", "मुक्काम ठरवा"],
+  "Choose dates": ["तारीखें चुनें", "तारखा निवडा"],
+  "Check-in – Check-out": ["आगमन – प्रस्थान", "आगमन – प्रस्थान"],
+  "Continue to stay enquiry": [
+    "ठहरने की जानकारी पूछें",
+    "मुक्कामाबद्दल चौकशी करा",
+  ],
+  "Select your dates, or leave them flexible.": [
+    "तारीखें चुनें या उन्हें खुला रखें।",
+    "तारखा निवडा किंवा नंतर ठरवा.",
+  ],
+  "© Paresh Holiday Resort": [
+    "© परेश हॉलिडे रिसॉर्ट",
+    "© परेश हॉलिडे रिसॉर्ट",
+  ],
+  "Shaded walkway at Paresh Holiday Resort": [
+    "परेश हॉलिडे रिसॉर्ट का छायादार रास्ता",
+    "परेश हॉलिडे रिसॉर्टमधील सावलीची वाट",
+  ],
+  Decrease: ["घटाएँ", "कमी करा"],
+  Increase: ["बढ़ाएँ", "वाढवा"],
 };
