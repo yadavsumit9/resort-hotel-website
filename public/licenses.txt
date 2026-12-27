@@ -672,3 +672,10 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Review platform wordmarks in platforms.webp belong to their respective owners. Used for identification in the preview.
+https://commons.wikimedia.org/wiki/File:Makemytrip_logo.svg
+https://commons.wikimedia.org/wiki/File:Booking.com_logo.svg
+https://commons.wikimedia.org/wiki/File:Goibibo_Logo.svg
+https://commons.wikimedia.org/wiki/File:Airbnb_Logo_B%C3%A9lo.svg
+https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png

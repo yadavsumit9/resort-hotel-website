@@ -1,6 +1,6 @@
 # Paresh Holiday Resort
 
-A single-page client demo for a resort and hotel in Mulshi. Revision 13 opens with a poolside photograph, custom lettering and a compact date and guest selector. The 27 linked topics remain on one page. Contact us opens a short question form. Six shortcuts lead to rooms, the pool, dining, day visits, nature walks and events. It runs without a backend, build step, API keys, accounts, analytics or payment processing.
+A single-page client demo for a resort and hotel in Mulshi. Revision 14 opens with a poolside photograph, custom lettering and a compact date and guest selector. The 27 linked topics remain on one page. Contact us opens a short question form. Six shortcuts lead to rooms, the pool, dining, day visits, nature walks and events. It runs without a backend, build step, API keys, accounts, analytics or payment processing.
 
 ## Preview
 
@@ -30,3 +30,7 @@ Supply a local, captioned tour video and approved public Reel links, then update
 ## Demo QA
 
 Run tests/smoke.py with Python Playwright and Chromium installed. Optionally set CHROMIUM_PATH to a locally installed executable. Run with no argument for the local HTML, or pass a deployed demo URL. The test never sends a message or makes a booking.
+
+### Guest ratings
+
+In public/settings.js, keep the five reviewPlatforms entries in sprite order. To go live, supply verified HTTPS listing URLs in links, enter numeric score and total on each reviewPlatforms entry, and disable demo once all property information is verified. Unlinked platforms and sample scores are excluded from live mode. Review counts are maintained manually. The demonstration uses Google searches scoped to each platform while listing URLs are blank.

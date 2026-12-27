@@ -1,13 +1,13 @@
 # Resort and hotel | Homepage and brand plan
 
-Phase 2 approved with one addition, a dedicated Instagram Reels section. Phase 3 approved. Phase 4 approved. The interactive demo now uses revision 13 and preserves all 27 section links. The current design decisions are at the end of this document. Production details are pending verification.
+Phase 2 approved with one addition, a dedicated Instagram Reels section. Phase 3 approved. Phase 4 approved. The interactive demo now uses revision 14 and preserves all 27 section links. The current design decisions are at the end of this document. Production details are pending verification.
 
 ## Agreed scope
 One multilingual homepage for one property. Resort and hotel accommodation share the same navigation and enquiry process. Include weddings and events, direct booking-platform links and manual follow-up by staff. Support English, Hindi and Marathi. No separate detail pages, backend, admin panel, accounts, live inventory, payments or hotel operations software.
 
 ## Navigation
 
-The centred Paresh Holiday Resort name returns to the beginning. Stays and Experiences are quick links on wide screens. At every size, keep the full menu, language switcher and Contact us available. Four links above the title lead to rooms, dining, nature and events. The date and guest controls open a stay enquiry. The six facility shortcuts follow the opening photograph.
+The centred Paresh Holiday Resort name returns to the beginning. Stays and Experiences are quick links on wide screens. At every size, keep the full menu, language switcher and Contact us available. Four links above the title lead to rooms, dining, nature and events. The date and guest controls open a stay enquiry. The guest ratings strip sits between the opening photograph and the six facility shortcuts.
 
 ## Homepage content in reading order
 
@@ -250,3 +250,7 @@ Use the lake, mango orchard and verandah as the visual references. The full-widt
 
 - Fill the first viewport in portrait and landscape. Remove the decorative frame and preserve the existing photo crops, masthead and enquiry controls.
 - Reveal the name on ivory and dissolve into the pool scene. Bring the header and enquiry bar into place within 1.35 seconds. Run once per page load with CSS, skip for reduced motion and avoid blocking navigation.
+
+## Revision 14 — Travel platform reviews
+
+The guest ratings carousel follows the full-screen introduction. Keep scores explicitly marked as samples and use platform-specific review searches until the owner confirms the property and supplies listing links. Check all five links and their scores before launch. Use native scoring scales. Pause movement on hover, keyboard focus or swipe, outside the viewport and when reduced motion is requested. Retain manual controls in all three languages.

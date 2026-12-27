@@ -7,7 +7,7 @@
 <link rel="preload" href="photos/paresh-pool-portrait.webp" as="image" fetchpriority="high" media="(orientation:portrait)">
 <link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="interactive.css"><link rel="stylesheet" href="estate.css"><link rel="stylesheet" href="arrival.css">
-<script defer src="settings.js"></script><script defer src="languages.js"></script><script defer src="app.js"></script></head>
+<script defer src="settings.js"></script><script defer src="languages.js"></script><script defer src="app.js"></script><link rel="stylesheet" href="ratings.css"><script defer src="ratings.js"></script></head>
 <body><a class="skip" href="#rooms">Skip to rooms</a><nav id="mast" aria-label="Main navigation">
   <div class="navstart">
     <button type="button" class="mob" data-action="menu" aria-label="All sections" aria-haspopup="dialog"><b></b></button>
@@ -72,6 +72,13 @@
     <button type="button" data-frame="1" aria-label="Next"><svg aria-hidden="true" class="lucide lucide-chevron-right" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m9 18 6-6-6-6" /> </svg> </button>
   </div>
 </div>
+<section class="ratings" hidden aria-labelledby="ratings-title">
+  <div class="ratings-copy">
+    <h2 id="ratings-title"></h2><p></p>
+    <div class="ratings-tools"><button type="button" class="previous"></button><button type="button" class="toggle"></button><button type="button" class="next"></button><small></small></div>
+  </div>
+  <div class="ratings-window"><div class="ratings-track"></div></div>
+</section>
 <div class="highlights" role="navigation" aria-label="Explore the property"><a href="#rooms"><svg aria-hidden="true"
   class="lucide lucide-bed-double"
   xmlns="http://www.w3.org/2000/svg"
