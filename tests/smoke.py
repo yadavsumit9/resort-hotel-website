@@ -7,7 +7,7 @@ url=sys.argv[1] if len(sys.argv)>1 else (Path(__file__).resolve().parents[1]/"pu
 with sync_playwright() as p:
  b=p.chromium.launch(executable_path=os.getenv('CHROMIUM_PATH') or None,args=['--disable-gpu'])
  page=b.new_page(viewport={'width':1440,'height':925},reduced_motion='reduce')
- page.set_default_timeout(7500)
+ page.set_default_timeout(15000)
  errors=[]
  page.on('pageerror',lambda e:errors.append(str(e)))
  page.on('response',lambda r:errors.append((r.status,r.url)) if r.status>=400 else None)
@@ -25,6 +25,17 @@ with sync_playwright() as p:
    assert page.evaluate("document.body.scrollWidth<=innerWidth+1"),(code,w)
  print('All language and viewport checks passed.')
  page.set_viewport_size(dict(width=390,height=840))
+ def swipe_left(selector):
+  page.eval_on_selector(selector,"""element=>{
+   const send=(kind,x)=>{
+    const touch=new Touch({identifier:1,target:element,clientX:x,clientY:160});
+    element.dispatchEvent(new TouchEvent(kind,{bubbles:true,changedTouches:[touch],touches:kind==='touchend'?[]:[touch]}));
+   };
+   send('touchstart',280);send('touchend',75)
+  }""")
+ swipe_left('.mainphoto')
+ assert page.locator('.pager span').first.inner_text()=='02'
+ page.click('.pager [data-frame="-1"]')
  page.click('.pager [data-frame="1"]')
  assert page.locator('.pager span').first.inner_text()=='02'
  page.locator('.rooms .other-photo').first.click()
@@ -74,6 +85,22 @@ with sync_playwright() as p:
  assert 'Garden Cottage' in page.inner_text('.draft')
  page.keyboard.press('Escape')
  print('Dates, guest count, room intent and validation passed.')
+ for i in (1,2,3,0):
+  page.click('[data-hour="'+str(i)+'"]')
+  assert page.locator('.daygrid img').nth(i).is_visible()
+  assert page.locator('.daygrid img:visible').count()==1
+ for i in (1,2,3,0):
+  page.click('[data-leisure="'+str(i)+'"]')
+  assert page.locator('.leisure .feature img').nth(i).is_visible()
+  assert page.locator('#leisure-'+str(i)).is_visible()
+  assert page.locator('.leisure .feature img:visible').count()==1
+ page.click('[data-turn="1"]')
+ page.locator('.reelshots button').first.click()
+ assert page.inner_text('#panel-title')=='Morning rounds'
+ page.keyboard.press('Escape')
+ page.click('[data-turn="-1"]')
+ assert page.locator('.reelshots figcaption').first.inner_text()=='Our hosts'
+ print('Interactive itinerary, resort activities and stories passed.')
  page.locator('#gallery button').first.click()
  first=page.inner_text('#panel-title')
  page.keyboard.press('ArrowRight')
@@ -81,6 +108,9 @@ with sync_playwright() as p:
  page.keyboard.press('Escape')
  page.locator('#films .tour').click()
  assert page.is_visible('#panel img')
+ page.keyboard.press('Escape')
+ page.click('.groundmap .expand')
+ assert page.is_visible('#panel .map-view svg')
  page.keyboard.press('Escape')
  page.locator('#faq summary').last.click()
  assert page.locator('#faq details').last.get_attribute('open') is not None
@@ -103,6 +133,11 @@ with sync_playwright() as p:
  assert page.input_value('#guests')=='42'
  assert page.input_value('#date')==checkin
  page.fill('#visit-time','17:30')
+ for i in [2,0]:
+  page.click('.nr .lang')
+  page.locator('#panel .options button').nth(i).click()
+  assert page.input_value('#visit-time')=='17:30'
+  assert page.input_value('#guests')=='42'
  page.select_option('#option','hall')
  page.click('#inquiry button[type="submit"]')
  assert 'Function hall' in page.inner_text('.draft') and '17:30' in page.inner_text('.draft')

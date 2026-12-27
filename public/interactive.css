@@ -212,7 +212,6 @@ html:has(dialog[open]) {
   }
   .button:hover,
   .outline:hover,
-  .heroactions .button:hover,
   .form .button:hover {
     background: #865237;
     color: #fff;
@@ -223,7 +222,6 @@ html:has(dialog[open]) {
   .footgroups a:hover {
     color: var(--copper);
   }
-  .paths a:hover img,
   .mosaic button:hover img,
   .reelshots button:hover img {
     transform: scale(1.055);
@@ -264,9 +262,7 @@ html:has(dialog[open]) {
   .hero-frames img:first-child {
     animation: settle 3.2s ease-out;
   }
-  .motion .enter {
-    animation: rise 0.7s ease-out both;
-  }
+
   .switcher .chapter:not([hidden]) {
     animation: slide 0.45s ease-out;
   }
@@ -278,7 +274,6 @@ html:not([lang^="en"])
     h3,
     summary,
     .tag,
-    .locator,
     .paths span,
     .timeline > div div,
     .meals > div span,

@@ -697,7 +697,7 @@ window.localized = {
   "Continue to WhatsApp": ["व्हाट्सऐप खोलें", "व्हॉट्सॲप उघडा"],
   "Share via WhatsApp": ["व्हाट्सऐप पर साझा करें", "व्हॉट्सॲपवर शेअर करा"],
   Edit: ["बदलें", "बदला"],
-  "The property has not supplied this contact or listing. You can still explore the demo.":
+  "This link is a placeholder in the preview. You can still explore the property or prepare a message.":
     [
       "संपर्क या लिस्टिंग की पुष्टि बाकी है। आप डेमो देख सकते हैं।",
       "संपर्क किंवा नोंदीची पुष्टी बाकी आहे. तुम्ही नमुना पाहू शकता.",
@@ -882,3 +882,57 @@ window.localized["Choose a valid time or leave it blank."] = [
   "सही समय चुनें या खाली छोड़ दें।",
   "योग्य वेळ निवडा किंवा रिकामे ठेवा.",
 ];
+
+Object.assign(window.localized, {
+  "Among the mango trees, above Mulshi Lake.": [
+    "मुलशी झील के ऊपर, आम के पेड़ों के बीच।",
+    "मुळशी तलावाजवळच्या आमराईत.",
+  ],
+  "Wake up in a garden cottage or a courtyard room. Follow the shaded path down to the pool, or join us just for lunch on the verandah.":
+    [
+      "गार्डन कॉटेज या आँगन वाले कमरे में ठहरें। छाँव भरे रास्ते से पूल तक टहलें या बस दोपहर के खाने के लिए बरामदे में आएँ।",
+      "गार्डन कॉटेज किंवा अंगणासमोरच्या खोलीत राहा. सावलीतल्या वाटेने पूलपर्यंत फिरायला जा किंवा फक्त दुपारच्या जेवणासाठी व्हरांड्यात या.",
+    ],
+  "Breakfast comes with every stay. Both rooms are a short walk from the pool, the restaurant and the orchard.":
+    [
+      "दोनों कमरों के किराए में नाश्ता शामिल है। पूल, रेस्तराँ और आम का बाग पास ही हैं।",
+      "दोन्ही खोल्यांच्या दरात नाश्ता समाविष्ट आहे. पूल, रेस्टॉरंट व आमराई अगदी जवळ आहेत.",
+    ],
+  Menu: ["मेन्यू", "मेनू"],
+  "A day at the resort": ["रिसॉर्ट में एक दिन", "रिसॉर्टमध्ये एक दिवस"],
+  "Dining at The Verandah": ["द वेरांडा में भोजन", "द व्हरांडा येथे जेवण"],
+  "Restaurant hours": ["भोजन का समय", "जेवणाच्या वेळा"],
+  "More at the resort": ["रिसॉर्ट की गतिविधियाँ", "रिसॉर्टमधील उपक्रम"],
+  "Ask about yoga": ["योग की जानकारी लें", "योगाबद्दल विचारा"],
+  "Request a bicycle": ["साइकिल माँगें", "सायकल मागवा"],
+  "Follow the path from the cottages to the water in this short photo tour.": [
+    "तस्वीरों में कॉटेज से झील तक की सैर करें।",
+    "कॉटेजपासून तलावापर्यंतचा फेरफटका फोटोंमधून अनुभवा.",
+  ],
+  "Tell us when you’d like to come and who’s coming with you. We’ll check availability and reply with a quote.":
+    [
+      "आने की तारीख और मेहमानों की संख्या बताएँ। हम उपलब्धता जाँचकर आपको कीमत बताएँगे।",
+      "येण्याची तारीख आणि पाहुण्यांची संख्या कळवा. उपलब्धता तपासून आम्ही दर कळवू.",
+    ],
+});
+
+Object.assign(window.localized, {
+  "Enlarge map": ["नक्शा बड़ा करें", "नकाशा मोठा करा"],
+  "The Instagram profile is pending. Explore our photo tour in the meantime.": [
+    "Instagram प्रोफ़ाइल जल्द जोड़ी जाएगी। अभी तस्वीरों में रिसॉर्ट देखें।",
+    "Instagram प्रोफाइल लवकरच जोडले जाईल. तोपर्यंत फोटोंमधून रिसॉर्ट पाहा.",
+  ],
+  "Reception hours are 8 am to 9 pm. Contact details are pending. You can prepare a question below.":
+    [
+      "रिसेप्शन सुबह 8 से रात 9 बजे तक खुला है। संपर्क विवरण जल्द जोड़े जाएँगे। नीचे अपना सवाल लिखें।",
+      "स्वागत कक्ष सकाळी ८ ते रात्री ९ वाजेपर्यंत उघडा असतो. संपर्क तपशील लवकरच जोडले जातील. खाली तुमचा प्रश्न लिहा.",
+    ],
+  "Google reviews will be available once the property listing is verified.": [
+    "रिसॉर्ट की लिस्टिंग की पुष्टि के बाद Google समीक्षाएँ यहाँ उपलब्ध होंगी।",
+    "रिसॉर्टच्या नोंदीची खात्री झाल्यावर Google वरील अभिप्राय येथे पाहता येतील.",
+  ],
+  "This partner listing is pending. You can still prepare a direct enquiry.": [
+    "इस बुकिंग साइट का लिंक अभी उपलब्ध नहीं है। आप सीधे पूछताछ का संदेश तैयार कर सकते हैं।",
+    "या भागीदाराची लिंक अद्याप उपलब्ध नाही. थेट चौकशीसाठी संदेश तयार करू शकता.",
+  ],
+});

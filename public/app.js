@@ -102,6 +102,79 @@
       "Pool at dusk",
     ][i],
   ]);
+  // A small, manually controlled strip of stories. Keep the originals in
+  // their original order so each story always opens the right media.
+  let firstStory = 0;
+  const storyCards = $$(".reelshots figure");
+  function drawStories() {
+    storyCards.forEach((card, position) => {
+      const i = (firstStory + position) % reels.length;
+      const image = $("img", card);
+      if (image.src !== reels[i][0]) image.src = reels[i][0];
+      const button = $("button", card);
+      button.dataset.story = String(i);
+      button.setAttribute("aria-label", tr(helperNames[i]));
+      $("figcaption", card).textContent = tr(helperNames[i]);
+    });
+  }
+  for (const b of $$("[data-turn]"))
+    b.onclick = () => {
+      firstStory =
+        (firstStory + Number(b.dataset.turn) + reels.length) % reels.length;
+      drawStories();
+    };
+  function swipe(el, step) {
+    let point;
+    el.addEventListener(
+      "touchstart",
+      (e) => {
+        point = e.touches.length === 1 ? e.touches[0] : null;
+      },
+      { passive: true },
+    );
+    el.addEventListener(
+      "touchend",
+      (e) => {
+        if (!point) return;
+        const d = e.changedTouches[0].clientX - point.clientX;
+        const y = e.changedTouches[0].clientY - point.clientY;
+        if (Math.abs(d) > 52 && Math.abs(d) > 1.7 * Math.abs(y))
+          step(d < 0 ? 1 : -1);
+        point = null;
+      },
+      { passive: true },
+    );
+  }
+  swipe($(".reelshots"), (delta) =>
+    $('.turn [data-turn="' + delta + '"]').click(),
+  );
+  swipe($(".mainphoto"), (delta) =>
+    $('.pager [data-frame="' + delta + '"]').click(),
+  );
+  // Pair the day's selectable schedule and activity list with their own photos.
+  const hours = $$("[data-hour]"),
+    dayPhotos = $$(".daygrid img");
+  for (const choice of hours)
+    choice.onclick = () => {
+      hours.forEach((b, i) => {
+        b.setAttribute("aria-pressed", String(b === choice));
+        dayPhotos[i].hidden = b !== choice;
+      });
+      $("#day-caption").textContent = norm(choice.textContent);
+    };
+  const activities = $$("[data-leisure]"),
+    scenes = $$(".leisure .feature img");
+  for (const choice of activities)
+    choice.onclick = () => {
+      const wasOpen = choice.getAttribute("aria-expanded") === "true";
+      activities.forEach((b, i) => {
+        const selected = b === choice;
+        b.setAttribute("aria-expanded", String(selected && !wasOpen));
+        document.getElementById(b.getAttribute("aria-controls")).hidden =
+          !selected || wasOpen;
+        scenes[i].hidden = !selected;
+      });
+    };
   // Only translated content is replaced. Input elements and guest drafts stay mounted.
   const texts = [],
     heads = [],
@@ -140,9 +213,7 @@
     for (const [el, s] of labels) el.setAttribute("aria-label", tr(s));
     for (const el of $$(".lang"))
       el.firstChild.data = { en: "EN", hi: "हिं", mr: "म" }[code] + " ";
-    $$(".reelshots button").forEach((el, i) =>
-      el.setAttribute("aria-label", tr(helperNames[i])),
-    );
+    drawStories();
     $("#error").textContent = "";
     $("#contact-error").textContent = "";
     renderType(type);
@@ -722,6 +793,27 @@
     content.append(actions);
   }
   form.onsubmit = review;
+  // Keep the original drawing on the page. The larger view can be panned on a phone.
+  function openGrounds() {
+    modal("On the property", "grounds");
+    const viewport = make("div", null, "map-view");
+    viewport.tabIndex = 0;
+    viewport.setAttribute("aria-label", tr("Illustrative grounds map"));
+    viewport.append($(".groundmap .atlas").cloneNode(true));
+    content.append(viewport, make("p", tr("Illustrative map")));
+    const actions = make("div", null, "actions");
+    for (const [key, id] of [
+      ["Rooms", "rooms"],
+      ["Dining", "dining"],
+      ["Pool & activities", "activities"],
+      ["Events", "events"],
+      ["Contact", "contact"],
+    ]) {
+      actions.append(btn(key, () => jump(id), "map-route"));
+    }
+    content.append(actions);
+    viewport.scrollLeft = (viewport.scrollWidth - viewport.clientWidth) / 2;
+  }
   function openDestination(key) {
     if (key === "whatsapp" && (cfg.demo || !cfg.whatsapp)) {
       jump("contact");
@@ -750,7 +842,13 @@
             : "Contact reception";
     info(
       title,
-      "The property has not supplied this contact or listing. You can still explore the demo.",
+      key === "instagram"
+        ? "The Instagram profile is pending. Explore our photo tour in the meantime."
+        : ["call", "email"].includes(key)
+          ? "Reception hours are 8 am to 9 pm. Contact details are pending. You can prepare a question below."
+          : ["google", "write"].includes(key)
+            ? "Google reviews will be available once the property listing is verified."
+            : "This partner listing is pending. You can still prepare a direct enquiry.",
       key === "instagram"
         ? "Resort tour"
         : ["call", "email"].includes(key)
@@ -790,6 +888,9 @@
       case "party":
         editParty();
         break;
+      case "grounds":
+        openGrounds();
+        break;
       case "tour":
         showMedia("tour");
         break;
@@ -797,7 +898,7 @@
         showMedia("gallery", $$("[data-action=photo]").indexOf(trigger));
         break;
       case "reel": {
-        const n = $$("[data-action=reel]").indexOf(trigger);
+        const n = Number(trigger.dataset.story);
         if (cfg.reels[n] && /^https:\/\//.test(cfg.reels[n]))
           window.open(cfg.reels[n], "_blank", "noopener,noreferrer");
         else showMedia("reels", n);
@@ -971,9 +1072,7 @@
       },
       { threshold: 0, rootMargin: "0px 0px -3% 0px" },
     );
-    $$(
-      ".chapter:not(.start) h2,.chapter .scene,.chapter .pair article,.chapter .rooms article,.chapter .mosaic,.chapter .reelshots,.chapter .venues,.chapter .activitylist,.chapter .form",
-    ).forEach((el) => {
+    $$(".intro").forEach((el) => {
       if (el.getBoundingClientRect().top > innerHeight) io.observe(el);
     });
   }

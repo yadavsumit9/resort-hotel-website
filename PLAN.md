@@ -1,12 +1,12 @@
 # Resort and hotel | Homepage and brand plan
 
-Phase 2 approved with one addition, a dedicated Instagram Reels section. Phase 3 approved. Phase 4 approved. The interactive demo now uses revision 08 with 27 topics in eight main groups. Production details are pending verification.
+Phase 2 approved with one addition, a dedicated Instagram Reels section. Phase 3 approved. Phase 4 approved. The interactive demo now uses revision 09 and preserves all 27 section links. The current design decisions are at the end of this document. Production details are pending verification.
 
 ## Agreed scope
 One multilingual homepage for one property. Resort and hotel accommodation share the same navigation and enquiry process. Include weddings and events, direct booking-platform links and manual follow-up by staff. Support English, Hindi and Marathi. No separate detail pages, backend, admin panel, accounts, live inventory, payments or hotel operations software.
 
 ## Navigation
-The logo returns to the beginning. Show Stays, Day pass, Dining, Experiences, Events, Gallery and Contact. Give the full menu an entry for every section, including location and services. Keep language and Booking enquiry available on phones. Preserve the guest’s place and draft when switching languages. Localize controls, errors, dates, terms and messages.
+The logo returns to the beginning. Show Stays, Dining, Experiences, Events, Gallery and Contact on large screens. Keep Day pass in the visit selector, the introductory shortcuts and the full menu. Give the full menu an entry for every section, including location and services. Keep language and Booking enquiry available on phones. Preserve the guest’s place and draft when switching languages. Localize controls, errors, dates, terms and messages.
 
 ## Homepage content in reading order
 
@@ -189,7 +189,7 @@ Review the 27 candidates, remove unapproved options and update links and navigat
 - Until the team supplies a verified WhatsApp number, sharing opens the recipient chooser. No enquiry is automatically sent. Demo enquiries are not reservations. External review and partner actions explain missing listings.
 - Short entrance animations respect reduced motion. Release checks and configuration are documented in README.md. Supply authentic media, feedback, links, translations, contacts and policies before switching to guest use.
 
-## Revision 08 | Guest journey
+## Revision 08 | Earlier guest journey
 
 The quick planner and four photo shortcuts introduce the property. The 27 topics remain individually addressable. Each numbered heading marks a new part of the visit.
 
@@ -205,3 +205,15 @@ The quick planner and four photo shortcuts introduce the property. The 27 topics
 | 08 Direct enquiries | Request a quote or ask reception a general question. The footer repeats contact routes, policies and key destinations. |
 
 The visit selector synchronises dates and guest counts with the relevant form. From a phone, a selected room or experience opens the booking fields directly. Preserve separate drafts, travel dates and optional times when switching enquiry types. A guest can edit, copy or open a WhatsApp draft. Nothing is sent automatically. Use tests/smoke.py to check the responsive layouts, localisation, forms, deep links and media viewer before publishing changes.
+
+## Revision 09 | Current guest experience
+
+Use the lake, mango orchard and verandah as the visual references. The full-width photograph sets the scene behind the drawn Aamvera lettering. The sunrise mark recurs in the footer, and the mango branch belongs in the introduction. Cormorant Garamond carries display type. Use DM Sans for booking details and the local Devanagari font for Marathi and Hindi.
+
+- The main photograph remains still until a guest uses the arrows or swipes. The photo tour opens on request. A full-width planner carries the visit type, party size and dates to the enquiry fields.
+- Lead with the place and use four text links to go straight to a stay, a day trip, dining or an event. Keep both room types directly comparable. Separate prices, included services and extras.
+- The selected time in the day itinerary changes its adjacent picture. Keep restaurant hours and private dinners in the same colour band. Activity names open the corresponding image and details. Preserve the direct links into the nature and event panels.
+- Keep the gallery, photo tour and social previews distinct. Three story covers are visible at a time. Swipe or use the arrows to show the next cover. Confirm the actual Instagram, review and travel partner destinations before guest use.
+- The grounds illustration opens at a readable scale with links back to the rooms, pool, restaurant, events and reception. Verify the estate map separately from the navigation pin.
+- The booking enquiry retains five separate drafts. General questions have their own short form. Both offer review and editing before a manual WhatsApp handoff. No backend or payment step is required.
+- Recheck names, prices, route directions, permissions, availability and the demo photographs before launch. Contact buttons explain which details are still pending when the demo is unconfigured.
