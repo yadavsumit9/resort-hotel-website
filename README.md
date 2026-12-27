@@ -1,6 +1,6 @@
 # Paresh Holiday Resort
 
-A single-page client demo for a resort and hotel in Mulshi. Revision 12 opens with a poolside photograph, custom lettering and a compact date and guest selector. The 27 linked topics remain on one page. Contact us opens a short question form. Six shortcuts lead to rooms, the pool, dining, day visits, nature walks and events. It runs without a backend, build step, API keys, accounts, analytics or payment processing.
+A single-page client demo for a resort and hotel in Mulshi. Revision 13 opens with a poolside photograph, custom lettering and a compact date and guest selector. The 27 linked topics remain on one page. Contact us opens a short question form. Six shortcuts lead to rooms, the pool, dining, day visits, nature walks and events. It runs without a backend, build step, API keys, accounts, analytics or payment processing.
 
 ## Preview
 
@@ -13,7 +13,7 @@ Visit http://localhost:4173/. Vercel serves the public folder directly. Only fil
 ## Editing
 
 - public/index.html contains the 27 sections, facility shortcuts and English content. Preserve section IDs when editing shortcuts. PLAN.md describes the intended order.
-- public/style.css defines the base layouts and the lake blue and leaf green palette. Keep colour changes in the root variables so the main page, dialogs and controls stay consistent. public/interactive.css supplies the shared responsive controls and dialogs. public/estate.css holds the section layouts and motion preferences. public/arrival.css controls the framed hero, header, date and guest controls, and footer lettering.
+- public/style.css defines the base layouts and the lake blue and leaf green palette. Keep colour changes in the root variables so the main page, dialogs and controls stay consistent. public/interactive.css supplies the shared responsive controls and dialogs. public/estate.css holds the section layouts and motion preferences. public/arrival.css controls the full-viewport hero and opening animation, header, date and guest controls, and footer lettering.
 - public/app.js manages navigation, touch and keyboard galleries, sample stories, the interactive schedule, the expandable map, five visit enquiry drafts, general reception questions, date validation and the WhatsApp preview. There is no database or availability check. A guest must send the message themselves.
 - public/languages.js maps English text to Hindi and Marathi. Update corresponding keys after any edits. Get native-speaker approval before publication.
 - public/settings.js collects property contacts and destinations. Zero links are required for the demo. Only verified property-specific links should be added. Use the number with country code and digits only for WhatsApp.

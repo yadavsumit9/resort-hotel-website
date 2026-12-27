@@ -1,23 +1,11 @@
-/* The opening photograph and its narrow paper mount */
+/* Full-bleed arrival photograph */
 :root {
-  --mat-x: clamp(12px, 3.05vw, 58px);
-  --mat-y: clamp(12px, 2.45vw, 46px);
   --gold: #b58b4b;
 }
-#home {
-  background: #faf9f6;
-  padding-top: var(--mat-y);
-}
-#home .highlights {
-  margin-top: var(--mat-y);
-}
 .mainphoto {
-  margin-inline: var(--mat-x);
   position: relative;
-  height: calc(100vh - 2 * var(--mat-y));
-  height: calc(100svh - 2 * var(--mat-y));
-  min-height: 420px;
-  max-height: 1450px;
+  height: 100vh;
+  height: 100svh;
   overflow: hidden;
   isolation: isolate;
   container-type: size;
@@ -64,9 +52,9 @@
 #mast {
   position: fixed;
   z-index: 9;
-  top: calc(var(--mat-y) + clamp(8px, 2.35svh, 40px));
-  left: var(--mat-x);
-  right: var(--mat-x);
+  top: clamp(8px, 2.35svh, 40px);
+  left: 0;
+  right: 0;
   padding: 0 clamp(18px, 3.7vw, 70px);
   min-height: clamp(48px, 9.6svh, 106px);
   display: grid;
@@ -100,7 +88,7 @@
   text-shadow: inherit;
 }
 #mast .mark {
-  padding-inline: clamp(8px, .95vw, 18px);
+  padding-inline: clamp(8px, 0.95vw, 18px);
   text-align: center;
   display: grid;
   justify-items: center;
@@ -226,7 +214,9 @@ html:not([lang^="en"]) #mast :is(button, .outline, .navlinks a) {
   letter-spacing: 0.16em;
   text-transform: uppercase;
   white-space: nowrap;
-  text-shadow: 0 1px 4px #001d32a6, 0 0 12px #001d3257;
+  text-shadow:
+    0 1px 4px #001d32a6,
+    0 0 12px #001d3257;
   pointer-events: auto;
 }
 .resort-index a {
@@ -468,10 +458,7 @@ html:not([lang^="en"]) .stay-bar button {
     font-size: clamp(10px, 1.6vw, 16px);
   }
   #mast {
-    top: calc(var(--mat-y) + 1.8svh);
-  }
-  .mainphoto {
-    min-height: 525px;
+    top: 1.8svh;
   }
   .stay-bar {
     bottom: 7%;
@@ -481,10 +468,6 @@ html:not([lang^="en"]) .stay-bar button {
   }
 }
 @media (max-width: 640px) {
-  :root {
-    --mat-y: 10px;
-    --mat-x: 10px;
-  }
   #mast {
     padding-inline: 4vw;
     min-height: 50px;
@@ -566,15 +549,9 @@ html:not([lang^="en"]) .stay-bar button {
   }
 }
 @media (max-height: 540px) and (orientation: landscape) {
-  :root {
-    --mat-y: clamp(7px, 3.9svh, 20px);
-  }
-  .mainphoto {
-    min-height: 335px;
-  }
   #mast {
     min-height: 44px;
-    top: calc(var(--mat-y) + 2.5svh);
+    top: 2.5svh;
   }
   #mast .mark strong {
     font-size: clamp(16px, 2.35vw, 22px);
@@ -604,14 +581,103 @@ html:not([lang^="en"]) .stay-bar button {
     width: 40px;
   }
 }
+/* One pass on page load. The actual title stays in place while the photograph appears. */
 @media (prefers-reduced-motion: no-preference) {
-  .hero #heading-home {
-    animation: arrive 0.72s ease-out;
+  .mainphoto::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: #faf9f6;
+    pointer-events: none;
+    opacity: 0;
+    animation: unveil 1.04s backwards;
   }
-  @keyframes arrive {
+  .hero-frames {
+    animation: settle-view 1.05s 0.3s cubic-bezier(0.22, 0.61, 0.36, 1)
+      backwards;
+  }
+  #heading-home {
+    animation: title-ink 1.04s backwards;
+  }
+  #heading-home .paresh,
+  #heading-home .resort-line {
+    animation: lettering 0.58s cubic-bezier(0.22, 0.8, 0.26, 1) backwards;
+  }
+  #heading-home .resort-line {
+    animation-delay: 0.09s;
+  }
+  #mast,
+  .resort-index,
+  .stay-bar {
+    animation: enter-view 0.4s 0.88s ease-out backwards;
+  }
+  #mast {
+    --lift: -9px;
+  }
+  .stay-bar {
+    --lift: 12px;
+    animation-delay: 0.95s;
+  }
+
+  /* Immediate keyboard navigation and direct links take precedence. */
+  #mast.scrolled,
+  #mast:focus-within,
+  .mainphoto:focus-within :is(.resort-index, .stay-bar) {
+    opacity: 1 !important;
+    translate: none !important;
+  }
+  .mainphoto:focus-within::after {
+    opacity: 0 !important;
+  }
+  @keyframes unveil {
+    0%,
+    52% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 0;
+    }
+  }
+  @keyframes settle-view {
     from {
-      opacity: 0.25;
-      translate: 0 7px;
+      transform: scale(1.055);
+    }
+    to {
+      transform: scale(1);
+    }
+  }
+  @keyframes title-ink {
+    0%,
+    58% {
+      color: var(--deep);
+      filter: none;
+    }
+    85%,
+    100% {
+      color: white;
+    }
+  }
+  @keyframes lettering {
+    from {
+      opacity: 0;
+      clip-path: inset(0 0 100%);
+      translate: 0 9px;
+    }
+    to {
+      opacity: 1;
+      clip-path: inset(0);
+      translate: 0 0;
+    }
+  }
+  @keyframes enter-view {
+    from {
+      opacity: 0;
+      translate: 0 var(--lift, 6px);
+    }
+    to {
+      opacity: 1;
+      translate: 0 0;
     }
   }
 }
