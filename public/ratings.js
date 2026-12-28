@@ -17,8 +17,8 @@
     suppress = false,
     offset = 0,
     step = 0,
-    timer = 0,
-    slide = null;
+    frame = 0,
+    last = 0;
   const lang = (en, hi, mr) =>
     ({ hi, mr })[document.documentElement.lang] || en;
   function render() {
@@ -94,25 +94,19 @@
   }
   function measure() {
     const width = track.firstElementChild.getBoundingClientRect().width;
-    slide?.cancel();
-    offset = step ? Math.round(offset / step) * width : 0;
+    offset = step ? (offset / step) * width : 0;
     step = width;
     paint();
   }
-  // Animate into the first duplicate at the seam, then rest on the original.
-  function advance() {
-    const from = track.style.transform;
-    offset += step;
-    const to = "translate3d(" + -offset + "px,0,0)";
+  // Move 24 CSS pixels per second. Cap long frames to avoid jumps after a stall.
+  function tick(now) {
+    offset += Math.max(0, Math.min(now - last, 50)) * 0.024;
+    last = now;
     paint();
-    slide = track.animate([{ transform: from }, { transform: to }], {
-      duration: 680,
-      easing: "cubic-bezier(.22,.75,.24,1)",
-    });
-    sync();
+    frame = requestAnimationFrame(tick);
   }
   function sync() {
-    clearTimeout(timer);
+    cancelAnimationFrame(frame);
     if (
       visible &&
       !paused &&
@@ -122,7 +116,8 @@
       !track.matches(":has(:focus-visible)") &&
       !document.querySelector("dialog[open]")
     ) {
-      timer = setTimeout(advance, 3600);
+      last = performance.now();
+      frame = requestAnimationFrame(tick);
     }
   }
   view.onpointerenter = (e) => {
@@ -135,7 +130,6 @@
   };
   view.onpointerdown = (e) => {
     if (!e.isPrimary || e.button !== 0) return;
-    slide?.cancel();
     suppress = false;
     drag = { x: e.clientX, from: offset };
     sync();
@@ -154,8 +148,6 @@
   function endDrag() {
     if (!drag) return;
     drag = null;
-    if (step) offset = Math.round(offset / step) * step;
-    paint();
     sync();
   }
   view.addEventListener(
@@ -169,7 +161,6 @@
   track.onfocusin = (e) => {
     if (e.target.matches(":focus-visible")) {
       view.scrollLeft = 0;
-      slide?.cancel();
       const index = Array.from(track.children).indexOf(e.target);
       const columns = Math.round(view.clientWidth / step);
       offset = Math.max(0, Math.min(index, items.length - columns)) * step;
@@ -180,7 +171,6 @@
   track.onfocusout = () => requestAnimationFrame(sync);
   motion.onchange = () => {
     paused = motion.matches;
-    if (paused) slide?.cancel();
     sync();
   };
   document.addEventListener("visibilitychange", sync);
