@@ -1,6 +1,6 @@
 # Resort and hotel | Homepage and brand plan
 
-Phase 2 approved with one addition, a dedicated Instagram Reels section. Phase 3 approved. Phase 4 approved. The interactive demo now uses revision 21 and preserves all 27 section links. The current design decisions are at the end of this document. Production details are pending verification.
+Phase 2 approved with one addition, a dedicated Instagram Reels section. Phase 3 approved. Phase 4 approved. The interactive demo now uses revision 22 and preserves all 27 section links. The current design decisions are at the end of this document. Production details are pending verification.
 
 ## Agreed scope
 One multilingual homepage for one property. Resort and hotel accommodation share the same navigation and enquiry process. Include weddings and events, direct booking-platform links and manual follow-up by staff. Support English, Hindi and Marathi. No separate detail pages, backend, admin panel, accounts, live inventory, payments or hotel operations software.
@@ -286,3 +286,7 @@ The header menu keeps 27 destinations in six groups. On desktop, hovering or foc
 ## Revision 21 — Interactive amenities
 
 Keep amenities directly between ratings and Explore the resort. A two-column list updates the adjacent photo on hover, tap and keyboard focus. Use a stacked layout on small screens and no animated transitions when reduced motion is enabled. Show the demo marker inline with each example rating only in preview mode. No separate ratings notice.
+
+## Revision 22 — Illustrated amenities
+
+Replace the photo selector with a panoramic illustration and a static list of all six amenities. Use six columns on wide screens, three on tablets and two on phones. Keep all labels available without interaction. Respect reduced motion and retain the FAQ link. The illustration represents the demo resort.

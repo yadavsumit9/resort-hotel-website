@@ -72,53 +72,23 @@
     );
     document
       .querySelectorAll(
-        "#escape .headrow,#escape .welcome,#escape .packs,#escape .quotes,#escape .stay-heading,#escape .venues,#escape .filmintro,#escape .reelshots",
+        "#escape .headrow,#escape .welcome,#escape .packs,#escape .quotes,#escape .venues,#escape .filmintro,#escape .reelshots",
       )
       .forEach((el) => observer.observe(el));
   }
 })();
 
 (() => {
-  const photos = document.querySelector("#stay-photo");
-  const choices = [...document.querySelectorAll("#included .benefits button")];
-  const caption = photos.querySelector(".photo-name");
-  const count = photos.querySelector(".photo-index");
-  const images = [...photos.querySelectorAll("img")];
-  const reduce = matchMedia("(prefers-reduced-motion: reduce)");
-  let selected = 0;
-  function update() {
-    caption.textContent = choices[selected].textContent.trim();
-    count.textContent = String(selected + 1).padStart(2, "0") + " / 06";
+  const section = document.querySelector("#included");
+  const cards = section.querySelectorAll(".benefits li");
+  cards.forEach((card, index) => card.style.setProperty("--i", index));
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) {
+        section.classList.add("in-view");
+        observer.disconnect();
+      }
+    });
+    observer.observe(section);
   }
-  function select(i) {
-    if (i === selected) return;
-    choices[selected].setAttribute("aria-pressed", "false");
-    images[selected].classList.remove("current");
-    selected = i;
-    choices[i].setAttribute("aria-pressed", "true");
-    images[i].classList.add("current");
-    update();
-    if (!reduce.matches)
-      caption.animate(
-        [
-          { opacity: 0, transform: "translateY(6px)" },
-          { opacity: 1, transform: "none" },
-        ],
-        { duration: 300, easing: "ease-out" },
-      );
-  }
-  choices.forEach((choice, i) => {
-    choice.onclick = () => select(i);
-    choice.onpointerenter = (e) => {
-      if (e.pointerType === "mouse") select(i);
-    };
-    choice.onfocus = () => {
-      if (choice.matches(":focus-visible")) select(i);
-    };
-  });
-  new MutationObserver(update).observe(document.documentElement, {
-    attributes: true,
-    attributeFilter: ["lang"],
-  });
-  update();
 })();

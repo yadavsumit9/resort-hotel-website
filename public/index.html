@@ -74,23 +74,114 @@
   <div class="ratings-window"><div class="ratings-track"></div></div>
 </section>
 </section>
-<div id="guide"><div id="escape"><section aria-labelledby="heading-included" class="chapter pad sand perks" id="included"><div class="stay-heading"><div class="tag">Facilities</div><h2 id="heading-included">Amenities with every stay</h2></div>
-<figure id="stay-photo" aria-hidden="true"><img class="current" alt="" src="photos/lunch.webp" loading="lazy" decoding="async" /><img alt="" src="photos/pool.webp" loading="lazy" decoding="async" /><img alt="" src="photos/n4.webp" loading="lazy" decoding="async" /><img alt="" src="photos/bed.webp" loading="lazy" decoding="async" /><img alt="" src="photos/n1.webp" loading="lazy" decoding="async" /><img alt="" src="photos/x6.webp" loading="lazy" decoding="async" /><figcaption><span class="photo-index">01 / 06</span><span class="photo-name">Breakfast</span></figcaption></figure>
-<div class="benefits"><button type="button" aria-pressed="true" aria-controls="stay-photo"><svg aria-hidden="true" class="lucide lucide-coffee" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<div id="guide"><div id="escape"><section aria-labelledby="heading-included" class="chapter pad sand perks" id="included"><div class="tag">Facilities</div><h2 id="heading-included">Amenities with every stay</h2><svg class="estate-view" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 1200 276" fill="none">
+<defs>
+ <linearGradient id="ev-sky" x2="0" y2="1"><stop stop-color="#b7e0ec" stop-opacity="0"/><stop offset=".48" stop-color="#c9e9ec"/><stop offset=".85" stop-color="#fff3ca"/></linearGradient>
+ <linearGradient id="ev-water" x2="0" y2="1"><stop stop-color="#57b6c1"/><stop offset="1" stop-color="#c1e7e6"/></linearGradient>
+ <linearGradient id="ev-sun" x2="0" y2="1"><stop stop-color="#ffc56a"/><stop offset="1" stop-color="#ffedbe"/></linearGradient>
+ <linearGradient id="ev-hill" x2="0" y2="1"><stop stop-color="#7bb5c4"/><stop offset="1" stop-color="#e1ebe0"/></linearGradient>
+ <linearGradient id="ev-roof" x2=".1" y2="1"><stop stop-color="#d99058"/><stop offset="1" stop-color="#ad5341"/></linearGradient>
+ <pattern id="ev-tile" width="6" height="5" patternUnits="userSpaceOnUse"><path d="M0 1h6M2 1l-1 4" stroke="#6a3328" opacity=".27" stroke-width=".8"/></pattern>
+ <g id="ev-pine"><path d="M0 0v-70" stroke="#355e4b" stroke-width="2"/><path fill="currentColor" d="M0-94l9 31-4-1 10 23-6-1 11 28-19-4-20 5 10-28-6 2 10-25-4 2z"/></g>
+ <g id="ev-trees">
+  <use href="#ev-pine" x="8" y="5" color="#487769"/><use href="#ev-pine" x="33" y="21" color="#235e57"/><use href="#ev-pine" x="53" y="7" color="#48856f"/><use href="#ev-pine" x="71" y="12" color="#316453"/>
+ </g>
+ <g id="ev-frond">
+  <path fill="currentColor" d="M0 0Q23-38 69-13 49-16 44-12L34-16 39-11 27-12 31-9 19-9 22-7Q10-6 0 0"/>
+ </g>
+ <g id="ev-palm">
+  <path d="M-4 0Q-7-79 16-145Q-2-70 5 0" fill="#77573d"/>
+  <g transform="translate(16 -142)">
+   <use href="#ev-frond" transform="rotate(-49) scale(.8)" color="#568458"/>
+   <use href="#ev-frond" transform="rotate(-20)" color="#427753"/>
+   <use href="#ev-frond" transform="scale(-1 1) rotate(-25) scale(.88)" color="#346950"/>
+   <use href="#ev-frond" transform="rotate(13) scale(1.08)" color="#174c44"/>
+   <use href="#ev-frond" transform="scale(-1 1) rotate(19)" color="#255c4c"/>
+   <use href="#ev-frond" transform="rotate(52) scale(.9)" color="#285641"/>
+   <use href="#ev-frond" transform="scale(-1 1) rotate(57) scale(.86)" color="#164741"/>
+   <use href="#ev-frond" transform="rotate(86) scale(.63)" color="#477448"/>
+  </g>
+ </g>
+ <g id="ev-arch">
+  <path fill="#c48e61" d="M0 0v-31a17 17 0 0134 0V0"/>
+  <path fill="#325352" d="M4 0v-30a15 15 0 0130 0V0"/>
+  <path fill="#f8c171" d="M10-1v-27h17v27z"/>
+  <path d="M18-28v28M10-19h17" stroke="#7a5337" stroke-width="2"/>
+  <path fill="#fff0ca" d="M-6-33h9v4h-9zm0 26h9v7h-9z"/>
+ </g>
+ <g id="ev-house">
+  <path d="M-105 0v-61h210V0" fill="#f8d49e"/>
+  <path d="M-105-61h210v9h-210z" fill="#d59f70"/>
+  <path d="M-119-58l39-31H80l39 31Z" fill="url(#ev-roof)"/>
+  <path d="M-119-58l39-31H80l39 31Z" fill="url(#ev-tile)"/>
+  <path d="M-118-58h236M-81-89H81" stroke="#793f34" stroke-width="3" stroke-linecap="round"/>
+  <use href="#ev-arch" x="-99"/><use href="#ev-arch" x="-58"/><use href="#ev-arch" x="-17"/><use href="#ev-arch" x="24"/><use href="#ev-arch" x="65"/>
+  <path d="M-109 0h218" stroke="#b98351" stroke-width="4"/>
+ </g>
+ <g id="ev-villa">
+  <use href="#ev-house" transform="translate(-147 0) scale(.76)"/><use href="#ev-house" transform="translate(147 0) scale(.76)"/>
+  <use href="#ev-house"/>
+  <path fill="#ffedc8" d="M-45 0v-60L0-95l45 35V0"/>
+  <path d="M-55-55 0-99l55 44" stroke="#713931" stroke-width="6"/><path d="M-56-59 0-103l56 44" stroke="#cf774d" stroke-width="4"/>
+  <circle cy="-70" r="6" fill="#935641"/><circle cy="-70" r="4" fill="#365653"/>
+  <path d="M-29 0v-28a29 29 0 0158 0V0" fill="#d6a068"/><path d="M-23 0v-25a26 26 0 0152 0V0" fill="#25484b"/>
+  <path d="M-14 0v-29h34V0" fill="#f8c373"/><path stroke="#874c34" stroke-width="3" d="M3 0v-29M-14-21h34"/>
+  <path stroke="#ffe5b7" stroke-width="4" d="M-47-28h20m3 0h-4m55 0h20M-46-4h17m58 0h17"/>
+ </g>
+ <g id="ev-bush">
+  <path fill="currentColor" d="M-96 0q5-25 28-21 8-17 25-10 24-32 51-8 19-9 27 6 33-6 42 17 18 0 21 16"/>
+  <path fill="#bad073" opacity=".38" d="M-68-21q8-17 25-10 24-32 51-8-27-7-44 15-20-8-32 3"/>
+ </g>
+ <g id="ev-bird"><path d="M-12-5Q-2-5 0 1Q3-6 12-7" stroke="#12465c" stroke-linecap="round" stroke-width="2.4"/></g>
+</defs>
+<path fill="url(#ev-sky)" d="M0 0h1200v230H0z"/>
+<circle cx="722" cy="85" r="65" fill="#ffdea0" opacity=".24"/><circle cx="722" cy="85" r="51" fill="url(#ev-sun)"/>
+<g class="clouds" fill="#fff" opacity=".82">
+ <path d="M159 83q34-5 49-10 5-16 31-10 20-35 57-7 22-2 32 17l67 10Z"/>
+ <path d="M806 78q15-8 51-11 13-21 32-16 25-26 54 5 21-1 30 12l41 10Z"/>
+ <path d="M471 39q15-2 22-4 18-23 39-4 12-2 25 3l36 5Z"/>
+</g>
+<path fill="url(#ev-hill)" d="M0 183 95 117l87 18 59-21 25 3 113-67 31 1 31 17 26 26 45-19 39 21 57 28 36-22 32-4 60-29 32 16 20-7 50 26 28-5 57-19 42 6 48 39 80-18 131 71v59H0Z"/>
+<path fill="#588fa0" d="M0 141l77-17 64-26 104 31 30 22 100-60 19 4 53-24 51 31 23 2 100 57 114-52 56 7 101-49 40 6 82 64 76-20 110 42v67H0Z"/>
+<path fill="#316c79" d="M0 140q90-14 232 26l148-41 50-26 41 10 66 31 63 9 99-26 47 3 99-30 42 15 92 39 123-26 98 39v66H0Z"/>
+<path fill="#224f57" d="M0 154q180-62 335 4 177-68 385 4 207-75 480-3v74H0Z"/>
+<g class="birds"><use href="#ev-bird" x="592" y="61"/><use href="#ev-bird" transform="translate(627 42) scale(.75)"/><use href="#ev-bird" transform="translate(558 75) scale(.56)"/></g>
+<use href="#ev-trees" x="80" y="207"/><use href="#ev-trees" x="340" y="218"/><use href="#ev-trees" x="770" y="217"/><use href="#ev-trees" x="944" y="219"/>
+<use href="#ev-bush" x="310" y="171" color="#648c5e"/><use href="#ev-bush" x="871" y="165" color="#799961"/>
+<use href="#ev-villa" x="600" y="211"/>
+<use href="#ev-palm" transform="translate(303 209) scale(1.03)"/><use href="#ev-palm" transform="translate(385 213) scale(-.71 .71)"/>
+<use href="#ev-palm" transform="translate(854 214) scale(-.9 .9)"/><use href="#ev-palm" transform="translate(909 210) scale(.63)"/>
+<path d="M0 204H1200V276H0Z" fill="#638d59"/><path d="M350 204H850L880 228H320Z" fill="#f8d7a4"/>
+<path d="M537 218h126l-14-11h-98Z" fill="#b98861"/><path stroke="#ffeca5" stroke-width="2" d="M548 210h104m-109 4h114"/>
+<path d="M110 218h980l110 58H0z" fill="url(#ev-water)"/>
+<use href="#ev-villa" transform="translate(600 221) scale(1 -.48)" opacity=".19"/>
+<path d="M70 218h1060" stroke="#ffedd5" stroke-width="3"/>
+<g class="ripples" stroke="#fffde5" opacity=".87" stroke-width="2.5" stroke-linecap="round">
+ <path d="M270 228h100m10 0h20m65 17h91m34 0h19m70-15h146m-32 21h98m-188-10h38m-141-16h48m-120 10h92m-315 19h141m170 5h71"/>
+</g>
+<use href="#ev-bush" x="260" y="221" color="#417b53"/><use href="#ev-bush" x="944" y="219" color="#39684d"/>
+<use href="#ev-bush" transform="translate(395 214) scale(.51)" color="#83a14f"/><use href="#ev-bush" transform="translate(811 214) scale(.6)" color="#84a058"/>
+<use href="#ev-bush" transform="translate(130 228) scale(1.5)" color="#295b48"/><use href="#ev-bush" transform="translate(1082 232) scale(1.7)" color="#235649"/>
+<path fill="#114f48" d="M0 177q62 0 104 44l-13-25 91 58-21-47 43 36q0-21 13-32l9 46 31-24-11 43H0zm1200 7q-82 4-128 45l8-29-61 46-14-36-12 48-28-29-2 47h237z"/>
+</svg>
+<div class="split"><div><ul class="benefits" role="list"><li><svg aria-hidden="true" class="lucide lucide-coffee" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
 <path d="M10 2v2"></path>
 <path d="M14 2v2"></path>
 <path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"></path>
 <path d="M6 2v2"></path>
-</svg><span>Breakfast</span></button><button type="button" aria-pressed="false" aria-controls="stay-photo"><svg aria-hidden="true" class="lucide lucide-waves" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+</svg><span>Breakfast</span></li>
+<li><svg aria-hidden="true" class="lucide lucide-waves" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
 <path d="M2 12q2.5 2 5 0t5 0 5 0 5 0"></path>
 <path d="M2 19q2.5 2 5 0t5 0 5 0 5 0"></path>
 <path d="M2 5q2.5 2 5 0t5 0 5 0 5 0"></path>
-</svg><span>Pool access</span></button><button type="button" aria-pressed="false" aria-controls="stay-photo"><svg aria-hidden="true" class="lucide lucide-wifi" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+</svg><span>Pool access</span></li>
+<li><svg aria-hidden="true" class="lucide lucide-wifi" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
 <path d="M12 20h.01"></path>
 <path d="M2 8.82a15 15 0 0 1 20 0"></path>
 <path d="M5 12.859a10 10 0 0 1 14 0"></path>
 <path d="M8.5 16.429a5 5 0 0 1 7 0"></path>
-</svg><span>Wi-Fi</span></button><button type="button" aria-pressed="false" aria-controls="stay-photo"><svg aria-hidden="true" class="lucide lucide-snowflake" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+</svg><span>Wi-Fi</span></li>
+<li><svg aria-hidden="true" class="lucide lucide-snowflake" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
 <path d="m10 20-1.25-2.5L6 18"></path>
 <path d="M10 4 8.75 6.5 6 6"></path>
 <path d="m14 20 1.25-2.5L18 18"></path>
@@ -103,7 +194,8 @@
 <path d="m4 10 1.5 2L4 14"></path>
 <path d="m7 21 3-6-1.5-3"></path>
 <path d="m7 3 3 6h4"></path>
-</svg><span>Air conditioning</span></button><button type="button" aria-pressed="false" aria-controls="stay-photo"><svg aria-hidden="true" class="lucide lucide-shower-head" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+</svg><span>Air conditioning</span></li>
+<li><svg aria-hidden="true" class="lucide lucide-shower-head" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
 <path d="m4 4 2.5 2.5"></path>
 <path d="M13.5 6.5a4.95 4.95 0 0 0-7 7"></path>
 <path d="M15 5 5 15"></path>
@@ -114,17 +206,18 @@
 <path d="M11 20v.01"></path>
 <path d="M17 14v.01"></path>
 <path d="M20 11v.01"></path>
-</svg><span>Hot shower</span></button><button type="button" aria-pressed="false" aria-controls="stay-photo"><svg aria-hidden="true" class="lucide lucide-car" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+</svg><span>Hot shower</span></li>
+<li><svg aria-hidden="true" class="lucide lucide-car" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
 <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"></path>
 <circle cx="7" cy="17" r="2"></circle>
 <path d="M9 17h6"></path>
 <circle cx="17" cy="17" r="2"></circle>
-</svg><span>Parking</span></button></div>
-<div class="aux"><p>Ask us about extra beds, meals for children and transfers before you travel.</p><a class="link" href="#faq">Step-free access &amp; extra beds <svg aria-hidden="true" class="lucide lucide-arrow-up-right" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+</svg><span>Parking</span></li>
+</ul><div class="aux"><p>Ask us about extra beds, meals for children and transfers before you travel.</p><a class="link" href="#faq">Step-free access &amp; extra beds <svg aria-hidden="true" class="lucide lucide-arrow-up-right" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
 <path d="M7 7h10v10"></path>
 <path d="M7 17 17 7"></path>
 </svg>
-</a></div>
+</a></div></div></div>
 </section>
 <div class="explore block"><div class="headrow"><div><div class="tag">Explore the resort</div><h2>One resort, many ways to spend the day</h2></div><a class="pill" href="#gallery">View gallery</a></div><div aria-label="Explore the property" class="highlights" role="navigation"><a href="#rooms"><img alt="" loading="lazy" src="photos/cottage.webp"/>
 <span>Rooms &amp; cottages</span><i class="diagonal" aria-hidden="true"></i></a><a href="#activities"><img alt="" loading="lazy" src="photos/day.webp"/>
