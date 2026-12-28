@@ -41,6 +41,8 @@ with sync_playwright() as p:
  assert page.locator('#included .benefits li:visible').count()==6
  assert page.locator('#included .benefits button').count()==0
  assert page.locator('#included .estate-view').is_visible()
+ assert page.locator("#included .estate-view img").evaluate("img => img.complete && img.naturalWidth > 0")
+ assert page.locator("#included .benefits li").evaluate_all("""items => items.every(item => getComputedStyle(item).color === "rgb(255, 255, 255)" && getComputedStyle(item).flexDirection === "column")""")
  for a in page.locator('.highlights a').all():
   fragment=a.get_attribute("href")
   a.click()
