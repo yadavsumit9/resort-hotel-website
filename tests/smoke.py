@@ -139,12 +139,15 @@ with sync_playwright() as p:
  page.click('[data-turn="-1"]')
  assert page.locator('.reelshots figcaption').first.inner_text()=='Our hosts'
  print('Interactive itinerary, resort activities and stories passed.')
+ page.click('#gallery [data-step="1"]')
+ assert page.locator('.mosaic [data-place="0"] span').inner_text()=='Garden Cottage'
+ page.click('#gallery [data-step="-1"]')
  page.locator('#gallery button').first.click()
  first=page.inner_text('#panel-title')
  page.keyboard.press('ArrowRight')
  assert page.inner_text('#panel-title')!=first
  page.keyboard.press('Escape')
- page.locator('#films .tour').click()
+ page.locator('#tour .tour').click()
  assert page.is_visible('#panel img')
  page.keyboard.press('Escape')
  page.click('.groundmap .expand')

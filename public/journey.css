@@ -1,0 +1,1691 @@
+/* Resort guide. Scoped below the opening and review strip. */
+#guide #escape {
+  --gutter: max(7.6vw, (100vw - 1380px)/2);
+  --space: clamp(68px, 7.2vw, 124px);
+  --gap: clamp(16px, 1.6vw, 28px);
+  --radius: clamp(16px, 1.38vw, 24px);
+  --ink: #101923;
+  --muted: #53616b;
+  --pale: #f5f7f8;
+  --line: #dfe5e9;
+  --blue: #075b84;
+  background: white;
+  color: var(--ink);
+  font:
+    400 clamp(15px, 1.1vw, 18px) / 1.62 Inter,
+    Dev,
+    sans-serif;
+  overflow: clip;
+  isolation: isolate;
+}
+#guide #escape :where(*:not(svg, svg *, form, form *)) {
+  all: revert;
+  box-sizing: border-box;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  text-decoration: none;
+  letter-spacing: inherit;
+}
+#guide #escape :where(*:not(form *))::before,
+#guide #escape :where(*:not(form *))::after {
+  all: unset;
+  content: none;
+}
+#guide #escape :is([hidden], .visually-hidden) {
+  display: none !important;
+}
+#guide #escape :where(a, button, summary) {
+  cursor: pointer;
+}
+#guide #escape :where(button) {
+  border: none;
+  background: none;
+  text-align: inherit;
+}
+#guide #escape :focus-visible {
+  outline: 3px solid #118bc4;
+  outline-offset: 3px;
+}
+#guide #escape img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+#guide #escape svg:not(.hills) {
+  width: 21px;
+  height: 21px;
+  flex-shrink: 0;
+  vertical-align: middle;
+}
+#guide #escape :is(h2, h3, strong, .rname, .rating) {
+  font-family: Manrope, Dev, sans-serif;
+  font-weight: 750;
+}
+#guide #escape h2,
+#guide #escape .subhead h3 {
+  font-size: clamp(33px, 3.22vw, 58px);
+  letter-spacing: -0.047em;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+#guide #escape h3 {
+  font-size: clamp(20px, 1.68vw, 29px);
+  letter-spacing: -0.035em;
+  line-height: 1.23;
+}
+#guide #escape .smallhead {
+  font-size: clamp(17px, 1.28vw, 22px);
+}
+#guide #escape p {
+  color: var(--muted);
+  margin-top: 12px;
+  max-width: 60ch;
+  text-wrap: pretty;
+}
+#guide #escape .lead,
+#guide #escape .welcome p {
+  margin-top: 19px;
+  font-size: clamp(16px, 1.15vw, 19px);
+}
+#guide #escape .tag {
+  color: #53616b;
+  font-size: clamp(13px, 0.95vw, 16px);
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+#guide #escape :is(.chapter, .block, .switcher, .getaways) {
+  padding: var(--space) var(--gutter) 0;
+}
+#guide
+  #escape
+  :is(
+    .headrow,
+    .subhead,
+    .end,
+    .rname,
+    .switch-head,
+    .weather,
+    .aux,
+    .bookingalt,
+    .faqhelp
+  ) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+#guide #escape :is(.headrow, .subhead) {
+  margin-bottom: 36px;
+  align-items: flex-end;
+}
+#guide #escape .headrow h2 {
+  max-width: 19ch;
+}
+#guide #escape :is(.split, .welcome, .last, .leisure, .helpgrid) {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(38px, 6.4vw, 110px);
+}
+#guide
+  #escape
+  :is(
+    .rooms,
+    .pair,
+    .packs,
+    .venues,
+    .seasons,
+    .quotes,
+    .services,
+    .occasioncopy
+  ) {
+  display: grid;
+  gap: var(--gap);
+  grid-template-columns: repeat(2, 1fr);
+}
+#guide #escape :is(.packs, .venues, .seasons, .quotes) {
+  grid-template-columns: repeat(3, 1fr);
+}
+#guide
+  #escape
+  :is(.rooms, .pair, .packs, .venues, .seasons, .quotes, .feature) {
+  margin-top: 34px;
+}
+#guide #escape .center {
+  max-width: 780px;
+}
+#guide #escape .pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid #26333d;
+  border-radius: 99px;
+  padding: 10px 22px;
+  min-height: 44px;
+  margin: 24px 50px 0 0;
+  line-height: 1.4;
+  text-align: center;
+  max-width: calc(100% - 50px);
+  transition:
+    background 0.25s,
+    color 0.25s;
+}
+#guide #escape .pill:after,
+#guide #escape .highlights a:after {
+  content: "";
+  display: grid;
+  place-items: center;
+  background: #101925;
+  color: white;
+  width: 44px;
+  height: 44px;
+  font:
+    400 20px Inter,
+    sans-serif;
+  position: absolute;
+  right: -49px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-radius: 50%;
+  transition:
+    transform 0.3s,
+    background 0.3s;
+}
+#guide
+  #escape
+  :is(.headrow, .rname, .subhead, .weather, .end, .faqhelp, .duo)
+  .pill {
+  margin-top: 0;
+  flex-shrink: 0;
+}
+#guide #escape .pill:hover {
+  background: #101925;
+  color: white;
+}
+#guide #escape .pill:hover:after {
+  transform: translateY(-50%) rotate(45deg);
+  background: var(--blue);
+}
+#guide #escape .link {
+  font-weight: 600;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #164963;
+}
+#guide #escape .link:hover,
+#guide #escape footer :is(button, a):hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+#guide #escape .link svg {
+  width: 17px;
+}
+#guide #escape .duo,
+#guide #escape .turn,
+#guide #escape .stepper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+#guide #escape .duo {
+  gap: 22px;
+  margin-top: 26px;
+  flex-wrap: wrap;
+}
+#guide #escape .stepper {
+  justify-content: center;
+  margin-top: 24px;
+}
+#guide #escape :is(.stepper, .turn) button {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #f5f6f7;
+  transition:
+    background 0.24s,
+    color 0.24s;
+}
+#guide #escape :is(.stepper, .turn) button:after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border: solid currentColor;
+  border-width: 1.6px 1.6px 0 0;
+  transform: rotate(45deg);
+  margin-right: 3px;
+}
+#guide #escape :is(.stepper, .turn) button:first-child:after {
+  transform: rotate(225deg);
+  margin: 0 0 0 3px;
+}
+#guide #escape :is(.stepper, .turn) button:hover {
+  background: var(--ink);
+  color: white;
+}
+/* Destination cards */
+#guide #escape .highlights {
+  display: flex;
+  gap: var(--gap);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  overscroll-behavior-inline: contain;
+}
+#guide #escape .highlights a {
+  flex: 0 0 calc((100% - 2 * var(--gap)) / 3);
+  aspect-ratio: 0.97;
+  scroll-snap-align: start;
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+  isolation: isolate;
+  outline-offset: -4px;
+}
+#guide
+  #escape
+  :is(.highlights a, .packs > div, .mosaic button, .reelshots button):before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 38%, #02142122 50%, #00101eca);
+  z-index: 1;
+  pointer-events: none;
+}
+#guide #escape .highlights a:after {
+  top: 18px;
+  right: 18px;
+  transform: none;
+  background: white;
+  color: var(--ink);
+  width: 40px;
+  height: 40px;
+  font-size: 18px;
+  z-index: 2;
+}
+#guide #escape .highlights a:hover:after {
+  transform: rotate(45deg);
+}
+#guide #escape .highlights span {
+  position: absolute;
+  bottom: 7%;
+  left: 7%;
+  color: white;
+  font:
+    650 clamp(20px, 1.8vw, 32px) / 1.2 Manrope,
+    Dev,
+    sans-serif;
+  letter-spacing: -0.03em;
+  z-index: 1;
+}
+#guide #escape :is(.highlights, .mosaic, .reelshots, .packs) img {
+  transition: transform 0.6s ease;
+}
+#guide
+  #escape
+  :is(.highlights a, .mosaic button, .reelshots button, .packs > div):hover
+  img {
+  transform: scale(1.045);
+}
+#guide #escape .welcome {
+  grid-template-columns: 1.15fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 14px 9%;
+}
+#guide #escape .welcome div:first-child {
+  grid-row: 1/3;
+}
+#guide #escape .welcome figure {
+  aspect-ratio: 2.32;
+  overflow: hidden;
+  border-radius: var(--radius);
+}
+#guide #escape .welcome figure:first-of-type img {
+  object-position: 50% 49%;
+}
+#guide #escape .welcome figure:last-child img {
+  object-position: 50% 56%;
+}
+#guide #escape #about {
+  position: relative;
+}
+#guide #escape .preview {
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: var(--muted);
+}
+#guide #escape .preview svg {
+  width: 15px;
+}
+#guide #escape .rooms {
+  gap: clamp(20px, 2.5vw, 48px);
+}
+#guide #escape .rooms figure {
+  position: relative;
+  cursor: pointer;
+  aspect-ratio: 1.52;
+}
+#guide #escape .other-photo {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  padding: 10px 15px;
+  color: white;
+  background: #101b29db;
+  border-radius: 30px;
+  font-size: 13px;
+}
+#guide #escape .other-photo:after {
+  content: "  ⟷";
+  margin-left: 8px;
+}
+#guide #escape .rname {
+  margin-top: 23px;
+}
+#guide #escape .roomfacts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 22px;
+  margin-top: 20px;
+  font-size: 14px;
+}
+#guide #escape .roomfacts span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+#guide #escape .roomfacts svg,
+#guide #escape .row svg {
+  color: var(--blue);
+}
+#guide #escape :is(#included, #day-pass, #faq, #gallery, #seasons) {
+  margin-top: var(--space);
+  background: var(--pale);
+  padding-block: calc(0.83 * var(--space));
+}
+#guide #escape #included {
+  text-align: center;
+}
+#guide #escape .hills {
+  height: auto;
+  display: block;
+  width: min(100%, 820px);
+  margin: 23px auto -3px;
+  mask-image: linear-gradient(
+    90deg,
+    transparent,
+    #000 18%,
+    #000 82%,
+    transparent
+  );
+}
+#guide #escape #included .split,
+#guide #escape #seasons .split {
+  display: block;
+}
+#guide #escape .benefits {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+}
+#guide #escape .benefits div {
+  background: white;
+  border-radius: 16px;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 15px;
+  padding: 30px 6px;
+  font-weight: 600;
+}
+#guide #escape .benefits svg {
+  width: 30px;
+  height: 30px;
+  color: var(--blue);
+  stroke-width: 1.5;
+}
+#guide #escape .aux {
+  margin-top: 24px;
+  font-size: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+#guide #escape :is(.aux, .end) p {
+  margin-top: 0;
+}
+#guide #escape .helpgrid {
+  grid-template-columns: 32% 1fr;
+  gap: 5%;
+}
+#guide #escape .arrivalphoto {
+  aspect-ratio: 1.1;
+  max-height: 430px;
+}
+#guide #escape .services {
+  gap: 28px 30px;
+}
+#guide #escape .row {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+#guide #escape .row p {
+  margin-top: 6px;
+  font-size: 15px;
+}
+#guide #escape .row > svg {
+  margin-top: 2px;
+}
+#guide #escape .packs > div {
+  position: relative;
+  aspect-ratio: 1.15;
+  overflow: hidden;
+  border-radius: var(--radius);
+}
+#guide #escape .packs > div > div {
+  position: absolute;
+  z-index: 2;
+  inset: auto 6% 8%;
+  color: white;
+}
+#guide #escape .packs p {
+  color: white;
+  margin-top: 5px;
+  font-size: 14px;
+}
+#guide #escape .getaways .smallhead {
+  font-size: clamp(20px, 1.7vw, 30px);
+}
+#guide #escape .filmintro {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 32px;
+}
+#guide #escape .filmintro > div,
+#guide #escape .panorama,
+#guide #escape .special {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  align-items: center;
+  gap: 10px 9%;
+}
+#guide #escape .filmintro .tag,
+#guide #escape .panorama .tag,
+#guide #escape .special .tag {
+  grid-column: 1/-1;
+  margin-bottom: 0;
+}
+#guide #escape .filmintro .pill {
+  display: none;
+}
+#guide #escape .tour {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 2.4;
+  background:
+    linear-gradient(#10283111, #10283138),
+    url(photos/y0.webp) center 53% / cover;
+  border-radius: var(--radius);
+}
+#guide #escape .tour > span + span {
+  display: none;
+}
+#guide #escape .circle,
+#guide #escape .reelshots b {
+  display: grid;
+  place-items: center;
+  background: white;
+  border-radius: 50%;
+  width: 66px;
+  height: 66px;
+  transition: transform 0.3s;
+}
+#guide #escape .tour:hover .circle {
+  transform: scale(1.1);
+}
+#guide #escape .daygrid,
+#guide #escape .scene,
+#guide #escape .feature,
+#guide #escape .groundmap {
+  position: relative;
+  aspect-ratio: 1.1;
+}
+#guide #escape .daygrid img,
+#guide #escape .scene img,
+#guide #escape .feature img,
+#guide #escape .groundmap img {
+  position: absolute;
+  inset: 0;
+}
+#guide #escape .timeline,
+#guide #escape .activitylist,
+#guide #escape .meals,
+#guide #escape .notes {
+  margin-top: 22px;
+}
+#guide #escape .timeline > *,
+#guide #escape .activitylist button,
+#guide #escape .meals > div,
+#guide #escape .notes > div {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 18px;
+  padding: 15px 0;
+  border-top: 1px solid var(--line);
+  font-weight: 600;
+}
+#guide #escape .timeline span,
+#guide #escape .meals span,
+#guide #escape .notes b {
+  color: var(--muted);
+  font-weight: 450;
+  min-width: 25%;
+  font-size: 14px;
+}
+#guide #escape .timeline button:after,
+#guide #escape .activitylist button:after,
+#guide #escape summary:after {
+  content: "+";
+  margin-left: auto;
+  font-size: 20px;
+  font-weight: 400;
+}
+#guide #escape .timeline [aria-pressed="true"]:after {
+  content: "●";
+  font-size: 12px;
+  color: var(--blue);
+}
+#guide #escape .timeline button:hover,
+#guide #escape [aria-pressed="true"]:not(.form *),
+#guide #escape .activitylist button:hover {
+  color: var(--blue);
+}
+#guide #escape .activitylist [aria-expanded="true"]:after,
+#guide #escape details[open] summary:after {
+  content: "−";
+}
+#guide #escape .timeline div div {
+  font-size: 15px;
+}
+#guide #escape .note {
+  font-size: 14px;
+}
+#guide #escape .foodimg {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: 12px;
+  aspect-ratio: 1.1;
+}
+#guide #escape .foodimg img {
+  object-position: center;
+  min-height: 0;
+}
+#guide #escape .foodimg .overlay {
+  height: 77%;
+  align-self: end;
+}
+#guide #escape #dinner .scene,
+#guide #escape .flip .scene {
+  order: 1;
+}
+#guide #escape #dinner {
+  padding-top: calc(var(--space) * 0.65);
+}
+#guide #escape :is(.special, .panorama) img {
+  grid-column: 1/-1;
+  aspect-ratio: 2.58;
+  margin-top: 22px;
+}
+#guide #escape .leisure {
+  margin-top: 44px;
+}
+#guide #escape .feature {
+  margin: 0;
+  aspect-ratio: 1.35;
+}
+#guide #escape .sublegend {
+  font-size: clamp(27px, 2vw, 36px);
+}
+#guide #escape .activitylist button {
+  font-size: 18px;
+}
+#guide #escape .activitylist p {
+  margin: 0 0 16px;
+  font-size: 15px;
+}
+#guide #escape .activitylist p a {
+  margin-left: 10px;
+}
+#guide #escape .switcher {
+  padding-top: calc(0.8 * var(--space));
+}
+#guide #escape .switch-head {
+  scroll-margin-top: 85px;
+}
+#guide #escape .switch-head > div:last-child {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+#guide #escape [data-pane] {
+  padding: 11px 16px;
+  border-radius: 30px;
+  font-size: 14px;
+  background: var(--pale) !important;
+  color: var(--ink);
+}
+#guide #escape [data-pane][aria-current="true"],
+#guide #escape [data-pane]:hover {
+  background: var(--ink) !important;
+  color: white;
+  text-decoration: none;
+}
+#guide #escape .switcher .chapter {
+  padding: 0;
+  margin-top: 28px;
+  scroll-margin-top: 160px;
+}
+#guide #escape .switcher .center p {
+  margin: 0;
+}
+#guide #escape .pair article > img,
+#guide #escape .pair article > .newimage {
+  aspect-ratio: 1.55;
+  height: auto;
+}
+#guide #escape .newimage {
+  background: url(photos/explore.webp) no-repeat;
+  background-size: 202% auto;
+  aspect-ratio: 1.51;
+  border-radius: var(--radius);
+}
+#guide #escape .bird {
+  background-position: 99% 1%;
+}
+#guide #escape .hall {
+  background-position: 1% 99%;
+}
+#guide #escape .shoot {
+  background-position: 99% 99%;
+}
+#guide #escape .scene:has(.newimage) {
+  aspect-ratio: auto;
+}
+#guide #escape .pair .tag,
+#guide #escape .venues .tag {
+  margin: 18px 0 6px;
+}
+#guide #escape .pair a,
+#guide #escape .weather,
+#guide #escape .end {
+  margin-top: 20px;
+}
+#guide #escape .occasioncopy {
+  grid-template-columns: 1fr 1fr auto;
+  margin-top: 30px;
+  align-items: center;
+}
+#guide #escape .occasioncopy .pill {
+  margin-top: 0;
+}
+#guide #escape .venues img {
+  aspect-ratio: 1.05;
+  height: auto;
+}
+#guide #escape .seasons > div {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+#guide #escape .seasons img {
+  width: 26%;
+  aspect-ratio: 0.86;
+  height: auto;
+}
+#guide #escape .seasons p {
+  font-size: 14px;
+  margin-top: 6px;
+}
+/* Layered photo collection */
+#guide #escape #gallery {
+  text-align: center;
+}
+#guide #escape .photos .headrow {
+  justify-content: center;
+}
+#guide #escape .mosaic {
+  position: relative;
+  height: clamp(300px, 37vw, 590px);
+}
+#guide #escape .mosaic figure {
+  position: absolute;
+  width: 32%;
+  height: 100%;
+  left: 34%;
+  top: 0;
+  transition:
+    transform 0.6s cubic-bezier(0.2, 0.6, 0.2, 1),
+    opacity 0.35s;
+  opacity: 0;
+  transform: scale(0.4);
+  pointer-events: none;
+}
+#guide #escape .mosaic figure[data-place="0"] {
+  transform: none;
+  z-index: 3;
+}
+#guide #escape .mosaic figure[data-place="-1"] {
+  transform: translateX(-74%) scale(0.78);
+  z-index: 2;
+}
+#guide #escape .mosaic figure[data-place="1"] {
+  transform: translateX(74%) scale(0.78);
+  z-index: 2;
+}
+#guide #escape .mosaic figure[data-place="-2"] {
+  transform: translateX(-127%) scale(0.54);
+  z-index: 1;
+}
+#guide #escape .mosaic figure[data-place="2"] {
+  transform: translateX(127%) scale(0.54);
+  z-index: 1;
+}
+#guide #escape .mosaic figure:not([inert]) {
+  opacity: 1;
+  pointer-events: auto;
+}
+#guide #escape .mosaic button,
+#guide #escape .reelshots button {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: var(--radius);
+  display: block;
+}
+#guide #escape .mosaic span,
+#guide #escape .reelshots figcaption {
+  position: absolute;
+  z-index: 2;
+  bottom: 7%;
+  left: 8%;
+  color: white;
+  font-weight: 600;
+  pointer-events: none;
+}
+#guide #escape .mosaic figure:not([data-place="0"]) :is(span, button:before) {
+  display: none;
+}
+#guide #escape .photos .stepper button {
+  background: white;
+  color: var(--ink);
+}
+#guide #escape .reelrow {
+  position: relative;
+}
+#guide #escape .reelrow > div:first-child {
+  padding-right: 20%;
+}
+#guide #escape .reelrow .pill {
+  position: absolute;
+  top: 20px;
+  right: 0;
+}
+#guide #escape .reelshots {
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+}
+#guide #escape .reelshots figure {
+  position: relative;
+  aspect-ratio: 0.71;
+  font-size: 14px;
+}
+#guide #escape .reelshots b {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 2;
+  width: 34px;
+  height: 34px;
+}
+#guide #escape .reelshots svg {
+  width: 15px;
+  height: 15px;
+}
+#guide #escape .turn {
+  margin-top: 22px;
+  justify-content: center;
+}
+#guide #escape .faq .split {
+  grid-template-columns: 2fr 3fr;
+  align-items: start;
+  gap: 4%;
+}
+#guide #escape .faq img {
+  margin-top: 26px;
+  aspect-ratio: 1.48;
+  height: auto;
+}
+#guide #escape .faqhelp {
+  margin-bottom: 22px;
+}
+#guide #escape .faqhelp h3 {
+  font-size: 18px;
+}
+#guide #escape details {
+  padding: 0 22px;
+  margin-top: 10px;
+  background: white;
+  border-radius: 14px;
+}
+#guide #escape summary {
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  list-style: none;
+  padding-block: 18px;
+}
+#guide #escape summary::-webkit-details-marker {
+  display: none;
+}
+#guide #escape details p {
+  margin: 0;
+  padding-bottom: 22px;
+}
+#guide #escape #directions .row {
+  margin-top: 24px;
+}
+#guide #escape .groundmap {
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: var(--radius);
+}
+#guide #escape .groundmap img {
+  z-index: -2;
+}
+#guide #escape .groundmap:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 50%, #081727ad);
+  z-index: -1;
+}
+#guide #escape .cap {
+  position: absolute;
+  bottom: 6%;
+  left: 6%;
+  color: white;
+}
+#guide #escape .expand {
+  position: absolute;
+  right: 5%;
+  top: 5%;
+  border-radius: 60px;
+  background: white;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 12px 16px;
+}
+#guide #escape .expand span {
+  margin-left: 7px;
+}
+#guide #escape .notes-grid {
+  text-align: center;
+}
+#guide #escape .quotes article {
+  padding: clamp(22px, 2.35vw, 42px);
+  border-radius: var(--radius);
+  background: var(--pale);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+#guide #escape .quotes article:before {
+  content: "“";
+  font: 60px/0.8 Georgia;
+  color: #297b99;
+}
+#guide #escape .quotes p {
+  margin: 0 0 22px;
+}
+#guide #escape .quotes strong {
+  margin-top: auto;
+  font-size: 14px;
+}
+#guide #escape .reviewbox,
+#guide #escape .partnergrid {
+  margin-top: 32px;
+}
+#guide #escape .reviewbox > div {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+}
+#guide #escape .reviewbox h2,
+#guide #escape #partners h2 {
+  font-size: clamp(24px, 2vw, 36px);
+}
+#guide #escape .reviewbox .duo {
+  grid-area: 1/2/3;
+  margin: 0;
+}
+#guide #escape .proofstrip #partners {
+  padding: 0 var(--gutter) !important;
+}
+#guide #escape .partnergrid {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 36px;
+  align-items: center;
+  border-top: 1px solid var(--line);
+  padding-top: 32px;
+}
+#guide #escape .partnerlist {
+  display: grid;
+  gap: 15px;
+}
+#guide #escape .partnerlist > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+#guide #escape .partnerlist h3 {
+  font-size: 19px;
+}
+#guide #escape .partnerlist > div > div,
+#guide #escape .deskperson > div > div,
+#guide #escape .footcontact {
+  display: flex;
+  gap: 12px 20px;
+  flex-wrap: wrap;
+}
+#guide #escape .partnerlist .link svg {
+  display: none;
+}
+#guide #escape #enquire {
+  margin: var(--space) var(--gutter) 0;
+  background: var(--pale);
+  padding: clamp(26px, 3.2vw, 54px);
+  border-radius: var(--radius);
+}
+#guide #escape #enquire .split {
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: 5%;
+}
+#guide #escape .collage {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 28px;
+  aspect-ratio: 1.4;
+}
+#guide #escape .collage img {
+  min-height: 0;
+}
+#guide #escape .collage img:first-child {
+  grid-row: span 2;
+}
+#guide #escape .deskperson {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 26px;
+}
+#guide #escape .deskperson img {
+  height: 64px;
+  width: 64px;
+  border-radius: 50%;
+}
+#guide #escape .deskperson p {
+  margin: 4px 0;
+}
+#guide #escape .bookingalt {
+  margin-top: 26px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+#guide #escape .form {
+  border: 1px solid var(--line);
+  background: white;
+  color: var(--ink);
+  box-shadow: none;
+  border-radius: var(--radius);
+  padding: clamp(20px, 2.2vw, 40px);
+  width: 100%;
+  min-width: 0;
+}
+#guide #escape .form :is(input:not([type="checkbox"]), textarea, select) {
+  background: #fff;
+  border: 1px solid #bfcbd1;
+  border-radius: 10px;
+  color: var(--ink);
+  min-width: 0;
+}
+#guide #escape .form [aria-invalid="true"] {
+  border-color: #9c2626 !important;
+}
+#guide #escape .form .button,
+#guide #escape .form [aria-pressed="true"] {
+  background: #111f2e;
+  color: white;
+  border-color: transparent;
+  border-radius: 40px;
+}
+#guide #escape .form .button:hover {
+  background: var(--blue);
+}
+#guide #escape .form [data-type] {
+  border-radius: 26px;
+  font-size: 14px;
+}
+#guide #escape .form p {
+  font-size: 13px;
+}
+#guide #escape .receptionfacts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin: 28px 0;
+}
+#guide #escape .receptionfacts > div {
+  display: flex;
+  gap: 10px;
+  font-size: 14px;
+}
+#guide #escape .receptionfacts strong {
+  display: block;
+  font-size: 17px;
+}
+#guide #escape footer {
+  margin-top: var(--space);
+  padding: clamp(48px, 5vw, 96px) var(--gutter) 32px;
+  background:
+    linear-gradient(110deg, #052937f7, #0a182bdc),
+    url(photos/lake.webp) center 70% / cover;
+  color: white;
+  display: grid;
+  grid-template-columns: 1fr 2fr auto;
+  gap: 50px 6%;
+}
+#guide #escape .endmark strong {
+  display: block;
+  font-size: clamp(24px, 2.2vw, 36px);
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+  margin-bottom: 18px;
+}
+#guide #escape .footgroups {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+#guide #escape footer h3 {
+  font-size: 17px;
+  margin-bottom: 14px;
+}
+#guide #escape .footgroups a,
+#guide #escape .endmark span,
+#guide #escape .legal {
+  display: block;
+  color: #e0e7eb;
+  font-size: 14px;
+  line-height: 2.1;
+}
+#guide #escape .legal {
+  grid-column: 1/-1;
+  border-top: 1px solid #ffffff38;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  padding-top: 28px;
+}
+#guide #escape .legal span {
+  margin-right: auto;
+}
+#guide #escape footer .top {
+  align-self: start;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+@media (max-width: 1080px) {
+  #guide #escape {
+    --gutter: 5vw;
+  }
+  #guide #escape .services {
+    gap: 20px;
+  }
+  #guide #escape .row {
+    gap: 10px;
+  }
+  #guide #escape .switch-head {
+    align-items: start;
+    flex-direction: column;
+  }
+  #guide #escape .benefits {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  #guide #escape .seasons > div {
+    display: block;
+  }
+  #guide #escape .seasons img {
+    width: 100%;
+    aspect-ratio: 1.7;
+    margin-bottom: 16px;
+  }
+  #guide #escape .occasioncopy {
+    grid-template-columns: 1fr 1fr;
+  }
+  #guide #escape .occasioncopy .pill {
+    justify-self: start;
+  }
+  #guide #escape #enquire .split {
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 24px;
+  }
+  #guide #escape .last {
+    gap: 26px;
+  }
+  #guide #escape .form .ftypes {
+    flex-wrap: wrap;
+  }
+  #guide #escape .reelshots {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  #guide #escape .reelshots figure:nth-child(n + 4) {
+    display: none;
+  }
+  #guide #escape .reelrow > div:first-child {
+    padding-right: 0;
+  }
+  #guide #escape .reelrow .pill {
+    position: relative;
+    top: 0;
+  }
+  #guide #escape .faqhelp {
+    align-items: start;
+    flex-direction: column;
+    gap: 10px;
+  }
+  #guide #escape .partnergrid,
+  #guide #escape .reviewbox > div {
+    display: block;
+  }
+  #guide #escape .reviewbox .duo,
+  #guide #escape .partnerlist {
+    margin-top: 20px;
+  }
+}
+@media (max-width: 800px) {
+  #guide #escape {
+    --gutter: 6vw;
+    --space: 60px;
+    --gap: 14px;
+  }
+  #guide #escape :is(.split, .welcome, .last, .leisure, .helpgrid),
+  #guide #escape .faq .split,
+  #guide #escape #enquire .split {
+    grid-template-columns: 100%;
+    gap: 28px;
+  }
+  #guide #escape .headrow,
+  #guide #escape .subhead,
+  #guide #escape .end,
+  #guide #escape .aux,
+  #guide #escape .weather {
+    flex-direction: column;
+    align-items: start;
+    gap: 16px;
+  }
+  #guide #escape .headrow,
+  #guide #escape .subhead {
+    margin-bottom: 24px;
+  }
+  #guide #escape .highlights a {
+    flex-basis: 43%;
+  }
+  #guide #escape .welcome {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 14px;
+  }
+  #guide #escape .welcome > div:first-child {
+    grid-column: 1/-1;
+    grid-row: auto;
+    margin-bottom: 12px;
+  }
+  #guide #escape .welcome figure {
+    aspect-ratio: 0.94;
+  }
+  #guide #escape .arrivalphoto {
+    aspect-ratio: 1.9;
+  }
+  #guide #escape .rooms {
+    grid-template-columns: 100%;
+    gap: 42px;
+  }
+  #guide #escape .filmintro > div,
+  #guide #escape .panorama,
+  #guide #escape .special {
+    display: block;
+  }
+  #guide #escape .filmintro .tag,
+  #guide #escape .panorama .tag,
+  #guide #escape .special .tag {
+    margin-bottom: 12px;
+  }
+  #guide #escape .tour,
+  #guide #escape :is(.panorama, .special) img {
+    aspect-ratio: 1.55;
+  }
+  #guide #escape .foodimg {
+    aspect-ratio: 1.55;
+    order: 1;
+  }
+  #guide #escape .scene,
+  #guide #escape .feature,
+  #guide #escape .daygrid,
+  #guide #escape .groundmap {
+    aspect-ratio: 1.4;
+  }
+  #guide #escape .leisure {
+    margin-top: 24px;
+  }
+  #guide #escape .gallery .headrow,
+  #guide #escape .photos .headrow {
+    align-items: center;
+  }
+  #guide #escape .mosaic figure {
+    width: 50%;
+    left: 25%;
+  }
+  #guide #escape .mosaic {
+    height: 53vw;
+  }
+  #guide #escape .mosaic figure[data-place="-1"] {
+    transform: translateX(-40%) scale(0.8);
+  }
+  #guide #escape .mosaic figure[data-place="1"] {
+    transform: translateX(40%) scale(0.8);
+  }
+  #guide #escape .mosaic figure[data-place="-2"] {
+    transform: translateX(-70%) scale(0.58);
+  }
+  #guide #escape .mosaic figure[data-place="2"] {
+    transform: translateX(70%) scale(0.58);
+  }
+  #guide #escape .faq img {
+    aspect-ratio: 2.2;
+  }
+  #guide #escape .faqhelp {
+    flex-direction: row;
+    align-items: center;
+  }
+  #guide #escape .quotes {
+    grid-template-columns: 100%;
+  }
+  #guide #escape footer {
+    grid-template-columns: 1fr auto;
+    gap: 30px;
+  }
+  #guide #escape .footgroups {
+    grid-column: 1/-1;
+    grid-row: 2;
+  }
+  #guide #escape .collage {
+    aspect-ratio: 1.9;
+  }
+  #guide #escape .bookingalt {
+    justify-content: start;
+  }
+}
+@media (max-width: 600px) {
+  #guide #escape {
+    --gutter: 5.6vw;
+    --radius: 16px;
+    --space: 54px;
+  }
+  #guide #escape h2,
+  #guide #escape .subhead h3 {
+    font-size: clamp(28px, 7.8vw, 36px);
+  }
+  #guide #escape .tag {
+    margin-bottom: 9px;
+  }
+  #guide #escape .pill {
+    font-size: 13px;
+    padding: 10px 17px;
+  }
+  #guide #escape .highlights a {
+    flex-basis: 82%;
+    aspect-ratio: 0.94;
+  }
+  #guide #escape .explore .headrow {
+    display: block;
+  }
+  #guide #escape .explore .pill {
+    margin-top: 18px;
+  }
+  #guide #escape .stepper {
+    margin-top: 15px;
+  }
+  #guide #escape .roomfacts {
+    gap: 7px 15px;
+    font-size: 13px;
+  }
+  #guide #escape :is(.pair, .packs, .venues, .seasons, .occasioncopy) {
+    grid-template-columns: 100%;
+    gap: 28px;
+  }
+  #guide #escape .packs > div {
+    aspect-ratio: 1.54;
+  }
+  #guide #escape .benefits {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  #guide #escape .benefits div {
+    padding: 18px 6px;
+  }
+  #guide #escape .services {
+    gap: 24px 16px;
+  }
+  #guide #escape .services .row {
+    flex-direction: column;
+  }
+  #guide #escape .seasons > div {
+    display: flex;
+  }
+  #guide #escape .seasons img {
+    width: 25%;
+    aspect-ratio: 0.83;
+    margin-bottom: 0;
+  }
+  #guide #escape .switch-head > div:last-child {
+    gap: 6px;
+  }
+  #guide #escape [data-pane] {
+    font-size: 13px;
+    padding: 9px 12px;
+  }
+  #guide #escape .mosaic {
+    height: 70vw;
+  }
+  #guide #escape .mosaic figure {
+    width: 62%;
+    left: 19%;
+  }
+  #guide #escape .mosaic figure[data-place="-1"] {
+    transform: translateX(-28%) scale(0.8);
+  }
+  #guide #escape .mosaic figure[data-place="1"] {
+    transform: translateX(28%) scale(0.8);
+  }
+  #guide #escape .mosaic figure[data-place="-2"] {
+    transform: translateX(-45%) scale(0.58);
+  }
+  #guide #escape .mosaic figure[data-place="2"] {
+    transform: translateX(45%) scale(0.58);
+  }
+  #guide #escape .reelshots {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  #guide #escape .reelshots figure:nth-child(n + 3) {
+    display: none;
+  }
+  #guide #escape .reelshots figure {
+    aspect-ratio: 0.64;
+  }
+  #guide #escape .reelshots figcaption {
+    font-size: 13px;
+  }
+  #guide #escape .faqhelp {
+    flex-direction: column;
+    align-items: start;
+  }
+  #guide #escape .expand {
+    font-size: 12px;
+    padding: 10px;
+  }
+  #guide #escape #enquire {
+    margin-inline: 0;
+    border-radius: 0;
+    padding-inline: var(--gutter);
+  }
+  #guide #escape .form {
+    padding: 19px 15px;
+  }
+  #guide #escape .form .ftypes {
+    gap: 6px;
+  }
+  #guide #escape .deskperson img {
+    width: 44px;
+    height: 44px;
+  }
+  #guide #escape .deskperson {
+    gap: 10px;
+  }
+  #guide #escape .footgroups {
+    grid-template-columns: 1fr 1fr;
+  }
+  #guide #escape .legal {
+    gap: 10px 16px;
+    font-size: 13px;
+  }
+  #guide #escape .legal span {
+    width: 100%;
+  }
+  #guide #escape footer .top {
+    font-size: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #guide #escape *,
+  #guide #escape *:before,
+  #guide #escape *:after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+#guide #escape .highlights a:before,
+#guide #escape .packs > div:before,
+#guide #escape .mosaic button:before,
+#guide #escape .reelshots button:before {
+  width: 100%;
+  height: 100%;
+}
+#guide #escape .pill:before,
+#guide #escape .highlights a .diagonal {
+  content: "";
+  width: 16px;
+  height: 16px;
+  position: absolute;
+  right: -35px;
+  top: calc(50% - 8px);
+  background: white;
+  z-index: 3;
+  transition: transform 0.26s;
+  clip-path: polygon(
+    15% 77%,
+    72% 20%,
+    24% 20%,
+    24% 10%,
+    90% 10%,
+    90% 76%,
+    80% 76%,
+    80% 28%,
+    23% 85%
+  );
+}
+#guide #escape .highlights a .diagonal {
+  top: 30px;
+  right: 30px;
+  background: #101925;
+}
+#guide #escape .pill:hover:before,
+#guide #escape .highlights a:hover .diagonal {
+  transform: rotate(45deg);
+}
+#guide #escape .stepper button:after,
+#guide #escape .turn button:after {
+  display: block;
+}
+#guide #escape .hills {
+  max-height: 190px;
+}
+#guide #escape .answers summary {
+  font-size: clamp(15px, 1.1vw, 19px);
+  line-height: 1.45;
+}
+#guide #escape .faqhelp .pill {
+  flex-shrink: 0;
+}
+#guide #escape .seasons img {
+  border-radius: 12px;
+}
+#guide #escape .pill {
+  cursor: pointer;
+}
+#guide #escape .mosaic {
+  touch-action: pan-y pinch-zoom;
+}
+#guide #escape .mosaic button:focus-visible {
+  outline-offset: -4px;
+}
+#guide #escape .form :is(h3, button, select, input, textarea) {
+  letter-spacing: normal;
+}
+#guide #escape .form .button {
+  cursor: pointer;
+}
+#guide #escape #films .reelshots b,
+#guide #escape .tour .circle {
+  color: #112436;
+}
+#guide #escape .tag {
+  letter-spacing: 0.005em;
+}
+#guide #escape .footgroups a {
+  padding-block: 3px;
+}
+#guide #escape .roomfacts span {
+  line-height: 1.5;
+}
+#guide #escape .switcher .center .lead {
+  color: var(--muted);
+}
+#guide #escape .getaways .packs > div > img {
+  position: absolute;
+  inset: 0;
+}
+#guide #escape .highlights a img {
+  position: absolute;
+  inset: 0;
+}
+#guide #escape .rooms figure img {
+  position: absolute;
+  inset: 0;
+}
+#guide #escape .scene .newimage {
+  width: 100%;
+}
+#guide #escape .weather > svg {
+  display: none;
+}
+#guide #escape .faq img {
+  height: auto;
+}
+#guide #escape .gallery .mosaic figure {
+  border-radius: var(--radius);
+}
+#guide #escape #activities .lead,
+#guide #escape #events .lead {
+  margin-top: 0;
+}
+#guide #escape :is(.tour, .reelshots button) svg {
+  stroke: currentColor;
+}
+#guide #escape .reelshots figcaption {
+  right: 6%;
+}
+@media (max-width: 800px) {
+  #guide #escape #activities .lead,
+  #guide #escape #events .lead {
+    margin-top: 14px;
+  }
+}
+#guide
+  #escape
+  :is(
+    .panorama,
+    .special,
+    .story,
+    .filmintro,
+    .activityindex,
+    .reviewbox,
+    .partnergrid
+  )
+  p {
+  color: #53616b;
+}
+#guide #escape .expand .atlas {
+  display: none;
+}
+#guide #escape .expand {
+  display: flex;
+  align-items: center;
+}
+#guide #escape .expand span {
+  margin-left: 0;
+}
+#guide #escape .expand svg:last-child {
+  margin-left: 7px;
+}
+#guide #escape .rooms .rname {
+  min-height: 1.5em;
+}
+#guide #escape .benefits svg,
+#guide #escape .row svg {
+  color: #085e86;
+}
+#guide #escape .notes-grid .tag {
+  font-weight: 600;
+  color: #425e70;
+}
+#guide #escape .mosaic figure:not([inert]) button {
+  cursor: zoom-in;
+}
+#guide #escape .mosaic figure[inert] {
+  visibility: hidden;
+}
+#guide #escape .faqhelp .pill {
+  flex-shrink: 1;
+}
+#guide #escape :is(.tour, .pill, .highlights a, .stepper button, .turn button) {
+  -webkit-tap-highlight-color: transparent;
+}

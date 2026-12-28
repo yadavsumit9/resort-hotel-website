@@ -3,12 +3,54 @@
   const $ = (s, el = document) => el.querySelector(s),
     $$ = (s, el = document) => Array.from(el.querySelectorAll(s));
   const cfg = window.property;
+  const copy = window.localized || {};
+  Object.assign(copy, {
+    "Explore the resort": ["रिसॉर्ट देखें", "रिसॉर्ट पाहा"],
+    "One resort, many ways to spend the day": [
+      "एक रिसॉर्ट, दिन बिताने के कई तरीके",
+      "एक रिसॉर्ट, दिवस घालवण्याचे अनेक पर्याय",
+    ],
+    "View gallery": ["तस्वीरें देखें", "फोटो पाहा"],
+    "About Paresh": ["परेश के बारे में", "परेश विषयी"],
+    "Overnight stays": ["रात का ठहराव", "मुक्काम"],
+    Facilities: ["सुविधाएँ", "सोयीसुविधा"],
+    "During your stay": ["आपके ठहराव के दौरान", "मुक्कामादरम्यान"],
+    Celebrations: ["समारोह", "समारंभ"],
+    "Things to do": ["गतिविधियाँ", "उपक्रम"],
+    "Getting here": ["कैसे पहुँचें", "कसे पोहोचाल"],
+    Enquiries: ["पूछताछ", "चौकशी"],
+    "After sunset": ["सूर्यास्त के बाद", "सूर्यास्तानंतर"],
+    "When to visit": ["कब आएँ", "कधी यावे"],
+    "In the hills": ["पहाड़ियों में", "डोंगरांमध्ये"],
+    "Through the lens": ["तस्वीरों में", "छायाचित्रांतून"],
+    "Still have a question?": ["कोई और सवाल है?", "आणखी काही प्रश्न आहेत का?"],
+    "Sample guest notes": [
+      "अतिथि संदेश के नमूने",
+      "पाहुण्यांच्या अभिप्रायांचे नमुने",
+    ],
+    "Memories from the resort": ["रिसॉर्ट की यादें", "रिसॉर्टच्या आठवणी"],
+    "Wedding weekend": ["शादी का उत्सव", "लग्नसोहळा"],
+    "We had tea on the cottage verandah every morning. That quiet hour was my favourite part of the trip.":
+      [
+        "हर सुबह कॉटेज के बरामदे में चाय पी। सुकून का वह एक घंटा मुझे सबसे ज़्यादा पसंद आया।",
+        "रोज सकाळी कॉटेजच्या ओसरीवर चहा घेतला. तो निवांत तास मला सगळ्यात जास्त आवडला.",
+      ],
+    "The kids went straight from lunch to the carrom board. We still had time for a walk before leaving.":
+      [
+        "खाने के बाद बच्चे कैरम खेलने लगे। लौटने से पहले हम टहलने भी गए।",
+        "जेवण झाल्याबरोबर मुलं कॅरम खेळायला गेली. निघण्याआधी आम्ही फेरफटकाही मारला.",
+      ],
+    "We had our ceremony under the trees and dinner on the terrace. Our grandparents could walk back to their rooms.":
+      [
+        "पेड़ों के नीचे शादी हुई और छत पर भोजन हुआ। दादा-दादी पैदल ही कमरे तक लौट सके।",
+        "झाडांखाली लग्न झालं आणि गच्चीवर जेवण. आजी-आजोबांना खोलीपर्यंत सहज चालत जाता आलं.",
+      ],
+  });
   const panel = $("#panel"),
     content = $("#content"),
     form = $("#inquiry"),
     rail = $("#rail");
   const sections = $$(".chapter");
-  const copy = window.localized || {};
   copy["Contact Now"] = ["संपर्क करें", "संपर्क साधा"];
   let lang = "en",
     media = null,
@@ -37,6 +79,35 @@
     a.rel = "noopener noreferrer";
     return a;
   };
+  const menuIds = [
+    "home",
+    "about",
+    "rooms",
+    "included",
+    "services",
+    "day-pass",
+    "dining",
+    "dinner",
+    "activities",
+    "trekking",
+    "birdwatching",
+    "bonfire",
+    "nearby",
+    "seasons",
+    "events",
+    "lawns",
+    "hall",
+    "photography",
+    "teams",
+    "gallery",
+    "films",
+    "reviews",
+    "partners",
+    "directions",
+    "faq",
+    "enquire",
+    "contact",
+  ];
   const menuNames = [
     "Home",
     "About the property",
@@ -292,11 +363,11 @@
       group.append(make("h3", tr(title)));
       for (let i = start; i <= end; i++) {
         const link = make("a", tr(menuNames[i]));
-        link.href = "#" + sections[i].id;
+        link.href = menuIds[i] === "films" ? "#tour" : "#" + menuIds[i];
         link.onclick = (e) => {
           e.preventDefault();
           close();
-          navigate(sections[i].id);
+          navigate(link.hash.slice(1));
         };
         group.append(link);
       }
@@ -931,7 +1002,19 @@
     const i = sections.findLastIndex(
       (el) => !el.hidden && el.getBoundingClientRect().top <= innerHeight * 0.3,
     );
-    const group = i === 2 ? "rooms" : i >= 8 && i <= 13 ? "activities" : "";
+    const group =
+      sections[i]?.id === "rooms"
+        ? "rooms"
+        : [
+              "activities",
+              "trekking",
+              "birdwatching",
+              "bonfire",
+              "nearby",
+              "seasons",
+            ].includes(sections[i]?.id)
+          ? "activities"
+          : "";
     for (const a of $$(".navlinks a")) {
       if (a.hash === "#" + group) a.setAttribute("aria-current", "location");
       else if (a.hasAttribute("aria-current"))

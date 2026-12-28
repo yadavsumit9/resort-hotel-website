@@ -7,7 +7,7 @@
 <link rel="preload" href="photos/paresh-pool-portrait.webp" as="image" fetchpriority="high" media="(orientation:portrait)">
 <link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="interactive.css"><link rel="stylesheet" href="estate.css"><link rel="stylesheet" href="arrival.css">
-<script defer src="settings.js"></script><script defer src="languages.js"></script><script defer src="app.js"></script><link rel="stylesheet" href="ratings.css"><script defer src="ratings.js"></script></head>
+<script defer src="settings.js"></script><script defer src="languages.js"></script><script defer src="app.js"></script><link rel="stylesheet" href="ratings.css"><script defer src="ratings.js"></script><link rel="stylesheet" href="journey.css"><script defer src="journey.js"></script></head>
 <body><a class="skip" href="#rooms">Skip to rooms</a><nav id="mast" aria-label="Main navigation">
   <div class="navstart">
     <button type="button" class="mob" data-action="menu" aria-label="All sections" aria-haspopup="dialog"><b></b></button>
@@ -74,1795 +74,493 @@
   <small></small>
   <div class="ratings-window"><div class="ratings-track"></div></div>
 </section>
-<div class="highlights" role="navigation" aria-label="Explore the property"><a href="#rooms"><svg aria-hidden="true"
-  class="lucide lucide-bed-double"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8" />
-  <path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4" />
-  <path d="M12 4v6" />
-  <path d="M2 18h20" />
-</svg>
-<span>Rooms &amp; cottages</span></a><a href="#activities"><svg aria-hidden="true"
-  class="lucide lucide-waves-ladder"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M19 5a2 2 0 0 0-2 2v11" />
-  <path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" />
-  <path d="M7 13h10" />
-  <path d="M7 9h10" />
-  <path d="M9 5a2 2 0 0 0-2 2v11" />
-</svg>
-<span>Swimming pool</span></a><a href="#dining"><svg aria-hidden="true"
-  class="lucide lucide-utensils"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" />
-  <path d="M7 2v20" />
-  <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2zm0 0v7" />
-</svg>
-<span>Restaurant</span></a><a href="#day-pass"><svg aria-hidden="true"
-  class="lucide lucide-sun"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <circle cx="12" cy="12" r="4" />
-  <path d="M12 2v2" />
-  <path d="M12 20v2" />
-  <path d="m4.93 4.93 1.41 1.41" />
-  <path d="m17.66 17.66 1.41 1.41" />
-  <path d="M2 12h2" />
-  <path d="M20 12h2" />
-  <path d="m6.34 17.66-1.41 1.41" />
-  <path d="m19.07 4.93-1.41 1.41" />
-</svg>
-<span>Day pass</span></a><a href="#trekking"><svg aria-hidden="true"
-  class="lucide lucide-mountain-snow"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="m4.557 12.585 3.161 3.1a1 1 0 0 0 1.475-.082l1.835-2.248a1 1 0 0 1 1.49-.068l1.407 1.438a1 1 0 0 0 1.347.076l3.821-3.114" />
-  <path d="M9.895 2.553a1 1 0 0 0-1.777-.021l-.06.135-6 17A1 1 0 0 0 3.001 21h18a1 1 0 0 0 .941-1.336l-5-14a1 1 0 0 0-1.717-.296l-1.208 1.993a1 1 0 0 1-1.752-.067z" />
-</svg>
-<span>Nature walks</span></a><a href="#events"><svg aria-hidden="true"
-  class="lucide lucide-tent-tree"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <circle cx="4" cy="4" r="2" />
-  <path d="m14 5 3-3 3 3" />
-  <path d="m14 10 3-3 3 3" />
-  <path d="M17 14V2" />
-  <path d="M17 14H7l-5 8h20Z" />
-  <path d="M8 14v8" />
-  <path d="m9 14 5 8" />
-</svg>
-<span>Event spaces</span></a></div></section>
-<section class="chapter pad welcomeWrap" id="about" aria-labelledby="heading-about"><div class="intro">
-<figure><img class="" src="photos/1.webp" alt="Shaded walkway at Paresh Holiday Resort" loading="lazy"></figure>
-<div><svg aria-hidden="true" class="sprig" viewBox="0 0 256 182" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
-<defs><g id="blade"><path d="M0 0Q23 -21 54 -13Q80 -5 107 1Q72 14 37 8Q13 6 0 0Z M0 0Q34 -7 62 -2T105 1"/><path stroke-width=".56" d="M8 -1.1q7 -6 15 -2.5M10 -1.1q7 6 15 2.5"/><path stroke-width=".56" d="M14 -1.8q7 -6 15 -4.3M16 -1.8q7 6 15 4.3"/><path stroke-width=".56" d="M20 -2.3q7 -6 15 -6.0M22 -2.3q7 6 15 6.0"/><path stroke-width=".56" d="M26 -2.8q7 -6 15 -7.4M28 -2.8q7 6 15 7.4"/><path stroke-width=".56" d="M32 -3.0q7 -6 15 -8.6M34 -3.0q7 6 15 8.6"/><path stroke-width=".56" d="M38 -3.0q7 -6 15 -9.4M40 -3.0q7 6 15 9.4"/><path stroke-width=".56" d="M44 -2.8q7 -6 15 -9.9M46 -2.8q7 6 15 9.9"/><path stroke-width=".56" d="M50 -2.3q7 -6 15 -10.0M52 -2.3q7 6 15 10.0"/><path stroke-width=".56" d="M56 -1.8q7 -6 15 -9.7M58 -1.8q7 6 15 9.7"/><path stroke-width=".56" d="M62 -1.1q7 -6 15 -9.1M64 -1.1q7 6 15 9.1"/><path stroke-width=".56" d="M68 -0.3q7 -6 15 -8.2M70 -0.3q7 6 15 8.2"/><path stroke-width=".56" d="M74 0.5q7 -6 15 -7.0M76 0.5q7 6 15 7.0"/><path stroke-width=".56" d="M80 1.3q7 -6 15 -5.5M82 1.3q7 6 15 5.5"/><path stroke-width=".56" d="M86 2.0q7 -6 15 -3.8M88 2.0q7 6 15 3.8"/></g></defs>
-<path d="M248 19C209 23 182 48 143 48Q83 49 32 82M207 31Q195 49 157 62M122 51Q102 61 95 84M156 48Q144 73 127 94M174 46Q149 93 158 124M207 31Q175 18 153 21M121 51Q102 35 87 39M127 48Q121 36 112 33"/>
-<use href="#blade" transform="translate(157 61) rotate(48) scale(.9)"/><use href="#blade" transform="translate(189 47) rotate(26) scale(.66)"/>
-<use href="#blade" transform="translate(154 20) rotate(186) scale(.89)"/><use href="#blade" transform="translate(90 39) rotate(175) scale(.78)"/><use href="#blade" transform="translate(92 58) rotate(155) scale(.93)"/>
-<use href="#blade" transform="translate(78 65) rotate(131) scale(.87)"/>
-<use href="#blade" transform="translate(158 102) rotate(70) scale(.72)"/>
-<path d="M94 82C61 69 44 118 74 148Q83 156 96 158C95 146 95 139 106 128C126 107 116 87 94 82ZM89 86C67 79 50 117 77 143M79 88Q58 104 74 134M77 95Q64 113 78 133M109 99Q117 110 99 128Q89 137 91 149M109 109Q107 117 99 123M95 86q1-22 17-32M115 99C136 79 164 104 145 137Q132 161 110 163Q115 154 109 142Q104 133 108 125M118 102Q139 90 146 113M124 104Q135 99 142 109M123 155Q142 141 145 120M124 150Q135 140 138 131"/></svg>
-<h2 id="heading-about">Among the mango trees, above Mulshi Lake.</h2>
+</section>
+<div id="guide"><div id="escape"><div class="explore block"><div class="headrow"><div><div class="tag">Explore the resort</div><h2>One resort, many ways to spend the day</h2></div><a class="pill" href="#gallery">View gallery</a></div><div aria-label="Explore the property" class="highlights" role="navigation"><a href="#rooms"><img alt="" loading="lazy" src="photos/cottage.webp"/>
+<span>Rooms &amp; cottages</span><i class="diagonal" aria-hidden="true"></i></a><a href="#activities"><img alt="" loading="lazy" src="photos/day.webp"/>
+<span>Swimming pool</span><i class="diagonal" aria-hidden="true"></i></a><a href="#dining"><img alt="" loading="lazy" src="photos/y1.webp"/>
+<span>Restaurant</span><i class="diagonal" aria-hidden="true"></i></a><a href="#day-pass"><img alt="" loading="lazy" src="photos/z5.webp"/>
+<span>Day pass</span><i class="diagonal" aria-hidden="true"></i></a><a href="#trekking"><img alt="" loading="lazy" src="photos/n10.webp"/>
+<span>Nature walks</span><i class="diagonal" aria-hidden="true"></i></a><a href="#events"><img alt="" loading="lazy" src="photos/y2.webp"/>
+<span>Event spaces</span><i class="diagonal" aria-hidden="true"></i></a></div><div class="stepper"><button aria-label="Previous" data-step="-1" type="button"></button><button aria-label="Next" data-step="1" type="button"></button></div></div><section aria-labelledby="heading-about" class="chapter pad welcomeWrap" id="about"><div class="welcome">
+
+<div>
+<div class="tag">About Paresh</div><h2 id="heading-about">Among the mango trees, above Mulshi Lake.</h2>
 <p>Wake up in a garden cottage or a courtyard room. Follow the shaded path down to the pool, or join us just for lunch on the verandah.</p>
-<div class="duo"><a class="link" href="#directions">See the estate map <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
-</svg>
-</a><a class="link" href="#films">Meet our hosts <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
+<div class="duo"><a class="pill" href="#directions">See the estate map 
+</a><a class="link" href="#films">Meet our hosts <svg aria-hidden="true" class="lucide lucide-arrow-up-right" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M7 7h10v10"></path>
+<path d="M7 17 17 7"></path>
 </svg>
 </a></div></div>
-<figure><img class="" src="photos/x8.webp" alt="A sun hat by the window" loading="lazy"></figure>
-</div><button type="button" class="preview" data-action="demo">Demo property <svg aria-hidden="true"
-  class="lucide lucide-info"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <circle cx="12" cy="12" r="10" />
-  <path d="M12 16v-4" />
-  <path d="M12 8h.01" />
+
+<figure><img alt="Shaded walkway at Paresh Holiday Resort" class="" loading="lazy" src="photos/1.webp"/></figure><figure><img alt="" class="" loading="lazy" src="photos/n4.webp"/></figure></div><button class="preview" data-action="demo" type="button">Demo property <svg aria-hidden="true" class="lucide lucide-info" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<circle cx="12" cy="12" r="10"></circle>
+<path d="M12 16v-4"></path>
+<path d="M12 8h.01"></path>
 </svg>
 </button>
-</section>
-<section class="chapter pad sleep" id="rooms" aria-labelledby="heading-rooms"><div class="center"><h2 id="heading-rooms">Rooms &amp; cottages</h2><p class="lead">Choose a garden cottage or a room by the courtyard. Both are a short walk from the pool, restaurant and mango orchard.</p></div><div class="rooms">
-<article><figure><img src="photos/cottage.webp" loading="lazy" decoding="auto" alt="Garden Cottage and its shaded verandah"><img class="alternate" src="photos/bed.webp" loading="lazy" decoding="auto" alt="Interior of a Garden Cottage" hidden="hidden"><button type="button" class="other-photo" aria-label="Switch room photo"><svg aria-hidden="true"
-  class="lucide lucide-images"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="m22 11-1.296-1.296a2.4 2.4 0 0 0-3.408 0L11 16" />
-  <path d="M4 8a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2" />
-  <circle cx="13" cy="7" r="1" fill="currentColor" />
-  <rect x="8" y="2" width="14" height="14" rx="2" />
+</section><section aria-labelledby="heading-rooms" class="chapter pad sleep" id="rooms"><div class="center"><div class="tag">Overnight stays</div><h2 id="heading-rooms">Rooms &amp; cottages</h2><p class="lead">Choose a garden cottage or a room by the courtyard. Both are a short walk from the pool, restaurant and mango orchard.</p></div><div class="rooms">
+<article><figure><img alt="Garden Cottage and its shaded verandah" decoding="auto" loading="lazy" src="photos/cottage.webp"/><img alt="Interior of a Garden Cottage" class="alternate" decoding="auto" hidden="hidden" loading="lazy" src="photos/bed.webp"/><button aria-label="Switch room photo" class="other-photo" type="button">
+<span>1 / 2</span></button></figure><div class="rname"><h3>Garden Cottage</h3></div><p>Step onto your private verandah for morning tea beneath the mango trees.</p><div class="roomfacts"><span><svg aria-hidden="true" class="lucide lucide-users" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+<path d="M16 3.128a4 4 0 0 1 0 7.744"></path>
+<path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+<circle cx="9" cy="7" r="4"></circle>
 </svg>
-<span>1 / 2</span></button></figure><div class="plate">Resort cottage</div><div class="rname"><h3>Garden Cottage</h3><a class="link" href="#enquire" data-enquire="stay:cottage" aria-label="Contact about Garden Cottage">Contact us <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
+ 2 guests</span><span><svg aria-hidden="true" class="lucide lucide-bed-double" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8"></path>
+<path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"></path>
+<path d="M12 4v6"></path>
+<path d="M2 18h20"></path>
 </svg>
-</a></div><p>Step onto your private verandah for morning tea beneath the mango trees.</p><div class="roomfacts"><span><svg aria-hidden="true"
-  class="lucide lucide-users"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
-  <path d="M16 3.128a4 4 0 0 1 0 7.744" />
-  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
-  <circle cx="9" cy="7" r="4" />
+ King bed</span><span><svg aria-hidden="true" class="lucide lucide-trees" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0"></path>
+<path d="M7 16v6"></path>
+<path d="M13 19v3"></path>
+<path d="M12 19h8.3a1 1 0 0 0 .7-1.7L18 14h.3a1 1 0 0 0 .7-1.7L16 9h.2a1 1 0 0 0 .8-1.7L13 3l-1.4 1.5"></path>
 </svg>
- 2 guests</span><span><svg aria-hidden="true"
-  class="lucide lucide-bed-double"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8" />
-  <path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4" />
-  <path d="M12 4v6" />
-  <path d="M2 18h20" />
+ Garden view</span></div><a aria-label="Contact about Garden Cottage" class="pill" data-enquire="stay:cottage" href="#enquire">Contact us 
+</a></article>
+<article><figure><img alt="Light-filled Courtyard Room overlooking the pool" decoding="auto" loading="lazy" src="photos/room.webp"/><img alt="Vanity and basin" class="alternate" decoding="auto" hidden="hidden" loading="lazy" src="photos/n1.webp"/><button aria-label="Switch room photo" class="other-photo" type="button">
+<span>1 / 2</span></button></figure><div class="rname"><h3>Courtyard Room</h3></div><p>Look out over the courtyard, with breakfast just a few steps away.</p><div class="roomfacts"><span><svg aria-hidden="true" class="lucide lucide-users" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+<path d="M16 3.128a4 4 0 0 1 0 7.744"></path>
+<path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+<circle cx="9" cy="7" r="4"></circle>
 </svg>
- King bed</span><span><svg aria-hidden="true"
-  class="lucide lucide-trees"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0" />
-  <path d="M7 16v6" />
-  <path d="M13 19v3" />
-  <path d="M12 19h8.3a1 1 0 0 0 .7-1.7L18 14h.3a1 1 0 0 0 .7-1.7L16 9h.2a1 1 0 0 0 .8-1.7L13 3l-1.4 1.5" />
+ 2 guests</span><span><svg aria-hidden="true" class="lucide lucide-bed-double" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8"></path>
+<path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"></path>
+<path d="M12 4v6"></path>
+<path d="M2 18h20"></path>
 </svg>
- Garden view</span></div></article>
-<article><figure><img src="photos/room.webp" loading="lazy" decoding="auto" alt="Light-filled Courtyard Room overlooking the pool"><img class="alternate" src="photos/n1.webp" loading="lazy" decoding="auto" alt="Vanity and basin" hidden="hidden"><button type="button" class="other-photo" aria-label="Switch room photo"><svg aria-hidden="true"
-  class="lucide lucide-images"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="m22 11-1.296-1.296a2.4 2.4 0 0 0-3.408 0L11 16" />
-  <path d="M4 8a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2" />
-  <circle cx="13" cy="7" r="1" fill="currentColor" />
-  <rect x="8" y="2" width="14" height="14" rx="2" />
+ Queen bed</span><span><svg aria-hidden="true" class="lucide lucide-landmark" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M10 18v-7"></path>
+<path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z"></path>
+<path d="M14 18v-7"></path>
+<path d="M18 18v-7"></path>
+<path d="M3 22h18"></path>
+<path d="M6 18v-7"></path>
 </svg>
-<span>1 / 2</span></button></figure><div class="plate">Hotel room</div><div class="rname"><h3>Courtyard Room</h3><a class="link" href="#enquire" data-enquire="stay:courtyard" aria-label="Contact about Courtyard Room">Contact us <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
+ Courtyard view</span></div><a aria-label="Contact about Courtyard Room" class="pill" data-enquire="stay:courtyard" href="#enquire">Contact us 
+</a></article></div></section><section aria-labelledby="heading-included" class="chapter pad sand perks" id="included"><div class="tag">Facilities</div><h2 id="heading-included">Amenities with every stay</h2><svg aria-hidden="true" class="hills" fill="none" viewbox="0 0 900 214">
+<defs><lineargradient id="valley" x2="0" y2="1"><stop stop-color="#79b7cf"></stop><stop offset="1" stop-color="#f5f7f8"></stop></lineargradient><lineargradient id="mist" x2="0" y2="1"><stop stop-color="#f5f7f8" stop-opacity="0"></stop><stop offset="1" stop-color="#f5f7f8"></stop></lineargradient><g id="orchardTree"><path d="M-2 0v-46h4V0" fill="#326e63"></path><path d="M-19-21Q-32-30-21-42Q-22-58-6-56Q10-75 20-53Q33-45 25-34Q32-17 4-17Z" fill="#49957d"></path></g></defs>
+<circle cx="468" cy="79" fill="#ffd68b" r="58"></circle>
+<path d="M5 182 159 79 236 99 333 25 363 31 398 65 433 59 483 102 542 89 602 50 666 75 701 60 880 157V214H0Z" fill="url(#valley)"></path>
+<path d="m40 188 148-91 41 15 77-40 149 68 108-24 107-63 41 27 45-1 124 97v34H35Z" fill="#4d96ae"></path>
+<path d="M0 151 Q155 50 304 139T570 143Q763 55 900 147V214H0Z" fill="#245e70"></path>
+<path d="M0 177Q169 153 362 165T900 161V214H0Z" fill="#b3e0df"></path>
+<path d="M338 169V122H559V169Z" fill="#ecbc84"></path><path d="M312 126 367 92H525L583 126Z" fill="#914d32"></path><path d="M334 127H563M340 129V168M554 129V168" stroke="#fff6dc" stroke-width="6"></path>
+<path d="M362 153H538" stroke="#285563" stroke-dasharray="21 9" stroke-width="23"></path>
+<use href="#orchardTree" transform="translate(330 177) scale(1.45)"></use><use href="#orchardTree" transform="translate(290 176)"></use><use href="#orchardTree" transform="translate(216 185) scale(1.9)"></use><use href="#orchardTree" transform="translate(568 175)"></use><use href="#orchardTree" transform="translate(623 179) scale(1.6)"></use><use href="#orchardTree" transform="translate(676 187) scale(1.8)"></use>
+<path d="M522 30q10-2 14 5 4-8 14-9m6-9q7 0 9 4 3-6 11-7" stroke="#234959" stroke-width="2"></path>
+<path d="M0 143H900V214H0Z" fill="url(#mist)"></path></svg><div class="split"><div><div class="benefits"><div><svg aria-hidden="true" class="lucide lucide-coffee" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M10 2v2"></path>
+<path d="M14 2v2"></path>
+<path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"></path>
+<path d="M6 2v2"></path>
 </svg>
-</a></div><p>Look out over the courtyard, with breakfast just a few steps away.</p><div class="roomfacts"><span><svg aria-hidden="true"
-  class="lucide lucide-users"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
-  <path d="M16 3.128a4 4 0 0 1 0 7.744" />
-  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
-  <circle cx="9" cy="7" r="4" />
+ Breakfast</div><div><svg aria-hidden="true" class="lucide lucide-waves" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 12q2.5 2 5 0t5 0 5 0 5 0"></path>
+<path d="M2 19q2.5 2 5 0t5 0 5 0 5 0"></path>
+<path d="M2 5q2.5 2 5 0t5 0 5 0 5 0"></path>
 </svg>
- 2 guests</span><span><svg aria-hidden="true"
-  class="lucide lucide-bed-double"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8" />
-  <path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4" />
-  <path d="M12 4v6" />
-  <path d="M2 18h20" />
+ Pool access</div><div><svg aria-hidden="true" class="lucide lucide-wifi" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 20h.01"></path>
+<path d="M2 8.82a15 15 0 0 1 20 0"></path>
+<path d="M5 12.859a10 10 0 0 1 14 0"></path>
+<path d="M8.5 16.429a5 5 0 0 1 7 0"></path>
 </svg>
- Queen bed</span><span><svg aria-hidden="true"
-  class="lucide lucide-landmark"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M10 18v-7" />
-  <path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z" />
-  <path d="M14 18v-7" />
-  <path d="M18 18v-7" />
-  <path d="M3 22h18" />
-  <path d="M6 18v-7" />
+ Wi-Fi</div><div><svg aria-hidden="true" class="lucide lucide-snowflake" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m10 20-1.25-2.5L6 18"></path>
+<path d="M10 4 8.75 6.5 6 6"></path>
+<path d="m14 20 1.25-2.5L18 18"></path>
+<path d="m14 4 1.25 2.5L18 6"></path>
+<path d="m17 21-3-6h-4"></path>
+<path d="m17 3-3 6 1.5 3"></path>
+<path d="M2 12h6.5L10 9"></path>
+<path d="m20 10-1.5 2 1.5 2"></path>
+<path d="M22 12h-6.5L14 15"></path>
+<path d="m4 10 1.5 2L4 14"></path>
+<path d="m7 21 3-6-1.5-3"></path>
+<path d="m7 3 3 6h4"></path>
 </svg>
- Courtyard view</span></div></article></div></section>
-<section class="chapter pad sand perks" id="included" aria-labelledby="heading-included"><div class="split"><div><h2 id="heading-included">Amenities with every stay</h2><div class="benefits"><div><svg aria-hidden="true"
-  class="lucide lucide-coffee"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M10 2v2" />
-  <path d="M14 2v2" />
-  <path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1" />
-  <path d="M6 2v2" />
+ Air conditioning</div><div><svg aria-hidden="true" class="lucide lucide-shower-head" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m4 4 2.5 2.5"></path>
+<path d="M13.5 6.5a4.95 4.95 0 0 0-7 7"></path>
+<path d="M15 5 5 15"></path>
+<path d="M14 17v.01"></path>
+<path d="M10 16v.01"></path>
+<path d="M13 13v.01"></path>
+<path d="M16 10v.01"></path>
+<path d="M11 20v.01"></path>
+<path d="M17 14v.01"></path>
+<path d="M20 11v.01"></path>
 </svg>
- Breakfast</div><div><svg aria-hidden="true"
-  class="lucide lucide-waves"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M2 12q2.5 2 5 0t5 0 5 0 5 0" />
-  <path d="M2 19q2.5 2 5 0t5 0 5 0 5 0" />
-  <path d="M2 5q2.5 2 5 0t5 0 5 0 5 0" />
+ Hot shower</div><div><svg aria-hidden="true" class="lucide lucide-car" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"></path>
+<circle cx="7" cy="17" r="2"></circle>
+<path d="M9 17h6"></path>
+<circle cx="17" cy="17" r="2"></circle>
 </svg>
- Pool access</div><div><svg aria-hidden="true"
-  class="lucide lucide-wifi"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M12 20h.01" />
-  <path d="M2 8.82a15 15 0 0 1 20 0" />
-  <path d="M5 12.859a10 10 0 0 1 14 0" />
-  <path d="M8.5 16.429a5 5 0 0 1 7 0" />
+ Parking</div></div><div class="aux"><p>Ask us about extra beds, meals for children and transfers before you travel.</p><a class="link" href="#faq">Step-free access &amp; extra beds <svg aria-hidden="true" class="lucide lucide-arrow-up-right" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M7 7h10v10"></path>
+<path d="M7 17 17 7"></path>
 </svg>
- Wi-Fi</div><div><svg aria-hidden="true"
-  class="lucide lucide-snowflake"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="m10 20-1.25-2.5L6 18" />
-  <path d="M10 4 8.75 6.5 6 6" />
-  <path d="m14 20 1.25-2.5L18 18" />
-  <path d="m14 4 1.25 2.5L18 6" />
-  <path d="m17 21-3-6h-4" />
-  <path d="m17 3-3 6 1.5 3" />
-  <path d="M2 12h6.5L10 9" />
-  <path d="m20 10-1.5 2 1.5 2" />
-  <path d="M22 12h-6.5L14 15" />
-  <path d="m4 10 1.5 2L4 14" />
-  <path d="m7 21 3-6-1.5-3" />
-  <path d="m7 3 3 6h4" />
+</a></div></div></div>
+</section><section aria-labelledby="heading-services" class="chapter pad guestServices" id="services"><div class="headrow"><div><div class="tag">During your stay</div><h2 id="heading-services">Guest services</h2></div><a class="pill" href="#contact">Contact our team 
+</a></div><div class="helpgrid"><img alt="A member of the team by the car" class="arrivalphoto" loading="lazy" src="photos/x6.webp"/><div class="services"><div class="row"><svg aria-hidden="true" class="lucide lucide-concierge-bell" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M3 20a1 1 0 0 1-1-1v-1a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1Z"></path>
+<path d="M20 16a8 8 0 1 0-16 0"></path>
+<path d="M12 4v4"></path>
+<path d="M10 4h4"></path>
 </svg>
- Air conditioning</div><div><svg aria-hidden="true"
-  class="lucide lucide-shower-head"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="m4 4 2.5 2.5" />
-  <path d="M13.5 6.5a4.95 4.95 0 0 0-7 7" />
-  <path d="M15 5 5 15" />
-  <path d="M14 17v.01" />
-  <path d="M10 16v.01" />
-  <path d="M13 13v.01" />
-  <path d="M16 10v.01" />
-  <path d="M11 20v.01" />
-  <path d="M17 14v.01" />
-  <path d="M20 11v.01" />
+<div><h3 class="smallhead">Reception</h3><p>Check-in, directions and local tips.</p></div></div><div class="row"><svg aria-hidden="true" class="lucide lucide-bed-double" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8"></path>
+<path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"></path>
+<path d="M12 4v6"></path>
+<path d="M2 18h20"></path>
 </svg>
- Hot shower</div><div><svg aria-hidden="true"
-  class="lucide lucide-car"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2" />
-  <circle cx="7" cy="17" r="2" />
-  <path d="M9 17h6" />
-  <circle cx="17" cy="17" r="2" />
+<div><h3 class="smallhead">Housekeeping</h3><p>Fresh towels and room care.</p></div></div><div class="row"><svg aria-hidden="true" class="lucide lucide-luggage" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M6 20a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2"></path>
+<path d="M8 18V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v14"></path>
+<path d="M10 20h4"></path>
+<circle cx="16" cy="20" r="2"></circle>
+<circle cx="8" cy="20" r="2"></circle>
 </svg>
- Parking</div></div><div class="aux"><p>Ask us about extra beds, meals for children and transfers before you travel.</p><a class="link" href="#faq">Step-free access &amp; extra beds <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
+<div><h3 class="smallhead">Luggage storage</h3><p>Check space for early arrivals.</p></div></div><div class="row"><svg aria-hidden="true" class="lucide lucide-car-front" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8"></path>
+<path d="M7 14h.01"></path>
+<path d="M17 14h.01"></path>
+<rect height="8" rx="2" width="18" x="3" y="10"></rect>
+<path d="M5 18v2"></path>
+<path d="M19 18v2"></path>
 </svg>
-</a></div></div></div><div class="subhead"><h3>Ways to stay</h3><a class="link" href="#enquire" data-enquire="stay:packages">Ask about a stay <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
+<div><h3 class="smallhead">Pickups &amp; transfers</h3><p>Arrange a pickup before you arrive.</p></div></div><div class="row"><svg aria-hidden="true" class="lucide lucide-utensils" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path>
+<path d="M7 2v20"></path>
+<path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2zm0 0v7"></path>
 </svg>
-</a></div><div class="packs"><div><img src="photos/z4.webp" loading="lazy" decoding="auto" alt=""><div><h3 class="smallhead">Couples’ stay</h3><p>2 nights · Cottage &amp; dinner</p></div></div><div><img src="photos/n2.webp" loading="lazy" decoding="auto" alt=""><div><h3 class="smallhead">Family break</h3><p>2 nights · Rooms &amp; breakfast</p></div></div><div><img src="photos/n10.webp" loading="lazy" decoding="auto" alt="Winding hill road through the monsoon mist"><div><h3 class="smallhead">Monsoon getaway</h3><p>Seasonal · Lunch &amp; tea</p></div></div></div>
-</section>
-<section class="chapter pad guestServices" id="services" aria-labelledby="heading-services"><div class="headrow"><div><h2 id="heading-services">Guest services</h2></div><a class="link" href="#contact">Contact our team <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
-</svg>
-</a></div><div class="helpgrid"><img class="arrivalphoto" src="photos/x6.webp" alt="A member of the team by the car" loading="lazy"><div class="services"><div class="row"><svg aria-hidden="true"
-  class="lucide lucide-concierge-bell"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M3 20a1 1 0 0 1-1-1v-1a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1Z" />
-  <path d="M20 16a8 8 0 1 0-16 0" />
-  <path d="M12 4v4" />
-  <path d="M10 4h4" />
-</svg>
-<div><h3 class="smallhead">Reception</h3><p>Check-in, directions and local tips.</p></div></div><div class="row"><svg aria-hidden="true"
-  class="lucide lucide-bed-double"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8" />
-  <path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4" />
-  <path d="M12 4v6" />
-  <path d="M2 18h20" />
-</svg>
-<div><h3 class="smallhead">Housekeeping</h3><p>Fresh towels and room care.</p></div></div><div class="row"><svg aria-hidden="true"
-  class="lucide lucide-luggage"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M6 20a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2" />
-  <path d="M8 18V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v14" />
-  <path d="M10 20h4" />
-  <circle cx="16" cy="20" r="2" />
-  <circle cx="8" cy="20" r="2" />
-</svg>
-<div><h3 class="smallhead">Luggage storage</h3><p>Check space for early arrivals.</p></div></div><div class="row"><svg aria-hidden="true"
-  class="lucide lucide-car-front"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8" />
-  <path d="M7 14h.01" />
-  <path d="M17 14h.01" />
-  <rect width="18" height="8" x="3" y="10" rx="2" />
-  <path d="M5 18v2" />
-  <path d="M19 18v2" />
-</svg>
-<div><h3 class="smallhead">Pickups &amp; transfers</h3><p>Arrange a pickup before you arrive.</p></div></div><div class="row"><svg aria-hidden="true"
-  class="lucide lucide-utensils"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" />
-  <path d="M7 2v20" />
-  <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2zm0 0v7" />
-</svg>
-<div><h3 class="smallhead">Meal requests</h3><p>Ask the kitchen about your needs.</p></div></div><div class="row"><svg aria-hidden="true"
-  class="lucide lucide-accessibility"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M13.76 17.5a5 5 0 0 0-6.88-6" />
-  <path d="M18 19v-5.78a1 1 0 0 0-1.196-.98L13 13" />
-  <path d="M4.24 14.5a5 5 0 0 0 6.88 6" />
-  <path d="m5 8 2.527-2.527a1 1 0 0 1 1.091-.215l4.802 2a.5.5 0 0 1 .215.753L11.14 11.5" />
-  <circle cx="16" cy="4" r="1" fill="currentColor" />
+<div><h3 class="smallhead">Meal requests</h3><p>Ask the kitchen about your needs.</p></div></div><div class="row"><svg aria-hidden="true" class="lucide lucide-accessibility" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.76 17.5a5 5 0 0 0-6.88-6"></path>
+<path d="M18 19v-5.78a1 1 0 0 0-1.196-.98L13 13"></path>
+<path d="M4.24 14.5a5 5 0 0 0 6.88 6"></path>
+<path d="m5 8 2.527-2.527a1 1 0 0 1 1.091-.215l4.802 2a.5.5 0 0 1 .215.753L11.14 11.5"></path>
+<circle cx="16" cy="4" fill="currentColor" r="1"></circle>
 </svg>
 <div><h3 class="smallhead">Access assistance</h3><p>Confirm a step-free route before arrival.</p></div></div></div></div>
-</section>
-<section class="chapter pad light day" id="day-pass" aria-labelledby="heading-day-pass"><div class="split"><div><h2 id="heading-day-pass">A day at the resort</h2><p class="lead">Visit from 10 am to 5 pm without booking a room. The pass includes tea, pool access, lunch and an orchard walk.</p><div class="timeline"><button type="button" data-hour="0" aria-pressed="true"><span>10 am</span><div>Welcome chai</div><svg aria-hidden="true"
-  class="lucide lucide-arrow-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M5 12h14" />
-  <path d="m12 5 7 7-7 7" />
+</section><div class="getaways"><div class="subhead"><h3>Ways to stay</h3><a class="pill" data-enquire="stay:packages" href="#enquire">Ask about a stay 
+</a></div><div class="packs"><div><img alt="" decoding="auto" loading="lazy" src="photos/z4.webp"/><div><h3 class="smallhead">Couples’ stay</h3><p>2 nights · Cottage &amp; dinner</p></div></div><div><img alt="" decoding="auto" loading="lazy" src="photos/n2.webp"/><div><h3 class="smallhead">Family break</h3><p>2 nights · Rooms &amp; breakfast</p></div></div><div><img alt="Winding hill road through the monsoon mist" decoding="auto" loading="lazy" src="photos/n10.webp"/><div><h3 class="smallhead">Monsoon getaway</h3><p>Seasonal · Lunch &amp; tea</p></div></div></div></div><div class="filmintro block" id="tour"><button aria-label="Play the photo tour" class="tour" data-action="tour" type="button"><span class="circle"><svg aria-hidden="true" class="lucide lucide-play" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path>
 </svg>
-</button><button type="button" data-hour="1" aria-pressed="false"><span>11 am</span><div>Swimming pool</div><svg aria-hidden="true"
-  class="lucide lucide-arrow-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M5 12h14" />
-  <path d="m12 5 7 7-7 7" />
-</svg>
-</button><button type="button" data-hour="2" aria-pressed="false"><span>1 pm</span><div>Thali lunch</div><svg aria-hidden="true"
-  class="lucide lucide-arrow-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M5 12h14" />
-  <path d="m12 5 7 7-7 7" />
-</svg>
-</button><button type="button" data-hour="3" aria-pressed="false"><span>4 pm</span><div>Orchard walk</div><svg aria-hidden="true"
-  class="lucide lucide-arrow-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M5 12h14" />
-  <path d="m12 5 7 7-7 7" />
-</svg>
-</button></div><p class="note">Contact our team to confirm your visit or arrange a pickup.</p><a class="button" href="#enquire" data-enquire="day">Request a day pass <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
-</svg>
-</a></div><div class="daygrid"><img src="photos/z0.webp" loading="lazy" decoding="auto" alt="Morning chai"><img src="photos/x3.webp" loading="lazy" decoding="auto" alt="Towels by the pool" hidden=""><img src="photos/z2.webp" loading="lazy" decoding="auto" alt="Lunch thali" hidden=""><img src="photos/z3.webp" loading="lazy" decoding="auto" alt="Orchard path" hidden=""></div><div class="visually-hidden" role="status" id="day-caption"></div></div>
-</section>
-<section class="chapter pad dining" id="dining" aria-labelledby="heading-dining"><div class="split"><div class="foodimg"><img src="photos/y1.webp" loading="lazy" decoding="auto" alt="Sunlit breakfast table at The Verandah"><img class="overlay" src="photos/lunch.webp" loading="lazy" decoding="auto" alt=""></div><div><div class="tag" data-num="03">Restaurant hours</div><h2 id="heading-dining">Dining at The Verandah</h2><p class="lead">Join us for a Maharashtrian thali or ask the kitchen about seasonal specials. Visitors can request a table without a room.</p><div class="meals"><div><span>Breakfast</span>7.30 – 10.30 am</div><div><span>Lunch</span>12.30 – 3 pm</div><div><span>Dinner</span>7 – 10 pm</div></div><p>For Jain meals, vegetarian options or allergies, speak with the kitchen before ordering.</p><a class="button" href="#enquire" data-enquire="dine">Request a table <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
-</svg>
+</span><span></span></button><div><div class="tag">Photo tour</div><h2 id="heading-tour">A walk through Paresh Holiday Resort</h2><p class="lead">Follow the path from the cottages to the water in this short photo tour.</p><button class="pill" data-action="tour" type="button">Play the photo tour 
+</button></div></div><section aria-labelledby="heading-day-pass" class="chapter pad light day" id="day-pass"><div class="split"><div><div class="tag">Day pass</div><h2 id="heading-day-pass">A day at the resort</h2><p class="lead">Visit from 10 am to 5 pm without booking a room. The pass includes tea, pool access, lunch and an orchard walk.</p><div class="timeline"><button aria-pressed="true" data-hour="0" type="button"><span>10 am</span><div>Welcome chai</div>
+</button><button aria-pressed="false" data-hour="1" type="button"><span>11 am</span><div>Swimming pool</div>
+</button><button aria-pressed="false" data-hour="2" type="button"><span>1 pm</span><div>Thali lunch</div>
+</button><button aria-pressed="false" data-hour="3" type="button"><span>4 pm</span><div>Orchard walk</div>
+</button></div><p class="note">Contact our team to confirm your visit or arrange a pickup.</p><a class="pill" data-enquire="day" href="#enquire">Request a day pass 
+</a></div><div class="daygrid"><img alt="Morning chai" decoding="auto" loading="lazy" src="photos/z0.webp"/><img alt="Towels by the pool" decoding="auto" hidden="" loading="lazy" src="photos/x3.webp"/><img alt="Lunch thali" decoding="auto" hidden="" loading="lazy" src="photos/z2.webp"/><img alt="Orchard path" decoding="auto" hidden="" loading="lazy" src="photos/z3.webp"/></div><div class="visually-hidden" id="day-caption" role="status"></div></div>
+</section><section aria-labelledby="heading-dining" class="chapter pad dining" id="dining"><div class="split"><div class="foodimg"><img alt="Sunlit breakfast table at The Verandah" decoding="auto" loading="lazy" src="photos/y1.webp"/><img alt="" class="overlay" decoding="auto" loading="lazy" src="photos/lunch.webp"/></div><div><div class="tag" data-num="03">Restaurant hours</div><h2 id="heading-dining">Dining at The Verandah</h2><p class="lead">Join us for a Maharashtrian thali or ask the kitchen about seasonal specials. Visitors can request a table without a room.</p><div class="meals"><div><span>Breakfast</span>7.30 – 10.30 am</div><div><span>Lunch</span>12.30 – 3 pm</div><div><span>Dinner</span>7 – 10 pm</div></div><p>For Jain meals, vegetarian options or allergies, speak with the kitchen before ordering.</p><a class="pill" data-enquire="dine" href="#enquire">Request a table 
 </a></div></div>
-</section>
-<section class="chapter twilight" id="dinner" aria-labelledby="heading-dinner"><div class="split flip"><div class="scene"><img src="photos/n7.webp" loading="lazy" decoding="auto" alt="Dinner for two beside the pool"></div><div class="story"><h2 id="heading-dinner">Private poolside dining</h2><p class="lead">A table beside the water, after the pool closes. Ask the kitchen for the evening menu and an indoor alternative if it rains.</p><div class="notes"><div><b>To request</b><span>Date, guests and dietary needs</span></div></div><a class="button" href="#enquire" data-enquire="dine:private">Ask about a private dinner <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
-</svg>
+</section><section aria-labelledby="heading-dinner" class="chapter twilight" id="dinner"><div class="split flip"><div class="scene"><img alt="Dinner for two beside the pool" decoding="auto" loading="lazy" src="photos/n7.webp"/></div><div class="story"><div class="tag">After sunset</div><h2 id="heading-dinner">Private poolside dining</h2><p class="lead">A table beside the water, after the pool closes. Ask the kitchen for the evening menu and an indoor alternative if it rains.</p><div class="notes"><div><b>To request</b><span>Date, guests and dietary needs</span></div></div><a class="pill" data-enquire="dine:private" href="#enquire">Ask about a private dinner 
 </a></div></div>
-</section>
-<section class="chapter fun" id="activities" aria-labelledby="heading-activities"><div class="panorama"><h2 id="heading-activities">Pool &amp; activities</h2><p class="lead">Staying overnight? Swim from 7 am to 7 pm. With a day pass, the pool is yours from 10 am to 5 pm.</p></div><div class="leisure"><figure class="feature"><img src="photos/n4.webp" loading="lazy" decoding="auto" alt="Sunrise yoga"><img src="photos/5.webp" loading="lazy" decoding="auto" alt="Orchard walks &amp; cycling" hidden=""><img src="photos/n3.webp" loading="lazy" decoding="auto" alt="Indoor games" hidden=""><img src="photos/z5.webp" loading="lazy" decoding="auto" alt="Family time" hidden=""></figure><div class="activityindex"><h3 class="sublegend">More at the resort</h3><div class="activitylist">
-<article><div class="txt"><h3><button type="button" data-leisure="0" aria-expanded="true" aria-controls="leisure-0">Sunrise yoga<svg aria-hidden="true"
-  class="lucide lucide-plus"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M5 12h14" />
-  <path d="M12 5v14" />
-</svg>
-</button></h3><p id="leisure-0">Ask about a guided session.<a class="link" href="#enquire" data-enquire="activity:yoga">Ask about yoga <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
+</section><section aria-labelledby="heading-activities" class="chapter fun" id="activities"><div class="panorama"><div class="tag">Things to do</div><h2 id="heading-activities">Pool &amp; activities</h2><p class="lead">Staying overnight? Swim from 7 am to 7 pm. With a day pass, the pool is yours from 10 am to 5 pm.</p><img alt="" loading="lazy" src="photos/pool.webp"/></div><div class="leisure"><figure class="feature"><img alt="Sunrise yoga" decoding="auto" loading="lazy" src="photos/n4.webp"/><img alt="Orchard walks &amp; cycling" decoding="auto" hidden="" loading="lazy" src="photos/5.webp"/><img alt="Indoor games" decoding="auto" hidden="" loading="lazy" src="photos/n3.webp"/><img alt="Family time" decoding="auto" hidden="" loading="lazy" src="photos/z5.webp"/></figure><div class="activityindex"><h3 class="sublegend">More at the resort</h3><div class="activitylist">
+<article><div class="txt"><h3><button aria-controls="leisure-0" aria-expanded="true" data-leisure="0" type="button">Sunrise yoga
+</button></h3><p id="leisure-0">Ask about a guided session.<a class="link" data-enquire="activity:yoga" href="#enquire">Ask about yoga <svg aria-hidden="true" class="lucide lucide-arrow-up-right" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M7 7h10v10"></path>
+<path d="M7 17 17 7"></path>
 </svg>
 </a></p></div></article>
-<article><div class="txt"><h3><button type="button" data-leisure="1" aria-expanded="false" aria-controls="leisure-1">Orchard walks &amp; cycling<svg aria-hidden="true"
-  class="lucide lucide-plus"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M5 12h14" />
-  <path d="M12 5v14" />
-</svg>
-</button></h3><p id="leisure-1" hidden="">Walk the mango grove or request a bicycle.<a class="link" href="#enquire" data-enquire="activity:cycling">Request a bicycle <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
+<article><div class="txt"><h3><button aria-controls="leisure-1" aria-expanded="false" data-leisure="1" type="button">Orchard walks &amp; cycling
+</button></h3><p hidden="" id="leisure-1">Walk the mango grove or request a bicycle.<a class="link" data-enquire="activity:cycling" href="#enquire">Request a bicycle <svg aria-hidden="true" class="lucide lucide-arrow-up-right" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M7 7h10v10"></path>
+<path d="M7 17 17 7"></path>
 </svg>
 </a></p></div></article>
-<article><div class="txt"><h3><button type="button" data-leisure="2" aria-expanded="false" aria-controls="leisure-2">Indoor games<svg aria-hidden="true"
-  class="lucide lucide-plus"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M5 12h14" />
-  <path d="M12 5v14" />
-</svg>
-</button></h3><p id="leisure-2" hidden="">Play carrom on the covered verandah.</p></div></article>
-<article><div class="txt"><h3><button type="button" data-leisure="3" aria-expanded="false" aria-controls="leisure-3">Family time<svg aria-hidden="true"
-  class="lucide lucide-plus"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M5 12h14" />
-  <path d="M12 5v14" />
-</svg>
-</button></h3><p id="leisure-3" hidden="">Ask reception for a quiet spot to read or play.</p></div></article></div></div></div>
-</section>
-<div class="switcher"><div class="switch-head"><div><h2>Explore nature</h2></div><div class="trailsNav"><a class="link" href="#trekking" data-pane="trekking">Walks &amp; treks </a><a class="link" href="#birdwatching" data-pane="birdwatching">Birdwatching </a><a class="link" href="#bonfire" data-pane="bonfire">Bonfires </a></div></div>
-<section class="chapter pad trails" id="trekking" aria-labelledby="heading-trekking"><div class="center"><h2 id="heading-trekking" class="visually-hidden">Nature walks &amp; trekking</h2><p class="lead">Choose an easy walk on the estate or head into the hills with a guide.</p></div><div class="pair">
-<article><img src="photos/z3.webp" loading="lazy" decoding="auto" alt=""><div><div class="tag">On the estate  ·  Easy</div><h3>Orchard walk</h3><p>Follow the shaded path from the courtyard. Ask reception which paths are open after rain.</p><a class="link" href="#directions">See the grounds <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
+<article><div class="txt"><h3><button aria-controls="leisure-2" aria-expanded="false" data-leisure="2" type="button">Indoor games
+</button></h3><p hidden="" id="leisure-2">Play carrom on the covered verandah.</p></div></article>
+<article><div class="txt"><h3><button aria-controls="leisure-3" aria-expanded="false" data-leisure="3" type="button">Family time
+</button></h3><p hidden="" id="leisure-3">Ask reception for a quiet spot to read or play.</p></div></article></div></div></div>
+</section><div class="switcher"><div class="switch-head"><div><div class="tag">In the hills</div><h2>Explore nature</h2></div><div class="trailsNav"><a class="link" data-pane="trekking" href="#trekking">Walks &amp; treks </a><a class="link" data-pane="birdwatching" href="#birdwatching">Birdwatching </a><a class="link" data-pane="bonfire" href="#bonfire">Bonfires </a></div></div>
+<section aria-labelledby="heading-trekking" class="chapter pad trails" id="trekking"><div class="center"><h2 class="visually-hidden" id="heading-trekking">Nature walks &amp; trekking</h2><p class="lead">Choose an easy walk on the estate or head into the hills with a guide.</p></div><div class="pair">
+<article><img alt="" decoding="auto" loading="lazy" src="photos/z3.webp"/><div><div class="tag">On the estate  ·  Easy</div><h3>Orchard walk</h3><p>Follow the shaded path from the courtyard. Ask reception which paths are open after rain.</p><a class="link" href="#directions">See the grounds <svg aria-hidden="true" class="lucide lucide-arrow-up-right" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M7 7h10v10"></path>
+<path d="M7 17 17 7"></path>
 </svg>
 </a></div></article>
-<article><div class="newimage trek"></div><div><div class="tag">Beyond the estate  ·  Guided</div><h3>Sahyadri ridge trek</h3><p>Ask your guide about trail conditions, walking time and where to meet.</p><a class="link" href="#enquire" data-enquire="activity:trek">Request a guided trek <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
+<article><div class="newimage trek"></div><div><div class="tag">Beyond the estate  ·  Guided</div><h3>Sahyadri ridge trek</h3><p>Ask your guide about trail conditions, walking time and where to meet.</p><a class="link" data-enquire="activity:trek" href="#enquire">Request a guided trek <svg aria-hidden="true" class="lucide lucide-arrow-up-right" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M7 7h10v10"></path>
+<path d="M7 17 17 7"></path>
 </svg>
 </a></div></article></div>
 </section>
-<section class="chapter pad light watching" id="birdwatching" aria-labelledby="heading-birdwatching"><div class="split flip"><div class="scene"><div class="newimage bird"></div></div><div class="story"><h2 id="heading-birdwatching">Morning birdwatching</h2><p class="lead">Listen for bird calls along the orchard edge just after sunrise. Bring binoculars if you have them. Sightings vary with the season.</p><div class="notes"><div><b>Meeting point</b><span>Reception, by arrangement</span></div><div><b>Ask about</b><span>Guide availability and group size</span></div></div><a class="button" href="#enquire" data-enquire="activity:birds">Plan a bird walk <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
-</svg>
+<section aria-labelledby="heading-birdwatching" class="chapter pad light watching" id="birdwatching"><div class="split flip"><div class="scene"><div class="newimage bird"></div></div><div class="story"><h2 id="heading-birdwatching">Morning birdwatching</h2><p class="lead">Listen for bird calls along the orchard edge just after sunrise. Bring binoculars if you have them. Sightings vary with the season.</p><div class="notes"><div><b>Meeting point</b><span>Reception, by arrangement</span></div><div><b>Ask about</b><span>Guide availability and group size</span></div></div><a class="pill" data-enquire="activity:birds" href="#enquire">Plan a bird walk 
 </a></div></div>
 </section>
-<section class="chapter pad bonfire" id="bonfire" aria-labelledby="heading-bonfire"><div class="split "><div class="scene"><img src="photos/8.webp" loading="lazy" decoding="auto" alt="Evening gathering around the fire"></div><div class="story"><h2 id="heading-bonfire">Evening bonfires</h2><p class="lead">Gather with friends for chai beneath the trees. Our hosts confirm each evening’s plan after checking the weather and local fire restrictions.</p><div class="notes"><div><b>Before you visit</b><span>Confirm the time and group size</span></div><div><b>If it rains</b><span>Tea and carrom on the verandah</span></div></div><a class="button" href="#enquire" data-enquire="activity:fire">Ask about a bonfire <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
-</svg>
+<section aria-labelledby="heading-bonfire" class="chapter pad bonfire" id="bonfire"><div class="split"><div class="scene"><img alt="Evening gathering around the fire" decoding="auto" loading="lazy" src="photos/8.webp"/></div><div class="story"><h2 id="heading-bonfire">Evening bonfires</h2><p class="lead">Gather with friends for chai beneath the trees. Our hosts confirm each evening’s plan after checking the weather and local fire restrictions.</p><div class="notes"><div><b>Before you visit</b><span>Confirm the time and group size</span></div><div><b>If it rains</b><span>Tea and carrom on the verandah</span></div></div><a class="pill" data-enquire="activity:fire" href="#enquire">Ask about a bonfire 
 </a></div></div>
-</section></div>
-<section class="chapter pad outings" id="nearby" aria-labelledby="heading-nearby"><div class="center"><div class="tag">Beyond the resort</div><h2 id="heading-nearby">Day trips from Mulshi</h2><p class="lead">See the lake before breakfast, or leave a little longer for a drive into the hills.</p></div><div class="venues">
-<article><img src="photos/7.webp" loading="lazy" decoding="auto" alt="Mulshi Lake at sunrise"><div class="txt"><div class="tag">Short outing</div><h3>Mulshi Lake</h3><p>Ask for a public viewpoint and the best time for photographs.</p></div></article>
-<article><img src="photos/n10.webp" loading="lazy" decoding="auto" alt=""><div class="txt"><div class="tag">Scenic drive</div><h3>Tamhini Ghat</h3><p>Check road access and visibility before planning a drive.</p></div></article>
-<article><img src="photos/z8.webp" loading="lazy" decoding="auto" alt=""><div class="txt"><div class="tag">Late afternoon</div><h3>Sunset viewpoints</h3><p>Ask your host for a spot with a clear view of the valley.</p></div></article></div><div class="end"><p>Need a lift? Reception can help arrange a driver for the journey there and back.</p><a class="button" href="#enquire" data-enquire="activity:outing">Plan an outing <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
+</section></div><section aria-labelledby="heading-events" class="chapter weddings" id="events"><div class="special"><div class="tag">Celebrations</div><h2 id="heading-events">Weddings &amp; events</h2><p class="lead">From a morning ceremony to an anniversary dinner, plan the venue, food and guest rooms with a single point of contact.</p><img alt="" loading="lazy" src="photos/y2.webp"/></div><div class="occasioncopy"><div class="row"><svg aria-hidden="true" class="lucide lucide-flower-2" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 5a3 3 0 1 1 3 3m-3-3a3 3 0 1 0-3 3m3-3v1M9 8a3 3 0 1 0 3 3M9 8h1m5 0a3 3 0 1 1-3 3m3-3h-1m-2 3v-1"></path>
+<circle cx="12" cy="8" r="2"></circle>
+<path d="M12 10v12"></path>
+<path d="M12 22c4.2 0 7-1.667 7-5-4.2 0-7 1.667-7 5"></path>
+<path d="M12 22c-4.2 0-7-1.667-7-5 4.2 0 7 1.667 7 5"></path>
 </svg>
+<div><h3 class="smallhead">Wedding weekends</h3><p>Plan the haldi, ceremony, reception and guest stays together.</p></div></div><div class="row"><svg aria-hidden="true" class="lucide lucide-party-popper" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M10 2.015a3 3 0 0 1 .836 3.216"></path>
+<path d="M14.53 8.849c0-.798.37-1.596 1.755-1.596 1.126 0 1.855-.515 1.855-1.684C18.153 2.948 20.6 2 22 2"></path>
+<path d="M15 2h.01"></path>
+<path d="M21 16h.01"></path>
+<path d="M22 11.764a3 3 0 0 0-4.246.247"></path>
+<path d="M22 7h.01"></path>
+<path d="M3.828 15.828 8.13 20.13"></path>
+<path d="m5.46 11.462 7.001 7"></path>
+<path d="M6 3h.01"></path>
+<path d="M6.591 8.465a1 1 0 0 1 1.585-.249l7.595 7.454a1 1 0 0 1-.341 1.646l-12.134 4.68A1 1 0 0 1 2 20.713L6.54 8.579z"></path>
+</svg>
+<div><h3 class="smallhead">Family occasions</h3><p>Choose a lunch or dinner for a birthday, anniversary or reunion.</p></div></div><a class="pill" data-enquire="event:wedding" href="#enquire">Talk to our events team 
 </a></div>
-</section>
-<section class="chapter pad light nearby" id="seasons" aria-labelledby="heading-seasons"><div class="split"><div><h2 id="heading-seasons">Seasons &amp; packing</h2><p class="lead">Choose your dates around the weather, the trails and the time you’d like to spend outdoors.</p><div class="seasons"><div><img src="photos/z7.webp" loading="lazy" decoding="auto" alt=""><div><h3 class="smallhead">March – May</h3><p>Mango season. Bring a sun hat for early walks.</p></div></div><div><img src="photos/z6.webp" loading="lazy" decoding="auto" alt=""><div><h3 class="smallhead">June – September</h3><p>Monsoon. Pack rain gear and check road access.</p></div></div><div><img src="photos/z8.webp" loading="lazy" decoding="auto" alt=""><div><h3 class="smallhead">October – February</h3><p>Cool evenings. Bring a light layer for dinner outside.</p></div></div></div></div></div>
-</section>
-<section class="chapter weddings" id="events" aria-labelledby="heading-events"><div class="special"><h2 id="heading-events">Weddings &amp; events</h2><p class="lead">From a morning ceremony to an anniversary dinner, plan the venue, food and guest rooms with a single point of contact.</p></div><div class="occasioncopy"><div class="row"><svg aria-hidden="true"
-  class="lucide lucide-flower-2"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M12 5a3 3 0 1 1 3 3m-3-3a3 3 0 1 0-3 3m3-3v1M9 8a3 3 0 1 0 3 3M9 8h1m5 0a3 3 0 1 1-3 3m3-3h-1m-2 3v-1" />
-  <circle cx="12" cy="8" r="2" />
-  <path d="M12 10v12" />
-  <path d="M12 22c4.2 0 7-1.667 7-5-4.2 0-7 1.667-7 5" />
-  <path d="M12 22c-4.2 0-7-1.667-7-5 4.2 0 7 1.667 7 5" />
-</svg>
-<div><h3 class="smallhead">Wedding weekends</h3><p>Plan the haldi, ceremony, reception and guest stays together.</p></div></div><div class="row"><svg aria-hidden="true"
-  class="lucide lucide-party-popper"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M10 2.015a3 3 0 0 1 .836 3.216" />
-  <path d="M14.53 8.849c0-.798.37-1.596 1.755-1.596 1.126 0 1.855-.515 1.855-1.684C18.153 2.948 20.6 2 22 2" />
-  <path d="M15 2h.01" />
-  <path d="M21 16h.01" />
-  <path d="M22 11.764a3 3 0 0 0-4.246.247" />
-  <path d="M22 7h.01" />
-  <path d="M3.828 15.828 8.13 20.13" />
-  <path d="m5.46 11.462 7.001 7" />
-  <path d="M6 3h.01" />
-  <path d="M6.591 8.465a1 1 0 0 1 1.585-.249l7.595 7.454a1 1 0 0 1-.341 1.646l-12.134 4.68A1 1 0 0 1 2 20.713L6.54 8.579z" />
-</svg>
-<div><h3 class="smallhead">Family occasions</h3><p>Choose a lunch or dinner for a birthday, anniversary or reunion.</p></div></div><a class="button" href="#enquire" data-enquire="event:wedding">Talk to our events team <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
-</svg>
-</a></div>
-</section>
-<div class="switcher"><div class="switch-head"><div><h2>Choose a venue or occasion</h2></div><div class="occasionlinks"><a class="link" href="#lawns" data-pane="lawns">Lawns &amp; terraces </a><a class="link" href="#hall" data-pane="hall">Function hall </a><a class="link" href="#photography" data-pane="photography">Photo shoots </a><a class="link" href="#teams" data-pane="teams">Team outings </a></div></div>
-<section class="chapter pad sand lawns" id="lawns" aria-labelledby="heading-lawns"><div class="center"><h2 id="heading-lawns" class="visually-hidden">Lawns &amp; garden terrace</h2><p class="lead">Compare outdoor spaces by setting and seating capacity.</p></div><div class="pair">
-<article><img src="photos/6.webp" loading="lazy" decoding="auto" alt="Outdoor ceremony beneath the mango trees"><div><div class="tag">Up to 80 seated</div><h3>Orchard lawn</h3><p>An open space for an outdoor ceremony, wedding lunch or family gathering.</p><a class="link" href="#enquire" data-enquire="event:lawn">Ask about the lawn <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
+</section><div class="switcher"><div class="switch-head"><div><div class="tag">Event spaces</div><h2>Choose a venue or occasion</h2></div><div class="occasionlinks"><a class="link" data-pane="lawns" href="#lawns">Lawns &amp; terraces </a><a class="link" data-pane="hall" href="#hall">Function hall </a><a class="link" data-pane="photography" href="#photography">Photo shoots </a><a class="link" data-pane="teams" href="#teams">Team outings </a></div></div>
+<section aria-labelledby="heading-lawns" class="chapter pad sand lawns" id="lawns"><div class="center"><h2 class="visually-hidden" id="heading-lawns">Lawns &amp; garden terrace</h2><p class="lead">Compare outdoor spaces by setting and seating capacity.</p></div><div class="pair">
+<article><img alt="Outdoor ceremony beneath the mango trees" decoding="auto" loading="lazy" src="photos/6.webp"/><div><div class="tag">Up to 80 seated</div><h3>Orchard lawn</h3><p>An open space for an outdoor ceremony, wedding lunch or family gathering.</p><a class="link" data-enquire="event:lawn" href="#enquire">Ask about the lawn <svg aria-hidden="true" class="lucide lucide-arrow-up-right" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M7 7h10v10"></path>
+<path d="M7 17 17 7"></path>
 </svg>
 </a></div></article>
-<article><img src="photos/orchard.webp" loading="lazy" decoding="auto" alt=""><div><div class="tag">Up to 30 seated</div><h3>Garden terrace</h3><p>A smaller space for a birthday dinner or an anniversary under the lights.</p><a class="link" href="#enquire" data-enquire="event:terrace">Ask about the terrace <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
+<article><img alt="" decoding="auto" loading="lazy" src="photos/orchard.webp"/><div><div class="tag">Up to 30 seated</div><h3>Garden terrace</h3><p>A smaller space for a birthday dinner or an anniversary under the lights.</p><a class="link" data-enquire="event:terrace" href="#enquire">Ask about the terrace <svg aria-hidden="true" class="lucide lucide-arrow-up-right" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M7 7h10v10"></path>
+<path d="M7 17 17 7"></path>
 </svg>
-</a></div></article></div><div class="weather"><svg aria-hidden="true"
-  class="lucide lucide-cloud-rain"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242" />
-  <path d="M16 14v6" />
-  <path d="M8 14v6" />
-  <path d="M12 16v6" />
+</a></div></article></div><div class="weather"><svg aria-hidden="true" class="lucide lucide-cloud-rain" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"></path>
+<path d="M16 14v6"></path>
+<path d="M8 14v6"></path>
+<path d="M12 16v6"></path>
 </svg>
- <span>Planning around the monsoon?</span><a class="link" href="#hall">See the indoor hall <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
+<span>Planning around the monsoon?</span><a class="link" href="#hall">See the indoor hall <svg aria-hidden="true" class="lucide lucide-arrow-up-right" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M7 7h10v10"></path>
+<path d="M7 17 17 7"></path>
 </svg>
 </a></div>
 </section>
-<section class="chapter pad hallsection" id="hall" aria-labelledby="heading-hall"><div class="split "><div class="scene"><div class="newimage hall"></div></div><div class="story"><h2 id="heading-hall">The function hall</h2><p class="lead">Host an engagement, main wedding ceremony or reception under cover. Ask about the stage, dining layout and dates before finalising your guest list.</p><div class="notes"><div><b>Seating</b><span>Capacity depends on the floor plan</span></div><div><b>Rain plan</b><span>Reserve the hall alongside the lawn</span></div></div><a class="button" href="#enquire" data-enquire="event:hall">Request a hall layout <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
-</svg>
+<section aria-labelledby="heading-hall" class="chapter pad hallsection" id="hall"><div class="split"><div class="scene"><div class="newimage hall"></div></div><div class="story"><h2 id="heading-hall">The function hall</h2><p class="lead">Host an engagement, main wedding ceremony or reception under cover. Ask about the stage, dining layout and dates before finalising your guest list.</p><div class="notes"><div><b>Seating</b><span>Capacity depends on the floor plan</span></div><div><b>Rain plan</b><span>Reserve the hall alongside the lawn</span></div></div><a class="pill" data-enquire="event:hall" href="#enquire">Request a hall layout 
 </a></div></div>
 </section>
-<section class="chapter pad light photosessions" id="photography" aria-labelledby="heading-photography"><div class="split flip"><div class="scene"><div class="newimage shoot"></div></div><div class="story"><h2 id="heading-photography">Pre-wedding &amp; family shoots</h2><p class="lead">Plan portraits in the courtyard or under the mango trees. Bring your photographer or ask our team for local recommendations.</p><div class="notes"><div><b>Send us</b><span>Your date, crew size and preferred setting</span></div><div><b>We’ll confirm</b><span>Available spaces and timings</span></div></div><a class="button" href="#enquire" data-enquire="event:shoot">Enquire about a shoot <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
-</svg>
+<section aria-labelledby="heading-photography" class="chapter pad light photosessions" id="photography"><div class="split flip"><div class="scene"><div class="newimage shoot"></div></div><div class="story"><h2 id="heading-photography">Pre-wedding &amp; family shoots</h2><p class="lead">Plan portraits in the courtyard or under the mango trees. Bring your photographer or ask our team for local recommendations.</p><div class="notes"><div><b>Send us</b><span>Your date, crew size and preferred setting</span></div><div><b>We’ll confirm</b><span>Available spaces and timings</span></div></div><a class="pill" data-enquire="event:shoot" href="#enquire">Enquire about a shoot 
 </a></div></div>
 </section>
-<section class="chapter pad teams" id="teams" aria-labelledby="heading-teams"><div class="split"><div><h2 id="heading-teams">Team outings &amp; retreats</h2><p class="lead">Bring the team for the day or stay overnight. Share your headcount and ask about seating, presentation equipment, meals and transfers.</p><div class="timeline"><div><span>10 am</span><div>Welcome tea &amp; workshop</div></div><div><span>1 pm</span><div>Lunch on the verandah</div></div><div><span>3 pm</span><div>Outdoor team activities</div></div></div><a class="button" href="#enquire" data-enquire="event:team">Plan a team visit <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
+<section aria-labelledby="heading-teams" class="chapter pad teams" id="teams"><div class="split"><div><h2 id="heading-teams">Team outings &amp; retreats</h2><p class="lead">Bring the team for the day or stay overnight. Share your headcount and ask about seating, presentation equipment, meals and transfers.</p><div class="timeline"><div><span>10 am</span><div>Welcome tea &amp; workshop</div></div><div><span>1 pm</span><div>Lunch on the verandah</div></div><div><span>3 pm</span><div>Outdoor team activities</div></div></div><a class="pill" data-enquire="event:team" href="#enquire">Plan a team visit 
+</a></div><div class="scene"><img alt="A group workshop outdoors" decoding="auto" loading="lazy" src="photos/x5.webp"/></div></div>
+</section></div><section aria-labelledby="heading-nearby" class="chapter pad outings" id="nearby"><div class="center"><div class="tag">Beyond the resort</div><h2 id="heading-nearby">Day trips from Mulshi</h2><p class="lead">See the lake before breakfast, or leave a little longer for a drive into the hills.</p></div><div class="venues">
+<article><img alt="Mulshi Lake at sunrise" decoding="auto" loading="lazy" src="photos/7.webp"/><div class="txt"><div class="tag">Short outing</div><h3>Mulshi Lake</h3><p>Ask for a public viewpoint and the best time for photographs.</p></div></article>
+<article><img alt="" decoding="auto" loading="lazy" src="photos/n10.webp"/><div class="txt"><div class="tag">Scenic drive</div><h3>Tamhini Ghat</h3><p>Check road access and visibility before planning a drive.</p></div></article>
+<article><img alt="" decoding="auto" loading="lazy" src="photos/z8.webp"/><div class="txt"><div class="tag">Late afternoon</div><h3>Sunset viewpoints</h3><p>Ask your host for a spot with a clear view of the valley.</p></div></article></div><div class="end"><p>Need a lift? Reception can help arrange a driver for the journey there and back.</p><a class="pill" data-enquire="activity:outing" href="#enquire">Plan an outing 
+</a></div>
+</section><section aria-labelledby="heading-seasons" class="chapter pad light nearby" id="seasons"><div class="split"><div><div class="tag">When to visit</div><h2 id="heading-seasons">Seasons &amp; packing</h2><p class="lead">Choose your dates around the weather, the trails and the time you’d like to spend outdoors.</p><div class="seasons"><div><img alt="" decoding="auto" loading="lazy" src="photos/z7.webp"/><div><h3 class="smallhead">March – May</h3><p>Mango season. Bring a sun hat for early walks.</p></div></div><div><img alt="" decoding="auto" loading="lazy" src="photos/z6.webp"/><div><h3 class="smallhead">June – September</h3><p>Monsoon. Pack rain gear and check road access.</p></div></div><div><img alt="" decoding="auto" loading="lazy" src="photos/z8.webp"/><div><h3 class="smallhead">October – February</h3><p>Cool evenings. Bring a light layer for dinner outside.</p></div></div></div></div></div>
+</section><section aria-labelledby="heading-gallery" class="chapter pad sand photos" id="gallery"><div class="headrow"><div><div class="tag">Through the lens</div><h2 id="heading-gallery">Photo gallery</h2></div></div><div class="mosaic"><figure data-place="0"><button data-action="photo" type="button"><img alt="" decoding="auto" loading="lazy" src="photos/night.webp"/><span>Pool at dusk</span></button></figure><figure data-place="1"><button data-action="photo" type="button"><img alt="" decoding="auto" loading="lazy" src="photos/bed.webp"/><span>Garden Cottage</span></button></figure><figure data-place="2"><button data-action="photo" type="button"><img alt="" decoding="auto" loading="lazy" src="photos/room.webp"/><span>Courtyard Room</span></button></figure><figure data-place="3"><button data-action="photo" type="button"><img alt="" decoding="auto" loading="lazy" src="photos/dining.webp"/><span>The Verandah</span></button></figure><figure data-place="4"><button data-action="photo" type="button"><img alt="" decoding="auto" loading="lazy" src="photos/table.webp"/><span>Outdoor receptions</span></button></figure><figure data-place="-3"><button data-action="photo" type="button"><img alt="" decoding="auto" loading="lazy" src="photos/x1.webp"/><span>Orchard paths</span></button></figure><figure data-place="-2"><button data-action="photo" type="button"><img alt="" decoding="auto" loading="lazy" src="photos/y2.webp"/><span>Orchard lawn</span></button></figure><figure data-place="-1"><button data-action="photo" type="button"><img alt="" decoding="auto" loading="lazy" src="photos/y0.webp"/><span>About the property</span></button></figure></div>
+<div class="stepper"><button aria-label="Previous" data-step="-1" type="button"></button><button aria-label="Next" data-step="1" type="button"></button></div><a class="pill" href="#tour">View the resort tour 
+</a></section><section aria-labelledby="heading-films" class="chapter pad films" id="films"><div class="reelrow"><div><div class="tag">Instagram Reels · Preview</div><h2 id="heading-films">A day at Paresh Holiday Resort</h2><p>Morning rounds, the lunch rush and an evening under the lights.</p><button class="pill" data-action="instagram" type="button">Visit our Instagram 
+</button></div><div aria-live="polite" class="reelshots"><figure><button aria-label="Show story 1" data-action="reel" type="button"><img alt="" decoding="auto" loading="lazy" src="photos/n0.webp"/><b><svg aria-hidden="true" class="lucide lucide-play" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path>
 </svg>
-</a></div><div class="scene"><img src="photos/x5.webp" loading="lazy" decoding="auto" alt="A group workshop outdoors"></div></div>
-</section></div>
-<section class="chapter pad sand photos" id="gallery" aria-labelledby="heading-gallery"><div class="headrow"><div><h2 id="heading-gallery">Photo gallery</h2></div><a class="link" href="#films">View the resort tour <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
+</b></button><figcaption>Our hosts</figcaption></figure><figure><button aria-label="Show story 2" data-action="reel" type="button"><img alt="" decoding="auto" loading="lazy" src="photos/1.webp"/><b><svg aria-hidden="true" class="lucide lucide-play" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path>
 </svg>
-</a></div><div class="mosaic"><figure><button type="button" data-action="photo"><img src="photos/night.webp" loading="lazy" decoding="auto" alt=""><span>Pool at dusk</span></button></figure><figure><button type="button" data-action="photo"><img src="photos/bed.webp" loading="lazy" decoding="auto" alt=""><span>Garden Cottage</span></button></figure><figure><button type="button" data-action="photo"><img src="photos/room.webp" loading="lazy" decoding="auto" alt=""><span>Courtyard Room</span></button></figure><figure><button type="button" data-action="photo"><img src="photos/dining.webp" loading="lazy" decoding="auto" alt=""><span>The Verandah</span></button></figure><figure><button type="button" data-action="photo"><img src="photos/table.webp" loading="lazy" decoding="auto" alt=""><span>Outdoor receptions</span></button></figure><figure><button type="button" data-action="photo"><img src="photos/x1.webp" loading="lazy" decoding="auto" alt=""><span>Orchard paths</span></button></figure><figure><button type="button" data-action="photo"><img src="photos/y2.webp" loading="lazy" decoding="auto" alt=""><span>Orchard lawn</span></button></figure><figure><button type="button" data-action="photo"><img src="photos/y0.webp" loading="lazy" decoding="auto" alt=""><span>About the property</span></button></figure></div>
-</section>
-<section class="chapter pad films" id="films" aria-labelledby="heading-films"><div class="filmintro"><button class="tour" type="button" data-action="tour"><span class="circle"><svg aria-hidden="true"
-  class="lucide lucide-play"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
+</b></button><figcaption>Morning rounds</figcaption></figure><figure><button aria-label="Show story 3" data-action="reel" type="button"><img alt="" decoding="auto" loading="lazy" src="photos/n5.webp"/><b><svg aria-hidden="true" class="lucide lucide-play" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path>
 </svg>
-</span><span></span></button><div><div class="tag">Photo tour</div><h2 id="heading-films">A walk through Paresh Holiday Resort</h2><p class="lead">Follow the path from the cottages to the water in this short photo tour.</p><button class="film" type="button" data-action="tour">Play the photo tour <svg aria-hidden="true"
-  class="lucide lucide-circle-play"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z" />
-  <circle cx="12" cy="12" r="10" />
+</b></button><figcaption>In the kitchen</figcaption></figure><figure><button aria-label="Show story 4" data-action="reel" type="button"><img alt="" decoding="auto" loading="lazy" src="photos/x4.webp"/><b><svg aria-hidden="true" class="lucide lucide-play" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path>
 </svg>
-</button></div></div><div class="reelrow"><div><div class="tag">Instagram Reels · Preview</div><h3>A day at Paresh Holiday Resort</h3><p>Morning rounds, the lunch rush and an evening under the lights.</p><button class="link" type="button" data-action="instagram">Visit our Instagram <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
+</b></button><figcaption>Wedding day</figcaption></figure><figure><button aria-label="Show story 5" data-action="reel" type="button"><img alt="" decoding="auto" loading="lazy" src="photos/8.webp"/><b><svg aria-hidden="true" class="lucide lucide-play" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path>
 </svg>
-</button></div><div class="reelshots" aria-live="polite"><figure><button type="button" data-action="reel" aria-label="Show story 1"><img src="photos/n0.webp" loading="lazy" decoding="auto" alt=""><b><svg aria-hidden="true"
-  class="lucide lucide-play"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
-</svg>
-</b></button><figcaption>Our hosts</figcaption></figure><figure><button type="button" data-action="reel" aria-label="Show story 2"><img src="photos/1.webp" loading="lazy" decoding="auto" alt=""><b><svg aria-hidden="true"
-  class="lucide lucide-play"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
-</svg>
-</b></button><figcaption>Morning rounds</figcaption></figure><figure><button type="button" data-action="reel" aria-label="Show story 3"><img src="photos/n5.webp" loading="lazy" decoding="auto" alt=""><b><svg aria-hidden="true"
-  class="lucide lucide-play"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
-</svg>
-</b></button><figcaption>In the kitchen</figcaption></figure><figure><button type="button" data-action="reel" aria-label="Show story 4"><img src="photos/x4.webp" loading="lazy" decoding="auto" alt=""><b><svg aria-hidden="true"
-  class="lucide lucide-play"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
-</svg>
-</b></button><figcaption>Wedding day</figcaption></figure><figure><button type="button" data-action="reel" aria-label="Show story 5"><img src="photos/8.webp" loading="lazy" decoding="auto" alt=""><b><svg aria-hidden="true"
-  class="lucide lucide-play"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
-</svg>
-</b></button><figcaption>After sunset</figcaption></figure></div><div class="turn"><button type="button" data-turn="-1" aria-label="Previous"><svg aria-hidden="true"
-  class="lucide lucide-arrow-left"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="m12 19-7-7 7-7" />
-  <path d="M19 12H5" />
-</svg>
-</button><button type="button" data-turn="1" aria-label="Next"><svg aria-hidden="true"
-  class="lucide lucide-arrow-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M5 12h14" />
-  <path d="m12 5 7 7-7 7" />
-</svg>
+</b></button><figcaption>After sunset</figcaption></figure></div><div class="turn"><button aria-label="Previous" data-turn="-1" type="button">
+</button><button aria-label="Next" data-turn="1" type="button">
 </button></div></div>
+</section><section aria-labelledby="heading-faq" class="chapter pad faq" id="faq"><div class="split"><div><div class="tag">FAQs</div><h2 id="heading-faq">Frequently asked questions</h2><img alt="" decoding="auto" loading="lazy" src="photos/n11.webp"/></div><div class="answers"><div class="faqhelp"><h3>Still have a question?</h3><a class="pill" href="#question">Contact us</a></div><details open=""><summary>When can I check in and out?</summary><p>Check in from 2 pm and check out by 11 am. Ask reception about early or late arrival.</p></details><details><summary>Can we bring children?</summary><p>Yes. Tell us their ages so we can help with room arrangements, extra beds and meals.</p></details><details><summary>Can I request step-free access?</summary><p>Ask us to verify the route, doorway widths and bathroom layout for your specific room.</p></details><details><summary>Does a restaurant booking include swimming?</summary><p>A table reservation covers dining only. Request a day pass for pool access.</p></details><details><summary>How do I change or cancel a booking?</summary><p>For direct stays, contact our team with your dates. For partner bookings, use your original itinerary and its terms.</p></details></div></div>
+</section><section aria-labelledby="heading-directions" class="chapter pad light travel" id="directions"><div class="split"><div><div class="tag">Getting here</div><h2 id="heading-directions">Location &amp; directions</h2><div class="row"><svg aria-hidden="true" class="lucide lucide-car" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"></path>
+<circle cx="7" cy="17" r="2"></circle>
+<path d="M9 17h6"></path>
+<circle cx="17" cy="17" r="2"></circle>
+</svg>
+<div><h3 class="smallhead">Driving from Pune</h3><p>Follow Paud Road towards Mulshi. Ask the team for the entrance pin before you leave.</p></div></div><div class="row"><svg aria-hidden="true" class="lucide lucide-train-front" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M8 3.1V7a4 4 0 0 0 8 0V3.1"></path>
+<path d="m9 15-1-1"></path>
+<path d="m15 15 1-1"></path>
+<path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z"></path>
+<path d="m8 19-2 3"></path>
+<path d="m16 19 2 3"></path>
+</svg>
+<div><h3 class="smallhead">Arriving by train</h3><p>Tell us when your train arrives at Pune Junction so we can arrange a pickup.</p></div></div><div class="row"><svg aria-hidden="true" class="lucide lucide-plane" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2"></path>
+</svg>
+<div><h3 class="smallhead">Flying into Pune</h3><p>Request a transfer from Pune Airport for your group.</p></div></div><button class="pill" data-action="maps" type="button">View Mulshi on Maps 
+</button></div><div class="groundmap"><img alt="" decoding="auto" loading="lazy" src="photos/y0.webp"/><div class="cap"><h3 class="smallhead">On the property</h3><span>Illustrative map</span></div><button aria-label="Enlarge map" class="expand" data-action="grounds" type="button"><svg aria-label="Illustrative grounds map" class="atlas" role="img" viewbox="0 0 680 490" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<g id="t" stroke="#48763b" stroke-linejoin="round" stroke-width="1.5">
+<path d="M-17 0Q-18 -14 -7 -15Q-4 -27 5 -19Q18 -18 16 -6Q26 13 6 13Q-13 19 -17 0Z" fill="#a3ce87"></path>
+<path d="M0 21L1 -6M1 8l-8 -9M0 5L8 -5" fill="none" stroke="#416941"></path></g>
+<g id="c" stroke="#573f2c" stroke-width="1.7"><path d="M-32 6V-22L-9 -28H35V6Z" fill="#fff7de"></path>
+<path d="M-38 -15L-16 -35H22L41 -15L-2 -14L-17 -29L-30 -15Z" fill="#c88058"></path>
+<path d="M-23 6V-6Q-17 -15 -11 -6V6M3 6V-7Q9 -15 15 -7V6M20 6V-7Q25 -15 30 -7V6Z" fill="#74614d"></path></g>
+</defs>
+<rect fill="#e4f1d8" height="490" width="680"></rect><path d="M0 0H680V57Q460 12 336 84T0 111Z" fill="#cce3ad"></path>
+<path d="M0 0H448Q335 20 258 58T0 72Z" fill="#a4d9ef"></path>
+<path d="M680 426Q563 319 433 419T133 406L0 326V490H680" fill="#b5d99b"></path>
+<g fill="none" stroke="#ffffff" stroke-width="17"><path d="M297 490Q296 421 336 368Q424 283 308 232Q208 186 137 245T202 391Q266 406 336 368Q536 392 549 251T406 179L309 232" id="lane"></path></g>
+<use fill="none" href="#lane" stroke="#ba7448" stroke-dasharray="5 6" stroke-width="2"></use>
+<path d="M335 224h106v54h-106Z" fill="#65bada" stroke="#f7fcff" stroke-width="6"></path>
+<g fill="none" stroke="#ebf9ff" stroke-width="1.3"><path d="M350 244q10 -5 20 0t20 0t20 0M367 259q10 -5 20 0t20 0t20 0"></path></g><use href="#t" transform="translate(90 171) scale(0.91)"></use><use href="#t" transform="translate(74 320) scale(1)"></use><use href="#t" transform="translate(141 382) scale(0.75)"></use><use href="#t" transform="translate(194 143) scale(1)"></use><use href="#t" transform="translate(218 155) scale(0.8)"></use><use href="#t" transform="translate(235 122) scale(0.64)"></use><use href="#t" transform="translate(602 290) scale(1.1)"></use><use href="#t" transform="translate(610 334) scale(0.8)"></use><use href="#t" transform="translate(433 412) scale(0.75)"></use><use href="#t" transform="translate(256 328) scale(0.75)"></use><use href="#t" transform="translate(480 270) scale(1)"></use><use href="#t" transform="translate(585 82) scale(0.82)"></use><use href="#t" transform="translate(613 105) scale(1)"></use><use href="#t" transform="translate(150 190) scale(0.72)"></use><use href="#t" transform="translate(285 118) scale(0.77)"></use><use href="#t" transform="translate(467 144) scale(0.68)"></use><use href="#t" transform="translate(380 110) scale(0.89)"></use><use href="#t" transform="translate(313 119) scale(0.64)"></use><use href="#t" transform="translate(80 423) scale(0.7)"></use><use href="#t" transform="translate(608 423) scale(0.9)"></use><use href="#t" transform="translate(530 411) scale(0.72)"></use><use href="#t" transform="translate(225 438) scale(0.97)"></use><use href="#t" transform="translate(125 439) scale(0.7)"></use><use href="#t" transform="translate(40 205) scale(0.9)"></use><use href="#t" transform="translate(520 77) scale(0.8)"></use><use href="#t" transform="translate(582 170) scale(0.8)"></use><use href="#t" transform="translate(631 183) scale(0.7)"></use><use href="#t" transform="translate(267 278) scale(0.86)"></use><use href="#c" transform="translate(348 368) scale(1.13)"></use><use href="#c" transform="translate(163 277) scale(0.76)"></use><use href="#c" transform="translate(202 261) scale(0.78)"></use><use href="#c" transform="translate(392 157) scale(1.22)"></use><use href="#c" transform="translate(532 240) scale(1.1)"></use><g transform="translate(266.5 377)"><rect fill="#f7fcff" height="32" rx="16" width="155"></rect><circle cx="16" cy="16" fill="#115e89" r="16"></circle><text fill="white" font-size="20" text-anchor="middle" x="16" y="23">1</text><text fill="#113d56" font-size="20" x="39" y="23">Reception</text></g><g transform="translate(102.0 289)"><rect fill="#f7fcff" height="32" rx="16" width="144"></rect><circle cx="16" cy="16" fill="#115e89" r="16"></circle><text fill="white" font-size="20" text-anchor="middle" x="16" y="23">2</text><text fill="#113d56" font-size="20" x="39" y="23">Cottages</text></g><g transform="translate(324.5 168)"><rect fill="#f7fcff" height="32" rx="16" width="111"></rect><circle cx="16" cy="16" fill="#115e89" r="16"></circle><text fill="white" font-size="20" text-anchor="middle" x="16" y="23">3</text><text fill="#113d56" font-size="20" x="39" y="23">Hotel</text></g><g transform="translate(334.0 288)"><rect fill="#f7fcff" height="32" rx="16" width="100"></rect><circle cx="16" cy="16" fill="#115e89" r="16"></circle><text fill="white" font-size="20" text-anchor="middle" x="16" y="23">4</text><text fill="#113d56" font-size="20" x="39" y="23">Pool</text></g><g transform="translate(481.0 253)"><rect fill="#f7fcff" height="32" rx="16" width="122"></rect><circle cx="16" cy="16" fill="#115e89" r="16"></circle><text fill="white" font-size="20" text-anchor="middle" x="16" y="23">5</text><text fill="#113d56" font-size="20" x="39" y="23">Dining</text></g><g transform="translate(414.5 89)"><rect fill="#f7fcff" height="32" rx="16" width="133"></rect><circle cx="16" cy="16" fill="#115e89" r="16"></circle><text fill="white" font-size="20" text-anchor="middle" x="16" y="23">6</text><text fill="#113d56" font-size="20" x="39" y="23">Orchard</text></g><g fill="#115e89" font-family="N" font-size="25" font-style="italic"><text x="52" y="39">Lake</text><text x="325" y="470">Entry</text></g></svg><span><svg aria-hidden="true" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M3 10V3H10M14 3H21V10M21 14V21H14M10 21H3V14"></path></svg>Enlarge map</span></button></div></div>
 </section><div class="proofstrip">
-<section class="chapter pad light reviews" id="reviews" aria-labelledby="heading-reviews"><div class="reviewbox"><div><h2 id="heading-reviews">Reviews on Google</h2><p class="lead">Read guests’ comments and see their photos on our Google Business Profile.</p><div class="duo"><button class="button" type="button" data-action="google">Read Google reviews <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
-</svg>
-</button><button class="link" type="button" data-action="write">Write a review <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
-</svg>
-</button></div></div></div>
-</section>
-<section class="chapter pad partnersarea" id="partners" aria-labelledby="heading-partners"><div class="partnergrid"><div><h2 id="heading-partners">Booking partners</h2><p class="lead">Explore room photos, amenities and guest reviews on our travel partners’ sites.</p></div><div class="partnerlist"><div><h3>MakeMyTrip</h3><div><button class="link" type="button" data-action="mmtReviews">Read reviews <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
-</svg>
-</button><button class="link" type="button" data-action="mmtListing">View rooms <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
-</svg>
-</button></div></div><div><h3>Goibibo</h3><div><button class="link" type="button" data-action="goibiboReviews">Read reviews <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
-</svg>
-</button><button class="link" type="button" data-action="goibiboListing">View rooms <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
+<section aria-labelledby="heading-reviews" class="chapter pad light reviews" id="reviews"><div class="notes-grid"><div class="tag">Sample guest notes</div><h2>Memories from the resort</h2><div class="quotes">
+<article><p>We had tea on the cottage verandah every morning. That quiet hour was my favourite part of the trip.</p><strong>Garden Cottage</strong></article>
+<article><p>The kids went straight from lunch to the carrom board. We still had time for a walk before leaving.</p><strong>Day pass</strong></article>
+<article><p>We had our ceremony under the trees and dinner on the terrace. Our grandparents could walk back to their rooms.</p><strong>Wedding weekend</strong></article></div></div><div class="source-links"><div class="reviewbox"><div><h2 id="heading-reviews">Reviews on Google</h2><p class="lead">Read guests’ comments and see their photos on our Google Business Profile.</p><div class="duo"><button class="pill" data-action="google" type="button">Read Google reviews 
+</button><button class="link" data-action="write" type="button">Write a review <svg aria-hidden="true" class="lucide lucide-arrow-up-right" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M7 7h10v10"></path>
+<path d="M7 17 17 7"></path>
 </svg>
 </button></div></div></div></div>
-</section></div>
-<section class="chapter pad light travel" id="directions" aria-labelledby="heading-directions"><div class="split"><div><h2 id="heading-directions">Location &amp; directions</h2><div class="row"><svg aria-hidden="true"
-  class="lucide lucide-car"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2" />
-  <circle cx="7" cy="17" r="2" />
-  <path d="M9 17h6" />
-  <circle cx="17" cy="17" r="2" />
+</section><section aria-labelledby="heading-partners" class="chapter pad partnersarea" id="partners"><div class="partnergrid"><div><h2 id="heading-partners">Booking partners</h2><p class="lead">Explore room photos, amenities and guest reviews on our travel partners’ sites.</p></div><div class="partnerlist"><div><h3>MakeMyTrip</h3><div><button class="link" data-action="mmtReviews" type="button">Read reviews <svg aria-hidden="true" class="lucide lucide-arrow-up-right" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M7 7h10v10"></path>
+<path d="M7 17 17 7"></path>
 </svg>
-<div><h3 class="smallhead">Driving from Pune</h3><p>Follow Paud Road towards Mulshi. Ask the team for the entrance pin before you leave.</p></div></div><div class="row"><svg aria-hidden="true"
-  class="lucide lucide-train-front"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M8 3.1V7a4 4 0 0 0 8 0V3.1" />
-  <path d="m9 15-1-1" />
-  <path d="m15 15 1-1" />
-  <path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z" />
-  <path d="m8 19-2 3" />
-  <path d="m16 19 2 3" />
+</button><button class="link" data-action="mmtListing" type="button">View rooms <svg aria-hidden="true" class="lucide lucide-arrow-up-right" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M7 7h10v10"></path>
+<path d="M7 17 17 7"></path>
 </svg>
-<div><h3 class="smallhead">Arriving by train</h3><p>Tell us when your train arrives at Pune Junction so we can arrange a pickup.</p></div></div><div class="row"><svg aria-hidden="true"
-  class="lucide lucide-plane"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2" />
+</button></div></div><div><h3>Goibibo</h3><div><button class="link" data-action="goibiboReviews" type="button">Read reviews <svg aria-hidden="true" class="lucide lucide-arrow-up-right" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M7 7h10v10"></path>
+<path d="M7 17 17 7"></path>
 </svg>
-<div><h3 class="smallhead">Flying into Pune</h3><p>Request a transfer from Pune Airport for your group.</p></div></div><button class="button" type="button" data-action="maps">View Mulshi on Maps <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
-</svg>
-</button></div><div class="groundmap"><img src="photos/y0.webp" loading="lazy" decoding="auto" alt=""><div class="cap"><h3 class="smallhead">On the property</h3><span>Illustrative map</span></div><button type="button" class="expand" data-action="grounds" aria-label="Enlarge map"><svg role="img" aria-label="Illustrative grounds map" class="atlas" viewBox="0 0 680 490" xmlns="http://www.w3.org/2000/svg">
- <defs>
- <g id="t" stroke="#48763b" stroke-linejoin="round" stroke-width="1.5">
- <path d="M-17 0Q-18 -14 -7 -15Q-4 -27 5 -19Q18 -18 16 -6Q26 13 6 13Q-13 19 -17 0Z" fill="#a3ce87"/>
- <path d="M0 21L1 -6M1 8l-8 -9M0 5L8 -5" stroke="#416941" fill="none"/></g>
- <g id="c" stroke="#573f2c" stroke-width="1.7"><path d="M-32 6V-22L-9 -28H35V6Z" fill="#fff7de"/>
- <path d="M-38 -15L-16 -35H22L41 -15L-2 -14L-17 -29L-30 -15Z" fill="#c88058"/>
- <path d="M-23 6V-6Q-17 -15 -11 -6V6M3 6V-7Q9 -15 15 -7V6M20 6V-7Q25 -15 30 -7V6Z" fill="#74614d"/></g>
- </defs>
- <rect width="680" height="490" fill="#e4f1d8"/><path d="M0 0H680V57Q460 12 336 84T0 111Z" fill="#cce3ad"/>
- <path d="M0 0H448Q335 20 258 58T0 72Z" fill="#a4d9ef"/>
- <path d="M680 426Q563 319 433 419T133 406L0 326V490H680" fill="#b5d99b"/>
- <g fill="none" stroke="#ffffff" stroke-width="17"><path id="lane" d="M297 490Q296 421 336 368Q424 283 308 232Q208 186 137 245T202 391Q266 406 336 368Q536 392 549 251T406 179L309 232"/></g>
- <use href="#lane" fill="none" stroke="#ba7448" stroke-width="2" stroke-dasharray="5 6"/>
- <path d="M335 224h106v54h-106Z" fill="#65bada" stroke="#f7fcff" stroke-width="6"/>
- <g stroke="#ebf9ff" stroke-width="1.3" fill="none"><path d="M350 244q10 -5 20 0t20 0t20 0M367 259q10 -5 20 0t20 0t20 0"/></g><use href="#t" transform="translate(90 171) scale(0.91)"/><use href="#t" transform="translate(74 320) scale(1)"/><use href="#t" transform="translate(141 382) scale(0.75)"/><use href="#t" transform="translate(194 143) scale(1)"/><use href="#t" transform="translate(218 155) scale(0.8)"/><use href="#t" transform="translate(235 122) scale(0.64)"/><use href="#t" transform="translate(602 290) scale(1.1)"/><use href="#t" transform="translate(610 334) scale(0.8)"/><use href="#t" transform="translate(433 412) scale(0.75)"/><use href="#t" transform="translate(256 328) scale(0.75)"/><use href="#t" transform="translate(480 270) scale(1)"/><use href="#t" transform="translate(585 82) scale(0.82)"/><use href="#t" transform="translate(613 105) scale(1)"/><use href="#t" transform="translate(150 190) scale(0.72)"/><use href="#t" transform="translate(285 118) scale(0.77)"/><use href="#t" transform="translate(467 144) scale(0.68)"/><use href="#t" transform="translate(380 110) scale(0.89)"/><use href="#t" transform="translate(313 119) scale(0.64)"/><use href="#t" transform="translate(80 423) scale(0.7)"/><use href="#t" transform="translate(608 423) scale(0.9)"/><use href="#t" transform="translate(530 411) scale(0.72)"/><use href="#t" transform="translate(225 438) scale(0.97)"/><use href="#t" transform="translate(125 439) scale(0.7)"/><use href="#t" transform="translate(40 205) scale(0.9)"/><use href="#t" transform="translate(520 77) scale(0.8)"/><use href="#t" transform="translate(582 170) scale(0.8)"/><use href="#t" transform="translate(631 183) scale(0.7)"/><use href="#t" transform="translate(267 278) scale(0.86)"/><use href="#c" transform="translate(348 368) scale(1.13)"/><use href="#c" transform="translate(163 277) scale(0.76)"/><use href="#c" transform="translate(202 261) scale(0.78)"/><use href="#c" transform="translate(392 157) scale(1.22)"/><use href="#c" transform="translate(532 240) scale(1.1)"/><g transform="translate(266.5 377)"><rect width="155" height="32" rx="16" fill="#f7fcff"/><circle cx="16" cy="16" r="16" fill="#115e89"/><text x="16" y="23" fill="white" text-anchor="middle" font-size="20">1</text><text x="39" y="23" font-size="20" fill="#113d56">Reception</text></g><g transform="translate(102.0 289)"><rect width="144" height="32" rx="16" fill="#f7fcff"/><circle cx="16" cy="16" r="16" fill="#115e89"/><text x="16" y="23" fill="white" text-anchor="middle" font-size="20">2</text><text x="39" y="23" font-size="20" fill="#113d56">Cottages</text></g><g transform="translate(324.5 168)"><rect width="111" height="32" rx="16" fill="#f7fcff"/><circle cx="16" cy="16" r="16" fill="#115e89"/><text x="16" y="23" fill="white" text-anchor="middle" font-size="20">3</text><text x="39" y="23" font-size="20" fill="#113d56">Hotel</text></g><g transform="translate(334.0 288)"><rect width="100" height="32" rx="16" fill="#f7fcff"/><circle cx="16" cy="16" r="16" fill="#115e89"/><text x="16" y="23" fill="white" text-anchor="middle" font-size="20">4</text><text x="39" y="23" font-size="20" fill="#113d56">Pool</text></g><g transform="translate(481.0 253)"><rect width="122" height="32" rx="16" fill="#f7fcff"/><circle cx="16" cy="16" r="16" fill="#115e89"/><text x="16" y="23" fill="white" text-anchor="middle" font-size="20">5</text><text x="39" y="23" font-size="20" fill="#113d56">Dining</text></g><g transform="translate(414.5 89)"><rect width="133" height="32" rx="16" fill="#f7fcff"/><circle cx="16" cy="16" r="16" fill="#115e89"/><text x="16" y="23" fill="white" text-anchor="middle" font-size="20">6</text><text x="39" y="23" font-size="20" fill="#113d56">Orchard</text></g><g font-family="N" font-style="italic" font-size="25" fill="#115e89"><text x="52" y="39">Lake</text><text x="325" y="470">Entry</text></g></svg><span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 10V3H10M14 3H21V10M21 14V21H14M10 21H3V14"/></svg>Enlarge map</span></button></div></div>
-</section>
-<section class="chapter pad faq" id="faq" aria-labelledby="heading-faq"><div class="split"><div><h2 id="heading-faq">Frequently asked questions</h2><img src="photos/n11.webp" loading="lazy" decoding="auto" alt=""></div><div class="answers"><details open=""><summary>When can I check in and out?</summary><p>Check in from 2 pm and check out by 11 am. Ask reception about early or late arrival.</p></details><details><summary>Can we bring children?</summary><p>Yes. Tell us their ages so we can help with room arrangements, extra beds and meals.</p></details><details><summary>Can I request step-free access?</summary><p>Ask us to verify the route, doorway widths and bathroom layout for your specific room.</p></details><details><summary>Does a restaurant booking include swimming?</summary><p>A table reservation covers dining only. Request a day pass for pool access.</p></details><details><summary>How do I change or cancel a booking?</summary><p>For direct stays, contact our team with your dates. For partner bookings, use your original itinerary and its terms.</p></details></div></div>
-</section>
-<section class="chapter pad contact" id="enquire" aria-labelledby="heading-enquire"><div class="split"><div><h2 id="heading-enquire">Plan your visit</h2><p class="lead">Share your dates and plans. Our team will help you choose a room, arrange a day visit or plan a celebration.</p><img src="photos/x1.webp" loading="lazy" decoding="auto" alt=""><div class="deskperson"><img src="photos/x7.webp" loading="lazy" decoding="auto" alt=""><div><h3 class="smallhead">Reception · 8 am – 9 pm</h3><p>English, Hindi and Marathi</p><div><button class="link" type="button" data-action="call">Call <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
-</svg>
-</button><button class="link" type="button" data-action="email">Email <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
-</svg>
-</button><button class="link" type="button" data-action="whatsapp">WhatsApp <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
+</button><button class="link" data-action="goibiboListing" type="button">View rooms <svg aria-hidden="true" class="lucide lucide-arrow-up-right" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M7 7h10v10"></path>
+<path d="M7 17 17 7"></path>
 </svg>
 </button></div></div></div></div>
-<form class="form" id="inquiry" novalidate>
-<h3>Visit enquiry</h3><div class="ftypes" role="group" aria-label="Visit type"><button type="button" data-type="stay" aria-pressed="true"><svg aria-hidden="true"
-  class="lucide lucide-bed-double"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8" />
-  <path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4" />
-  <path d="M12 4v6" />
-  <path d="M2 18h20" />
+</section>
+</div><section aria-labelledby="heading-enquire" class="chapter pad contact" id="enquire"><div class="split"><div><div class="tag">Enquiries</div><h2 id="heading-enquire">Plan your visit</h2><p class="lead">Share your dates and plans. Our team will help you choose a room, arrange a day visit or plan a celebration.</p><div class="collage"><img alt="" loading="lazy" src="photos/x1.webp"/><img alt="" loading="lazy" src="photos/z0.webp"/><img alt="" loading="lazy" src="photos/lake.webp"/></div><div class="deskperson"><img alt="" decoding="auto" loading="lazy" src="photos/x7.webp"/><div><h3 class="smallhead">Reception · 8 am – 9 pm</h3><p>English, Hindi and Marathi</p><div><button class="link" data-action="call" type="button">Call <svg aria-hidden="true" class="lucide lucide-arrow-up-right" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M7 7h10v10"></path>
+<path d="M7 17 17 7"></path>
 </svg>
-<span>Stay</span></button><button type="button" data-type="day" aria-pressed="false"><svg aria-hidden="true"
-  class="lucide lucide-sun"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <circle cx="12" cy="12" r="4" />
-  <path d="M12 2v2" />
-  <path d="M12 20v2" />
-  <path d="m4.93 4.93 1.41 1.41" />
-  <path d="m17.66 17.66 1.41 1.41" />
-  <path d="M2 12h2" />
-  <path d="M20 12h2" />
-  <path d="m6.34 17.66-1.41 1.41" />
-  <path d="m19.07 4.93-1.41 1.41" />
+</button><button class="link" data-action="email" type="button">Email <svg aria-hidden="true" class="lucide lucide-arrow-up-right" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M7 7h10v10"></path>
+<path d="M7 17 17 7"></path>
 </svg>
-<span>Day pass</span></button><button type="button" data-type="dine" aria-pressed="false"><svg aria-hidden="true"
-  class="lucide lucide-utensils"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" />
-  <path d="M7 2v20" />
-  <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2zm0 0v7" />
+</button><button class="link" data-action="whatsapp" type="button">WhatsApp <svg aria-hidden="true" class="lucide lucide-arrow-up-right" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M7 7h10v10"></path>
+<path d="M7 17 17 7"></path>
 </svg>
-<span>Dining</span></button><button type="button" data-type="activity" aria-pressed="false"><svg aria-hidden="true"
-  class="lucide lucide-binoculars"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M10 10h4" />
-  <path d="M19 7V4a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3" />
-  <path d="M20 21a2 2 0 0 0 2-2v-3.851c0-1.39-2-2.962-2-4.829V8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v11a2 2 0 0 0 2 2z" />
-  <path d="M22 16H2" />
-  <path d="M4 21a2 2 0 0 1-2-2v-3.851c0-1.39 2-2.962 2-4.829V8a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v11a2 2 0 0 1-2 2z" />
-  <path d="M9 7V4a1 1 0 0 0-1-1H6a1 1 0 0 0-1 1v3" />
+</button></div></div></div></div>
+<form class="form" id="inquiry" novalidate="">
+<h3>Visit enquiry</h3><div aria-label="Visit type" class="ftypes" role="group"><button aria-pressed="true" data-type="stay" type="button"><svg aria-hidden="true" class="lucide lucide-bed-double" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8"></path>
+<path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"></path>
+<path d="M12 4v6"></path>
+<path d="M2 18h20"></path>
 </svg>
-<span>Activity</span></button><button type="button" data-type="event" aria-pressed="false"><svg aria-hidden="true"
-  class="lucide lucide-calendar-heart"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M12.127 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5.125" />
-  <path d="M14.62 17.8A2.25 2.25 0 1 1 18 14.836a2.25 2.25 0 1 1 3.38 2.966l-2.626 2.856a.998.998 0 0 1-1.507 0z" />
-  <path d="M16 2v3" />
-  <path d="M3 9h18" />
-  <path d="M8 2v3" />
+<span>Stay</span></button><button aria-pressed="false" data-type="day" type="button"><svg aria-hidden="true" class="lucide lucide-sun" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<circle cx="12" cy="12" r="4"></circle>
+<path d="M12 2v2"></path>
+<path d="M12 20v2"></path>
+<path d="m4.93 4.93 1.41 1.41"></path>
+<path d="m17.66 17.66 1.41 1.41"></path>
+<path d="M2 12h2"></path>
+<path d="M20 12h2"></path>
+<path d="m6.34 17.66-1.41 1.41"></path>
+<path d="m19.07 4.93-1.41 1.41"></path>
+</svg>
+<span>Day pass</span></button><button aria-pressed="false" data-type="dine" type="button"><svg aria-hidden="true" class="lucide lucide-utensils" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path>
+<path d="M7 2v20"></path>
+<path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2zm0 0v7"></path>
+</svg>
+<span>Dining</span></button><button aria-pressed="false" data-type="activity" type="button"><svg aria-hidden="true" class="lucide lucide-binoculars" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M10 10h4"></path>
+<path d="M19 7V4a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3"></path>
+<path d="M20 21a2 2 0 0 0 2-2v-3.851c0-1.39-2-2.962-2-4.829V8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v11a2 2 0 0 0 2 2z"></path>
+<path d="M22 16H2"></path>
+<path d="M4 21a2 2 0 0 1-2-2v-3.851c0-1.39 2-2.962 2-4.829V8a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v11a2 2 0 0 1-2 2z"></path>
+<path d="M9 7V4a1 1 0 0 0-1-1H6a1 1 0 0 0-1 1v3"></path>
+</svg>
+<span>Activity</span></button><button aria-pressed="false" data-type="event" type="button"><svg aria-hidden="true" class="lucide lucide-calendar-heart" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12.127 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5.125"></path>
+<path d="M14.62 17.8A2.25 2.25 0 1 1 18 14.836a2.25 2.25 0 1 1 3.38 2.966l-2.626 2.856a.998.998 0 0 1-1.507 0z"></path>
+<path d="M16 2v3"></path>
+<path d="M3 9h18"></path>
+<path d="M8 2v3"></path>
 </svg>
 <span>Event</span></button></div>
-<label class="field"><span>Your name</span><input id="guest" required maxlength="80" autocomplete="given-name" aria-describedby="error"></label>
-<div class="fields"><label class="field"><span id="date-label">Check-in</span><input type="date" id="date" required aria-describedby="error"></label>
-<label class="field" id="leave"><span>Check-out</span><input type="date" id="checkout" required aria-describedby="error"></label></div>
-<label class="flexible"><input type="checkbox" id="flex">My dates are flexible</label>
+<label class="field"><span>Your name</span><input aria-describedby="error" autocomplete="given-name" id="guest" maxlength="80" required=""/></label>
+<div class="fields"><label class="field"><span id="date-label">Check-in</span><input aria-describedby="error" id="date" required="" type="date"/></label>
+<label class="field" id="leave"><span>Check-out</span><input aria-describedby="error" id="checkout" required="" type="date"/></label></div>
+<label class="flexible"><input id="flex" type="checkbox"/>My dates are flexible</label>
 <label class="field" id="choose"><span id="preference">Room preference</span><select id="option"></select></label>
-<label class="field" id="time-wrap" hidden><span>Preferred time (optional)</span><input id="visit-time" type="time" aria-describedby="error"></label><div class="fields" id="partyFields"></div>
+<label class="field" hidden="" id="time-wrap"><span>Preferred time (optional)</span><input aria-describedby="error" id="visit-time" type="time"/></label><div class="fields" id="partyFields"></div>
 <label class="field"><span>Requests or flexible dates (optional)</span><textarea id="notes" maxlength="420" rows="2"></textarea></label>
 <div id="error" role="alert"></div>
-<button type="submit" class="button">Review WhatsApp message <svg aria-hidden="true"
-  class="lucide lucide-arrow-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M5 12h14" />
-  <path d="m12 5 7 7-7 7" />
+<button class="button" type="submit">Review WhatsApp message <svg aria-hidden="true" class="lucide lucide-arrow-right" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 12h14"></path>
+<path d="m12 5 7 7-7 7"></path>
 </svg></button>
-<p>This is an enquiry. Please wait for our team to confirm.</p></form></div><div class="bookingalt"><a class="link" href="#partners">Explore our travel partners <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
+<p>This is an enquiry. Please wait for our team to confirm.</p></form></div><div class="bookingalt"><a class="link" href="#partners">Explore our travel partners <svg aria-hidden="true" class="lucide lucide-arrow-up-right" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M7 7h10v10"></path>
+<path d="M7 17 17 7"></path>
 </svg>
-</a><a href="#contact" class="link">Ask a general question <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
+</a><a class="link" href="#contact">Ask a general question <svg aria-hidden="true" class="lucide lucide-arrow-up-right" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M7 7h10v10"></path>
+<path d="M7 17 17 7"></path>
 </svg>
-</a><a class="link" href="#faq">FAQs <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
+</a><a class="link" href="#faq">FAQs <svg aria-hidden="true" class="lucide lucide-arrow-up-right" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M7 7h10v10"></path>
+<path d="M7 17 17 7"></path>
 </svg>
 </a></div>
-</section>
-<section class="chapter pad ending" id="contact" aria-labelledby="heading-contact"><div class="last"><div><h2 id="heading-contact">Contact us</h2><p class="lead">Ask about facilities, directions or an existing booking. For a stay, meal or event, share your plans with our team.</p><div class="receptionfacts">
- <div><svg aria-hidden="true"
-  class="lucide lucide-clock-3"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <circle cx="12" cy="12" r="10" />
-  <path d="M12 6v6h4" />
+</section><section aria-labelledby="heading-contact" class="chapter pad ending" id="contact"><div class="last"><div><div class="tag">Reception</div><h2 id="heading-contact">Contact us</h2><p class="lead">Ask about facilities, directions or an existing booking. For a stay, meal or event, share your plans with our team.</p><div class="receptionfacts">
+<div><svg aria-hidden="true" class="lucide lucide-clock-3" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<circle cx="12" cy="12" r="10"></circle>
+<path d="M12 6v6h4"></path>
 </svg>
 <span>Reception hours<strong>8 am to 9 pm</strong></span></div>
- <div><svg aria-hidden="true"
-  class="lucide lucide-map-pin"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
-  <circle cx="12" cy="10" r="3" />
+<div><svg aria-hidden="true" class="lucide lucide-map-pin" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path>
+<circle cx="12" cy="10" r="3"></circle>
 </svg>
 <span>Location<strong>Mulshi, Maharashtra</strong></span></div>
-</div><div class="footcontact"><button class="link" type="button" data-action="call"><svg aria-hidden="true"
-  class="lucide lucide-phone"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
+</div><div class="footcontact"><button class="link" data-action="call" type="button"><svg aria-hidden="true" class="lucide lucide-phone" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path>
 </svg>
- Call reception</button><button class="link" type="button" data-action="email"><svg aria-hidden="true"
-  class="lucide lucide-mail"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
-  <rect x="2" y="4" width="20" height="16" rx="2" />
+ Call reception</button><button class="link" data-action="email" type="button"><svg aria-hidden="true" class="lucide lucide-mail" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+<rect height="16" rx="2" width="20" x="2" y="4"></rect>
 </svg>
- Email</button><button class="link" type="button" data-action="instagram">Instagram <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
+ Email</button><button class="link" data-action="instagram" type="button">Instagram <svg aria-hidden="true" class="lucide lucide-arrow-up-right" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M7 7h10v10"></path>
+<path d="M7 17 17 7"></path>
 </svg>
-</button><a class="link" href="#directions"><svg aria-hidden="true"
-  class="lucide lucide-navigation"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" />
+</button><a class="link" href="#directions"><svg aria-hidden="true" class="lucide lucide-navigation" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"></path>
 </svg>
- Directions</a></div><a href="#enquire" class="button">Ask about your visit <svg aria-hidden="true"
-  class="lucide lucide-arrow-up-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M7 7h10v10" />
-  <path d="M7 17 17 7" />
-</svg>
+ Directions</a></div><a class="pill" href="#enquire">Ask about your visit 
 </a></div>
-<form id="question" class="form" novalidate><h3>What can we help with?</h3>
-<label class="field"><span>Your name</span><input required autocomplete="given-name" id="from" maxlength="80"></label>
+<form class="form" id="question" novalidate=""><h3>What can we help with?</h3>
+<label class="field"><span>Your name</span><input autocomplete="given-name" id="from" maxlength="80" required=""/></label>
 <label class="field"><span>Topic</span><select id="topic"><option>General question</option><option>Travel &amp; transfers</option><option>Existing booking</option><option>Accessibility</option><option>Meal requests</option><option>Other</option></select></label>
-<label class="field"><span>Your question</span><textarea required id="question-text" rows="3" maxlength="520"></textarea></label>
+<label class="field"><span>Your question</span><textarea id="question-text" maxlength="520" required="" rows="3"></textarea></label>
 <div id="contact-error" role="alert"></div>
-<button type="submit" class="button">Review message <svg aria-hidden="true"
-  class="lucide lucide-arrow-right"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="M5 12h14" />
-  <path d="m12 5 7 7-7 7" />
+<button class="button" type="submit">Review message <svg aria-hidden="true" class="lucide lucide-arrow-right" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 12h14"></path>
+<path d="m12 5 7 7-7 7"></path>
 </svg>
 </button>
 <p>Review your message first. Nothing is sent automatically.</p></form></div>
-</section>
-<footer><a href="#home" class="endmark" aria-label="Paresh Holiday Resort"><svg aria-hidden="true" class="crest" viewBox="0 0 156 85" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.55"><path d="M104.6 45.3l14.3 -2.5"/><path d="M104.1 43.0l19.1 -5.1"/><path d="M103.4 40.8l14.1 -5.1"/><path d="M102.5 38.6l18.4 -8.6"/><path d="M101.4 36.5l13.4 -7.7"/><path d="M100.1 34.5l17.0 -11.9"/><path d="M98.7 32.6l12.2 -10.2"/><path d="M97.1 30.9l14.9 -14.9"/><path d="M95.4 29.3l10.5 -12.5"/><path d="M93.5 27.9l12.3 -17.6"/><path d="M91.5 26.6l8.3 -14.4"/><path d="M89.4 25.5l9.2 -19.7"/><path d="M87.2 24.6l5.8 -15.8"/><path d="M85.0 23.9l5.7 -21.2"/><path d="M82.7 23.4l2.9 -16.7"/><path d="M80.4 23.1l1.9 -21.9"/><path d="M78.0 23.0l0.0 -17.0"/><path d="M75.6 23.1l-1.9 -21.9"/><path d="M73.3 23.4l-2.9 -16.7"/><path d="M71.0 23.9l-5.7 -21.2"/><path d="M68.8 24.6l-5.8 -15.8"/><path d="M66.6 25.5l-9.2 -19.7"/><path d="M64.5 26.6l-8.3 -14.4"/><path d="M62.5 27.9l-12.3 -17.6"/><path d="M60.6 29.3l-10.5 -12.5"/><path d="M58.9 30.9l-14.9 -14.9"/><path d="M57.3 32.6l-12.2 -10.2"/><path d="M55.9 34.5l-17.0 -11.9"/><path d="M54.6 36.5l-13.4 -7.7"/><path d="M53.5 38.6l-18.4 -8.6"/><path d="M52.6 40.8l-14.1 -5.1"/><path d="M51.9 43.0l-19.1 -5.1"/><path d="M51.4 45.3l-14.3 -2.5"/><path d="M55 48a23 23 0 0 1 46 0M5 49q9-1 21-6t24-1l35 13M14 52q13-1 20-4t20 0l19 7M30 54q13-6 28 0M73 50q13-2 23-6 19-8 29-4t26 9M90 53q23-11 33-7t18 6M103 54q11-6 23-1" stroke-width="2.1"/>
-<path d="M8 59h71m6 0h63M26 64h41m9 0h22m8 0h26M42 69h14m7 0h24m8 0h21M55 74h21m8 0h17M69 79h18"/></svg><span>Mulshi, Maharashtra</span></a><div class="footgroups"><div><h3>Visit</h3><a href="#rooms">Rooms</a><a href="#day-pass">Day pass</a><a href="#dining">Dining</a><a href="#activities">Experiences</a></div><div><h3>Explore</h3><a href="#events">Events</a><a href="#gallery">Gallery</a><a href="#films">Resort tour</a><a href="#reviews">Google reviews</a></div><div><h3>Plan</h3><a href="#directions">Location</a><a href="#faq">FAQs</a><a href="#enquire">Visit enquiry</a><a href="#contact">Contact</a></div></div><a class="top" href="#home">Back to top <svg aria-hidden="true"
-  class="lucide lucide-arrow-up"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <path d="m5 12 7-7 7 7" />
-  <path d="M12 19V5" />
+</section><footer><a aria-label="Paresh Holiday Resort" class="endmark" href="#home"><strong>Paresh<br/>Holiday Resort</strong><span>Mulshi, Maharashtra</span></a><div class="footgroups"><div><h3>Visit</h3><a href="#rooms">Rooms</a><a href="#day-pass">Day pass</a><a href="#dining">Dining</a><a href="#activities">Experiences</a></div><div><h3>Explore</h3><a href="#events">Events</a><a href="#gallery">Gallery</a><a href="#tour">Resort tour</a><a href="#reviews">Google reviews</a></div><div><h3>Plan</h3><a href="#directions">Location</a><a href="#faq">FAQs</a><a href="#enquire">Visit enquiry</a><a href="#contact">Contact</a></div></div><a class="top" href="#home">Back to top <svg aria-hidden="true" class="lucide lucide-arrow-up" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m5 12 7-7 7 7"></path>
+<path d="M12 19V5"></path>
 </svg>
-</a><a class="signaturelink" href="#home" aria-label="Paresh Holiday Resort" lang="en"><svg aria-hidden="true" class="signature paresh" viewBox="-1 -2 534 104" fill-rule="evenodd" fill="currentColor">
-<path transform="translate(0 0)" d="M0 0H39C62 0 75 9 75 25C75 42 60 51 37 51H25V98.5H37V100H0V98.5H12V1.5H0ZM25 1.5V49.5H36C53 49.5 60 40 60 25C60 9 51 1.5 36 1.5Z"/>
-<path transform="translate(59 0)" d="M0 100V98.5H10L44 9L40.5 0H54L92 98.5H98V100H65V98.5H78L65.5 65H25L12.3 98.5H23V100ZM27.2 59H63.3L45.1 11.7Z"/>
-<path transform="translate(160 0)" d="M0 0H39C62 0 75 9 75 25C75 42 60 51 37 51H25V98.5H37V100H0V98.5H12V1.5H0ZM25 1.5V49.5H36C53 49.5 60 40 60 25C60 9 51 1.5 36 1.5ZM26 49.5H42L90 98.5H96V100H73Z"/>
-<path transform="translate(259 0)" d="M0 0H76L78 24H76.5C73 9 64 1.5 48 1.5H25V47H43C54 47 58 42 60 30H61.5V66H60C58 54 54 49 43 49H25V98.5H51C68 98.5 76 90 80 74H81.5L79 100H0V98.5H12V1.5H0Z"/>
-<path transform="translate(349 0)" d="M65 1H66.5V29H65C62 12 52 0.1 33 0.1C20 0.1 11 7 11 17C11 30 25 35 42 42C61 49.7 74 57 74 74C74 92 58 101.6 38 101.6C24 101.6 15 96 9 96Q5 96 4 100H2.5V69H4C7 89 19 100 38 100C55 100 64 92 64 80C64 68 55 62 34 54C15 46 3 40 3 24C3 8 17 -1.6 33 -1.6C46 -1.6 55 4.5 60 4.5Q64 4.5 65 1Z"/>
-<path transform="translate(430 0)" d="M0 0H37V1.5H25V98.5H37V100H0V98.5H12V1.5H0ZM65 0H102V1.5H90V98.5H102V100H65V98.5H77V1.5H65ZM25 47H77V50.8H25Z"/>
-</svg><span>Holiday Resort</span></a><div class="legal"><span>© Paresh Holiday Resort</span><button data-action="privacy">Privacy</button><button data-action="terms">Stay policies</button><button data-action="languages">English · हिंदी · मराठी</button></div></footer></main><progress id="rail" value="0" max="1" aria-label="Reading progress"></progress>
+</a><div class="legal"><span>© Paresh Holiday Resort</span><button data-action="privacy">Privacy</button><button data-action="terms">Stay policies</button><button data-action="languages">English · हिंदी · मराठी</button></div></footer></div></div>
+</main><progress id="rail" value="0" max="1" aria-label="Reading progress"></progress>
 <dialog id="panel" aria-labelledby="panel-title"><div class="modal"><button class="close" aria-label="Close" type="button" data-action="close">×</button><div id="content"></div></div></dialog>
 </body></html>
