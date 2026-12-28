@@ -36,6 +36,14 @@ with sync_playwright() as p:
  assert page.evaluate("document.querySelector('#from').getBoundingClientRect().top > document.querySelector('#mast').getBoundingClientRect().bottom")
  page.click('#mast .mark')
  print('Hero contact shortcut passed.')
+ assert page.locator('#included + .explore').count()==1
+ assert page.locator('.ratings > small').count()==0
+ assert page.locator('#included .benefits button').count()==6
+ for choice in page.locator('#included .benefits button').all():
+  choice.click()
+  assert choice.get_attribute('aria-pressed')=='true'
+  assert page.inner_text('.photo-name')==choice.inner_text().strip()
+  assert page.locator('#stay-photo img.current').count()==1
  for a in page.locator('.highlights a').all():
   fragment=a.get_attribute("href")
   a.click()

@@ -19,13 +19,7 @@
   color: inherit;
   text-transform: none;
 }
-.ratings small {
-  position: absolute;
-  bottom: 8px;
-  right: var(--rim);
-  font: 500 11px/1.4 var(--body);
-  color: #795b2e;
-}
+
 .ratings-window {
   overflow: clip;
   touch-action: pan-y pinch-zoom;
@@ -107,15 +101,11 @@
 @media (max-width: 760px) {
   .ratings:not([hidden]) {
     grid-template-columns: 100%;
-    padding: 28px 0 33px;
+    padding: 24px 0 16px;
     gap: 14px;
     text-align: center;
   }
-  .ratings small {
-    left: 0;
-    right: 0;
-    bottom: 11px;
-  }
+
   .ratings .rating {
     flex-basis: max(50%, 168px);
   }
@@ -136,5 +126,23 @@
   .rating .rating-logo {
     transition: none;
     transform: none !important;
+  }
+}
+
+.rating-score small {
+  font: 500 11px/1.35 var(--body);
+  color: #725529;
+}
+.rating-score:has(small) {
+  gap: 7px;
+}
+@media (max-width: 760px) {
+  .rating-score:has(small) {
+    gap: 5px;
+    font-size: 13px;
+  }
+  .rating-score:has(small) i {
+    width: 12px;
+    height: 12px;
   }
 }
