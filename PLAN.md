@@ -1,13 +1,13 @@
 # Resort and hotel | Homepage and brand plan
 
-Phase 2 approved with one addition, a dedicated Instagram Reels section. Phase 3 approved. Phase 4 approved. The interactive demo now uses revision 18 and preserves all 27 section links. The current design decisions are at the end of this document. Production details are pending verification.
+Phase 2 approved with one addition, a dedicated Instagram Reels section. Phase 3 approved. Phase 4 approved. The interactive demo now uses revision 19 and preserves all 27 section links. The current design decisions are at the end of this document. Production details are pending verification.
 
 ## Agreed scope
 One multilingual homepage for one property. Resort and hotel accommodation share the same navigation and enquiry process. Include weddings and events, direct booking-platform links and manual follow-up by staff. Support English, Hindi and Marathi. No separate detail pages, backend, admin panel, accounts, live inventory, payments or hotel operations software.
 
 ## Navigation
 
-The centred Paresh Holiday Resort name returns to the beginning. Stays and Experiences are quick links on wide screens. At every size, keep the full menu, language switcher and Contact us available. Four links above the title lead to rooms, dining, nature and events. Contact Now opens the question form. Dates and guests remain in the enquiry form. The guest ratings strip sits between the opening photograph and the six facility shortcuts.
+The centred Paresh Holiday Resort name returns to the beginning. Stays and Experiences are quick links on wide screens. At every size, keep the full menu, language switcher and Contact us available. Four links above the title lead to rooms, dining, nature and events. Contact Now opens the question form. Dates and guests remain in the enquiry form. The guest ratings strip is followed by the amenities illustration and then the six photo shortcuts.
 
 ## Homepage content in reading order
 
@@ -274,3 +274,7 @@ Preserve the full opening, contact curve and platform strip. From the six photo 
 The overview now links to the layered gallery. The photo tour uses #tour, and #films leads to the short stories. The map is illustrative. The guest notes are fictional layout examples and are removed when demo is off. Replace examples with approved information before launch. Never use sample counts as live reviews. Use the existing manual enquiries and partner links without adding payment or reservation processing.
 
 Test the photo links, gallery controls, room photos, venue tabs, language switching and both forms. Compare the top of the site with revision 17 in the same browser with motion reduced.
+
+## Revision 19 — Amenities first
+
+Show the six stay amenities once, immediately after the ratings strip and before Explore the resort. Preserve the opening, illustration, links and remaining section order.

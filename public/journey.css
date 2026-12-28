@@ -418,6 +418,7 @@
   padding-block: calc(0.83 * var(--space));
 }
 #guide #escape #included {
+  margin-top: 0;
   text-align: center;
 }
 #guide #escape .hills {
