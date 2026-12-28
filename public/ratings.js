@@ -27,7 +27,6 @@
       "मेहमानों की पसंद",
       "पाहुण्यांची पसंती",
     );
-    const sample = cfg.demo ? lang("Demo", "डेमो", "डेमो") : "";
     track.replaceChildren();
     for (const p of items) {
       const a = document.createElement("a");
@@ -44,7 +43,7 @@
               cfg.name +
               " reviews",
           );
-      const score = cfg.demo ? p.sample[0] : p.score;
+      const score = verified && !cfg.demo ? p.score : null;
       const rated = Number.isFinite(score) && score > 0 && score <= p.scale;
       const action = verified
         ? lang("Open listing", "विवरण खोलें", "तपशील उघडा")
@@ -52,7 +51,7 @@
       a.title = action + " · " + p.name;
       a.setAttribute(
         "aria-label",
-        [p.name, sample, rated ? score + "/" + p.scale : "", action]
+        [p.name, rated ? score + "/" + p.scale : "", action]
           .filter(Boolean)
           .join(", "),
       );
@@ -66,7 +65,6 @@
           score.toFixed(1) +
           " / " +
           p.scale +
-          (sample ? "<small>" + sample + "</small>" : "") +
           "</span>";
       }
       a.querySelectorAll(".rating-stars i").forEach((star, i) =>

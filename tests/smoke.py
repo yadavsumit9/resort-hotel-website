@@ -37,7 +37,10 @@ with sync_playwright() as p:
  page.click('#mast .mark')
  print('Hero contact shortcut passed.')
  assert page.locator('#included + .explore').count()==1
- assert page.locator('.ratings > small').count()==0
+ assert page.locator('.ratings small').count()==0
+ if page.evaluate('window.property.demo'):
+  assert page.locator('.rating-score, .rating-stars').count()==0
+  assert page.locator('.rating-logo:visible').count() > 0
  assert page.locator('#included .benefits li:visible').count()==6
  assert page.locator('#included .benefits button').count()==0
  assert page.locator('#included .estate-view').is_visible()
