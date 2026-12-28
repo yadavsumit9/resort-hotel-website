@@ -17,15 +17,16 @@
     suppress = false,
     offset = 0,
     step = 0,
-    frame = 0,
-    last = 0;
+    timer = 0,
+    slide = null;
   const lang = (en, hi, mr) =>
     ({ hi, mr })[document.documentElement.lang] || en;
   function render() {
-    get("h2").textContent = lang(
-      "Loved by our guests.",
-      "मेहमानों की पसंद",
-      "पाहुण्यांची पसंती",
+    const accent = document.createElement("em");
+    accent.textContent = lang("our guests.", "की पसंद", "पसंती");
+    get("h2").replaceChildren(
+      lang("Loved by ", "मेहमानों ", "पाहुण्यांची "),
+      accent,
     );
     track.replaceChildren();
     for (const p of items) {
@@ -93,18 +94,25 @@
   }
   function measure() {
     const width = track.firstElementChild.getBoundingClientRect().width;
-    offset = step ? (offset * width) / step : 0;
+    slide?.cancel();
+    offset = step ? Math.round(offset / step) * width : 0;
     step = width;
     paint();
   }
-  function tick(t) {
-    offset += Math.min(t - last, 50) * 0.024;
-    last = t;
+  // Animate into the first duplicate at the seam, then rest on the original.
+  function advance() {
+    const from = track.style.transform;
+    offset += step;
+    const to = "translate3d(" + -offset + "px,0,0)";
     paint();
-    frame = requestAnimationFrame(tick);
+    slide = track.animate([{ transform: from }, { transform: to }], {
+      duration: 680,
+      easing: "cubic-bezier(.22,.75,.24,1)",
+    });
+    sync();
   }
   function sync() {
-    cancelAnimationFrame(frame);
+    clearTimeout(timer);
     if (
       visible &&
       !paused &&
@@ -114,8 +122,7 @@
       !track.matches(":has(:focus-visible)") &&
       !document.querySelector("dialog[open]")
     ) {
-      last = performance.now();
-      frame = requestAnimationFrame(tick);
+      timer = setTimeout(advance, 3600);
     }
   }
   view.onpointerenter = (e) => {
@@ -128,6 +135,7 @@
   };
   view.onpointerdown = (e) => {
     if (!e.isPrimary || e.button !== 0) return;
+    slide?.cancel();
     suppress = false;
     drag = { x: e.clientX, from: offset };
     sync();
@@ -146,6 +154,8 @@
   function endDrag() {
     if (!drag) return;
     drag = null;
+    if (step) offset = Math.round(offset / step) * step;
+    paint();
     sync();
   }
   view.addEventListener(
@@ -159,11 +169,10 @@
   track.onfocusin = (e) => {
     if (e.target.matches(":focus-visible")) {
       view.scrollLeft = 0;
-      offset = Math.max(
-        0,
-        Array.from(track.children).indexOf(e.target) * step -
-          (view.clientWidth - step) / 2,
-      );
+      slide?.cancel();
+      const index = Array.from(track.children).indexOf(e.target);
+      const columns = Math.round(view.clientWidth / step);
+      offset = Math.max(0, Math.min(index, items.length - columns)) * step;
       paint();
     }
     sync();
@@ -171,6 +180,7 @@
   track.onfocusout = () => requestAnimationFrame(sync);
   motion.onchange = () => {
     paused = motion.matches;
+    if (paused) slide?.cancel();
     sync();
   };
   document.addEventListener("visibilitychange", sync);
