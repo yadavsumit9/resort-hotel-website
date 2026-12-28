@@ -348,32 +348,157 @@
       content.append(actions);
     }
   }
+  const icons = {
+    bed: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8" />\n  <path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4" />\n  <path d="M12 4v6" />\n  <path d="M2 18h20" />\n</svg>',
+    food: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" />\n  <path d="M7 2v20" />\n  <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2zm0 0v7" />\n</svg>',
+    trees:
+      '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0" />\n  <path d="M7 16v6" />\n  <path d="M13 19v3" />\n  <path d="M12 19h8.3a1 1 0 0 0 .7-1.7L18 14h.3a1 1 0 0 0 .7-1.7L16 9h.2a1 1 0 0 0 .8-1.7L13 3l-1.4 1.5" />\n</svg>',
+    events:
+      '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2.015a3 3 0 0 1 .836 3.216" />\n  <path d="M14.53 8.849c0-.798.37-1.596 1.755-1.596 1.126 0 1.855-.515 1.855-1.684C18.153 2.948 20.6 2 22 2" />\n  <path d="M15 2h.01" />\n  <path d="M21 16h.01" />\n  <path d="M22 11.764a3 3 0 0 0-4.246.247" />\n  <path d="M22 7h.01" />\n  <path d="M3.828 15.828 8.13 20.13" />\n  <path d="m5.46 11.462 7.001 7" />\n  <path d="M6 3h.01" />\n  <path d="M6.591 8.465a1 1 0 0 1 1.585-.249l7.595 7.454a1 1 0 0 1-.341 1.646l-12.134 4.68A1 1 0 0 1 2 20.713L6.54 8.579z" />\n</svg>',
+    photos:
+      '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z" />\n  <circle cx="12" cy="13" r="3" />\n</svg>',
+    plan: '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v3" />\n  <path d="M16 2v3" />\n  <rect x="3" y="3" width="18" height="18" rx="2" />\n  <path d="M3 9h18" />\n  <path d="M8 13h.01" />\n  <path d="M12 13h.01" />\n  <path d="M16 13h.01" />\n  <path d="M8 17h.01" />\n  <path d="M12 17h.01" />\n  <path d="M16 17h.01" />\n</svg>',
+    right:
+      '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6" />\n</svg>',
+    arrow:
+      '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10" />\n  <path d="M7 17 17 7" />\n</svg>',
+  };
   function menu() {
-    modal("Explore Paresh Holiday Resort", "menu");
-    const list = make("div", null, "options");
-    for (const [title, start, end] of [
-      ["Stays", 0, 5],
-      ["Food & leisure", 6, 8],
-      ["Outdoors", 9, 13],
-      ["Events", 14, 18],
-      ["Photos & reviews", 19, 22],
-      ["Plan your visit", 23, 26],
-    ]) {
-      const group = make("div");
-      group.append(make("h3", tr(title)));
+    modal("Explore the resort", "menu");
+    const mobile = matchMedia("(max-width: 850px)");
+    const bar = make("div", null, "resort-brand");
+    const wordmark = $("#mast .mark").cloneNode(true);
+    wordmark.removeAttribute("href");
+    wordmark.removeAttribute("aria-label");
+    bar.append(wordmark);
+    $(".eyebrow", content).replaceWith(bar);
+    const title = $("#panel-title");
+    const area = make("div", null, "menu-body");
+    const list = make("nav", null, "options resort-list");
+    list.setAttribute("aria-labelledby", title.id);
+    const art = make("div", null, "menu-art");
+    art.setAttribute("aria-hidden", "true");
+    const footer = make("div", null, "menu-bottom");
+    const contact = make("a", tr("Contact Now"), "menu-contact");
+    contact.href = "#question";
+    contact.insertAdjacentHTML("beforeend", icons.arrow);
+    contact.onclick = (e) => {
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      close();
+      $(".hero-contact").click();
+    };
+    footer.append(contact);
+    area.append(title, list);
+    content.append(area, footer, art);
+    const groups = [
+      ["Stays", 0, 5, "bed", "cottage", "Garden Cottage"],
+      ["Food & leisure", 6, 8, "food", "lunch", "Dining at The Verandah"],
+      ["Outdoors", 9, 13, "trees", "n10", "Nature & trekking"],
+      ["Events", 14, 18, "events", "y2", "Outdoor receptions"],
+      ["Photos & reviews", 19, 22, "photos", "night", "Pool at dusk"],
+      ["Plan your visit", 23, 26, "plan", "mulshi", "Mulshi Lake"],
+    ];
+    let selected = mobile.matches ? -1 : 0,
+      hoverTimer;
+    function select(index) {
+      clearTimeout(hoverTimer);
+      selected = index;
+      Array.from(list.children).forEach((row, i) => {
+        const active = i === index;
+        row.firstElementChild.setAttribute("aria-expanded", String(active));
+        row.lastElementChild.hidden = !active;
+        art.children[i].classList.toggle("shown", i === Math.max(0, index));
+      });
+    }
+    groups.forEach(([name, start, end, icon, src, caption], index) => {
+      const group = make("div", null, "resort-group");
+      group.style.setProperty("--i", index);
+      const button = make("button", null, "category");
+      button.type = "button";
+      button.innerHTML = icons[icon];
+      button.append(make("span", tr(name)));
+      button.insertAdjacentHTML("beforeend", icons.right);
+      const links = make("div", null, "destinations");
+      links.id = "destinations-" + index;
+      button.setAttribute("aria-controls", links.id);
+      group.append(button, links);
+      const photo = make("figure");
+      const image = make("img");
+      image.alt = "";
+      image.decoding = "async";
+      image.src = "photos/" + src + ".webp";
+      const label = make("figcaption");
+      label.append(
+        make("small", "0" + (index + 1) + " / 06"),
+        make("span", tr(caption)),
+      );
+      photo.append(image, label);
+      art.append(photo);
+      button.onclick = () => {
+        select(mobile.matches && index === selected ? -1 : index);
+        if (mobile.matches) {
+          const top =
+            button.getBoundingClientRect().top -
+            area.getBoundingClientRect().top;
+          if (
+            top < 0 ||
+            top + links.offsetHeight + button.offsetHeight > area.clientHeight
+          )
+            area.scrollTop += top;
+        }
+      };
+      button.onpointerenter = (e) => {
+        if (
+          !mobile.matches &&
+          e.pointerType === "mouse" &&
+          !list.querySelector("a:focus-visible")
+        ) {
+          clearTimeout(hoverTimer);
+          hoverTimer = setTimeout(() => select(index), 105);
+        }
+      };
+      button.onpointerleave = () => clearTimeout(hoverTimer);
+      button.onfocus = () => {
+        if (!mobile.matches && button.matches(":focus-visible")) select(index);
+      };
+      button.onkeydown = (e) => {
+        if (["ArrowUp", "ArrowDown"].includes(e.key)) {
+          e.preventDefault();
+          list.children[
+            (index + (e.key === "ArrowDown" ? 1 : -1) + groups.length) %
+              groups.length
+          ].firstElementChild.focus();
+        }
+      };
       for (let i = start; i <= end; i++) {
         const link = make("a", tr(menuNames[i]));
         link.href = menuIds[i] === "films" ? "#tour" : "#" + menuIds[i];
+        link.insertAdjacentHTML("beforeend", icons.arrow);
+        if (link.hash === location.hash)
+          link.setAttribute("aria-current", "location");
         link.onclick = (e) => {
+          if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
           e.preventDefault();
+          const id = link.hash.slice(1);
           close();
-          navigate(link.hash.slice(1));
+          navigate(id);
         };
-        group.append(link);
+        links.append(link);
       }
       list.append(group);
-    }
-    content.append(list);
+    });
+    select(selected);
+    const adapt = () => select(Math.max(0, selected));
+    mobile.addEventListener("change", adapt);
+    panel.addEventListener(
+      "close",
+      () => {
+        clearTimeout(hoverTimer);
+        mobile.removeEventListener("change", adapt);
+      },
+      { once: true },
+    );
   }
   function languagePanel() {
     modal("Choose language");

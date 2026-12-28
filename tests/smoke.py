@@ -80,6 +80,7 @@ with sync_playwright() as p:
  assert page.locator('.rooms figure img.alternate').first.is_visible()
  page.click('nav .mob')
  assert page.locator('#panel .options a').count()==27
+ page.locator('.category').nth(1).click()
  page.click('#content a[href="#activities"]')
  page.wait_for_url('**#activities')
  page.click('a[data-pane="birdwatching"]')
@@ -194,6 +195,7 @@ with sync_playwright() as p:
  page.keyboard.press('Escape')
  assert 'pickup' in page.input_value('#question-text')
  page.click('nav .mob')
+ page.locator('.category').nth(3).click()
  page.click('#content a[href="#photography"]')
  assert page.is_visible('#photography') and not page.is_visible('#lawns')
  page.click('[data-pane="hall"]')
