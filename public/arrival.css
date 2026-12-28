@@ -4,13 +4,20 @@
 }
 .mainphoto {
   position: relative;
-  height: 100vh;
-  height: 100svh;
+  /* Leave the opening viewport clear of the curve, button and its shadow. */
+  --reveal-depth: clamp(76px, 6.3vw, 100px);
+  --screen: 100vh;
+  height: calc(var(--screen) + var(--reveal-depth));
   overflow: hidden;
   isolation: isolate;
   container-type: size;
   color: #fff;
   background: var(--deep);
+}
+@supports (height: 100dvh) {
+  .mainphoto {
+    --screen: 100dvh;
+  }
 }
 .hero-frames,
 .hero-frames img,
@@ -195,8 +202,10 @@ html:not([lang^="en"]) #mast :is(button, .outline, .navlinks a) {
 }
 /* Hand-lettered title. The type scales against the photo, independent of the window chrome. */
 .hero {
+  /* Size the lettering against the visible screen, independent of the extension. */
+  container-type: size;
   position: absolute;
-  inset: 0;
+  inset: 0 0 var(--reveal-depth);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -272,7 +281,7 @@ html:not([lang^="en"]) .resort-index a + a::before {
 .pager {
   position: absolute;
   z-index: 1;
-  inset: 50% 1.7% auto;
+  inset: calc(var(--screen) / 2) 1.7% auto;
   display: flex;
   align-items: center;
   justify-content: space-between;

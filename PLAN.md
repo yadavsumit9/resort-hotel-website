@@ -1,6 +1,6 @@
 # Resort and hotel | Homepage and brand plan
 
-Phase 2 approved with one addition, a dedicated Instagram Reels section. Phase 3 approved. Phase 4 approved. The interactive demo now uses revision 16 and preserves all 27 section links. The current design decisions are at the end of this document. Production details are pending verification.
+Phase 2 approved with one addition, a dedicated Instagram Reels section. Phase 3 approved. Phase 4 approved. The interactive demo now uses revision 17 and preserves all 27 section links. The current design decisions are at the end of this document. Production details are pending verification.
 
 ## Agreed scope
 One multilingual homepage for one property. Resort and hotel accommodation share the same navigation and enquiry process. Include weddings and events, direct booking-platform links and manual follow-up by staff. Support English, Hindi and Marathi. No separate detail pages, backend, admin panel, accounts, live inventory, payments or hotel operations software.
@@ -262,3 +262,7 @@ Show one heading, platform logos and star scores. Keep the sample label during p
 ## Revision 16 — Hero contact link
 
 A compact white Contact Now link sits on the curved lower edge of the photograph above the guest ratings. It focuses the question form directly and respects reduced motion. The full stay enquiry remains available below.
+
+## Revision 17 — Full-screen opening
+
+Keep the photograph edge to edge for the entire first viewport. Extend it by 76–100 CSS pixels for the curved transition and Contact Now link. The title and photo navigation stay centered on the visible screen. The ratings follow the curve.

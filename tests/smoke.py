@@ -22,6 +22,14 @@ with sync_playwright() as p:
  assert 'Aamvera' not in page.text_content('body')
  assert page.evaluate('document.querySelector(".hero-frames img").currentSrc.endsWith("paresh-pool.webp")')
  assert not page.locator('.stay-bar').count()
+ assert page.evaluate('''() => {
+   const rect = selector => document.querySelector(selector).getBoundingClientRect();
+   return rect('.hero-frames img').bottom >= innerHeight &&
+     rect('.hero-scallop').top >= innerHeight &&
+     rect('.hero-contact').top >= innerHeight;
+ }''')
+ page.evaluate('window.scrollBy({top:110,behavior:"instant"})')
+ assert page.evaluate("document.querySelector('.hero-contact').getBoundingClientRect().bottom <= innerHeight")
  page.click('.hero-contact')
  page.wait_for_url('**#question')
  assert page.evaluate("document.activeElement.id==='question'")
