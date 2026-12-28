@@ -302,85 +302,6 @@ html:not([lang^="en"]) .resort-index a + a::before {
     background: #001c3080;
   }
 }
-/* Date, occupancy and enquiry controls */
-.stay-bar {
-  position: absolute;
-  bottom: 6.5%;
-  left: 50%;
-  transform: translateX(-50%);
-  display: grid;
-  grid-template-columns: 1.22fr 1fr auto;
-  align-items: stretch;
-  background: white;
-  border-radius: 999px;
-  color: #253b40;
-  padding: clamp(5px, 0.7cqw, 12px);
-  padding-left: clamp(10px, 1.5cqw, 32px);
-  width: clamp(470px, 49cqw, 890px);
-  max-width: 94%;
-  box-shadow: 0 8px 34px #11292033;
-}
-.stay-bar button,
-.stay-bar a {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.stay-bar button {
-  gap: clamp(7px, 0.8vw, 16px);
-  font-size: clamp(11px, 0.92vw, 17px);
-  line-height: 1.35;
-  font-weight: 550;
-  letter-spacing: 0.046em;
-  text-transform: uppercase;
-  text-align: center;
-  padding-inline: 4px;
-  border-radius: 999px;
-}
-.stay-bar button svg:first-child {
-  color: #896525;
-  width: 1.32em;
-  height: 1.32em;
-}
-.stay-bar .lucide-chevron-down {
-  width: 1em;
-  height: 1em;
-}
-.stay-bar button:hover {
-  color: var(--blue-strong);
-  background: #f9f6ef;
-}
-#stay-go {
-  background: var(--gold);
-  color: white;
-  border-radius: 50%;
-  width: clamp(44px, 4.65cqw, 86px);
-  aspect-ratio: 1;
-  align-self: center;
-  transition: background-color 0.24s;
-}
-#stay-go svg {
-  width: 48%;
-  height: 48%;
-  stroke-width: 1.4;
-  transition: transform 0.22s;
-}
-#stay-go:hover {
-  background: #896323;
-  color: white;
-}
-#stay-go:hover svg {
-  transform: translateX(2px);
-}
-.stay-bar :is(button, a):focus-visible {
-  outline: 2px solid var(--blue-strong);
-  box-shadow: none;
-  outline-offset: 1px;
-}
-html:not([lang^="en"]) .stay-bar button {
-  letter-spacing: 0;
-  font-size: clamp(14px, 1.1vw, 19px);
-}
 .signaturelink {
   display: flex;
   flex-direction: column;
@@ -460,9 +381,6 @@ html:not([lang^="en"]) .stay-bar button {
   #mast {
     top: 1.8svh;
   }
-  .stay-bar {
-    bottom: 7%;
-  }
   .hero-frames img {
     object-position: center 67%;
   }
@@ -493,31 +411,6 @@ html:not([lang^="en"]) .stay-bar button {
   #mast .mob {
     margin-left: -10px;
   }
-  .stay-bar {
-    width: 93%;
-    padding: 5px 5px 5px 8px;
-    grid-template-columns: 1.19fr 1fr auto;
-  }
-  .stay-bar button {
-    gap: 4px;
-    font-size: clamp(10px, 2.85vw, 13px);
-    padding: 0 4px;
-    letter-spacing: 0;
-    text-transform: none;
-  }
-  .stay-bar button svg:first-child {
-    width: 15px;
-    height: 15px;
-  }
-  .stay-bar button .lucide-chevron-down {
-    display: none;
-  }
-  .stay-bar button span {
-    text-wrap: balance;
-  }
-  html:not([lang^="en"]) .stay-bar button {
-    font-size: 12px;
-  }
   .resort-index {
     font-size: clamp(9px, 2.6vw, 12px);
     letter-spacing: 0.1em;
@@ -537,9 +430,6 @@ html:not([lang^="en"]) .stay-bar button {
   }
   #mast .lang {
     left: calc(4vw + 34px);
-  }
-  .stay-bar button svg:first-child {
-    display: none;
   }
   #mast .nr .outline {
     font-size: 9px;
@@ -568,17 +458,6 @@ html:not([lang^="en"]) .stay-bar button {
   .resort-index {
     font-size: 9px;
     top: 27.8%;
-  }
-  .stay-bar {
-    bottom: 5.5%;
-    width: clamp(390px, 49cqw, 530px);
-    padding: 4px 4px 4px 12px;
-  }
-  .stay-bar button {
-    font-size: 10px;
-  }
-  #stay-go {
-    width: 40px;
   }
 }
 /* One pass on page load. The actual title stays in place while the photograph appears. */
@@ -609,13 +488,13 @@ html:not([lang^="en"]) .stay-bar button {
   }
   #mast,
   .resort-index,
-  .stay-bar {
+  .hero-contact {
     animation: enter-view 0.4s 0.88s ease-out backwards;
   }
   #mast {
     --lift: -9px;
   }
-  .stay-bar {
+  .hero-contact {
     --lift: 12px;
     animation-delay: 0.95s;
   }
@@ -623,7 +502,7 @@ html:not([lang^="en"]) .stay-bar button {
   /* Immediate keyboard navigation and direct links take precedence. */
   #mast.scrolled,
   #mast:focus-within,
-  .mainphoto:focus-within :is(.resort-index, .stay-bar) {
+  .mainphoto:focus-within :is(.resort-index, .hero-contact) {
     opacity: 1 !important;
     translate: none !important;
   }
@@ -681,89 +560,68 @@ html:not([lang^="en"]) .stay-bar button {
     }
   }
 }
-/* Stay enquiry pop-ups reuse the site's modal, language and focus handling. */
-#panel.stay-editor {
-  width: min(490px, 94vw);
+
+/* A continuous pool photograph extends below the shoulders of the ivory strip. */
+.mainphoto .hero-scallop {
+  position: absolute;
+  z-index: 1;
+  bottom: -1px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max(100%, 650px);
+  height: clamp(54px, 5.4vw, 86px);
+  fill: #faf8f2;
+  pointer-events: none;
 }
-#panel .stay-fields {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
-}
-#panel .stay-fields .field {
-  margin: 0;
-}
-#panel .stay-fields input {
-  font-size: 16px;
-  color: var(--ink);
-}
-#panel .stay-fields input[type="date"] {
-  width: 100%;
-  max-width: 100%;
-  min-width: 0;
-  padding: 9px;
-}
-#panel .stay-fields input:disabled {
-  opacity: 0.65;
-}
-.stay-fields .flexible,
-.stay-fields .count-row {
-  grid-column: 1/-1;
-  margin: 0;
-}
-#panel #stay-error {
-  font-size: 14px;
-  color: #922a1d;
-}
-#panel #stay-error:empty {
-  display: none;
-}
-#panel.stay-editor form .button {
-  width: 100%;
-  margin-top: 22px;
-}
-.stay-fields .count-row {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 44px 54px 44px;
+.mainphoto .hero-contact {
+  position: absolute;
+  z-index: 2;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: clamp(11px, 1.2vw, 22px);
+  background: white;
+  color: #13374a;
+  display: flex;
   align-items: center;
-  border-bottom: var(--line);
-  padding-bottom: 12px;
+  padding: 5px 5px 5px clamp(20px, 1.6vw, 32px);
+  gap: clamp(18px, 1.8vw, 36px);
+  border-radius: 100px;
+  font: 550 clamp(14px, 1.05vw, 18px) / 1.3 var(--body);
+  white-space: nowrap;
+  text-decoration: none;
+  box-shadow: 0 4px 16px #051d2d18;
 }
-.count-row input {
-  text-align: center;
-  appearance: textfield;
-  font-variant-numeric: tabular-nums;
-}
-.count-row input::-webkit-inner-spin-button,
-.count-row input::-webkit-outer-spin-button {
-  appearance: none;
-  margin: 0;
-}
-.count-row button {
-  border: var(--line);
+.hero-contact svg {
+  width: clamp(36px, 2.9vw, 50px);
+  height: auto;
+  background: var(--gold);
   border-radius: 50%;
-  width: 44px;
-  height: 44px;
-  color: var(--blue-strong);
-  text-align: center;
-  font-size: 22px;
-  line-height: 1;
+  color: white;
 }
-.count-row button:disabled {
-  opacity: 0.43;
-  cursor: default;
+.hero-contact:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 4px;
 }
-.count-row button:enabled:hover {
-  background: var(--mist);
-}
-@media (max-width: 500px) {
-  #panel .stay-fields {
-    grid-template-columns: minmax(0, 1fr);
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+  .mainphoto .hero-contact {
+    transition: gap 0.28s ease;
   }
-  #panel.stay-editor .modal {
-    padding: 25px 20px;
+  .hero-contact:hover {
+    gap: clamp(26px, 2.4vw, 46px);
   }
-  .stay-fields .count-row {
-    grid-template-columns: minmax(0, 1fr) 44px 44px 44px;
+  .hero-contact path {
+    transition: transform 0.28s ease;
+  }
+  .hero-contact:hover path {
+    transform: translateX(2px);
+  }
+}
+@media (max-height: 440px) {
+  .mainphoto .hero-contact {
+    bottom: 6px;
+    padding-block: 4px;
+  }
+  .mainphoto .hero-scallop {
+    height: 43px;
   }
 }

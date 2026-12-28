@@ -13,7 +13,7 @@ with sync_playwright() as p:
  page.on('response',lambda r:errors.append((r.status,r.url)) if r.status>=400 else None)
  page.goto(url,wait_until='domcontentloaded')
  page.evaluate('document.fonts.ready')
- assert page.locator('section').count()==27
+ assert page.locator('section.chapter').count()==27
  assert page.evaluate("new Set(Array.from(document.querySelectorAll('[id]'), el=>el.id)).size===document.querySelectorAll('[id]').length")
  assert page.evaluate("""[...document.links].every(a=>!a.hash||!!document.getElementById(a.hash.slice(1)))""")
  assert page.locator('.highlights a').count()==6
@@ -21,35 +21,13 @@ with sync_playwright() as p:
  assert 'Paresh Holiday Resort' in page.inner_text('h1')
  assert 'Aamvera' not in page.text_content('body')
  assert page.evaluate('document.querySelector(".hero-frames img").currentSrc.endsWith("paresh-pool.webp")')
- page.click('#stay-dates')
- page.click('.stay-editor button[type=submit]')
- assert page.inner_text('#stay-error')
- arrival=(date.today()+timedelta(days=7)).isoformat()
- departure=(date.today()+timedelta(days=10)).isoformat()
- page.fill('#stay-start',arrival)
- page.fill('#stay-end',arrival)
- page.click('.stay-editor button[type=submit]')
- assert page.inner_text('#stay-error')
- page.fill('#stay-end',departure)
- page.click('.stay-editor button[type=submit]')
- page.click('#stay-party')
- page.click('button[aria-label="Increase Adults"]')
- page.fill('#stay-rooms','4')
- page.click('.stay-editor button[type=submit]')
- assert page.inner_text('#stay-error')
- page.fill('#stay-rooms','2')
- page.click('.stay-editor button[type=submit]')
- assert page.inner_text('#stay-party').lower()=='3 guests · 2 rooms'
- page.click('#stay-go')
- page.wait_for_url('**#enquire')
- assert page.input_value('#adults')=='3' and page.input_value('#roomCount')=='2'
- assert page.input_value('#date')==arrival and page.input_value('#checkout')==departure
- page.click('.mark')
- page.click('#stay-party')
- page.fill('#stay-adults','5')
- page.keyboard.press('Escape')
- assert page.input_value('#adults')=='3'
- print('Hero dates, guest counts, room limits and transfer to enquiry passed.')
+ assert not page.locator('.stay-bar').count()
+ page.click('.hero-contact')
+ page.wait_for_url('**#question')
+ assert page.evaluate("document.activeElement.id==='question'")
+ assert page.evaluate("document.querySelector('#from').getBoundingClientRect().top > document.querySelector('#mast').getBoundingClientRect().bottom")
+ page.click('#mast .mark')
+ print('Hero contact shortcut passed.')
  for a in page.locator('.highlights a').all():
   fragment=a.get_attribute("href")
   a.click()
@@ -81,14 +59,10 @@ with sync_playwright() as p:
   }""")
  page.click('#mast .mark')
  page.wait_for_function('document.querySelector(".hero-frames img").currentSrc.endsWith("paresh-pool-portrait.webp")')
- page.click('#stay-dates')
- page.check('#stay-flex')
- page.click('.stay-editor button[type=submit]')
- assert page.is_checked('#flex')
- page.click('#stay-dates')
- page.uncheck('#stay-flex')
- page.click('.stay-editor button[type=submit]')
- assert not page.is_checked('#flex')
+ page.click('.hero-contact')
+ page.wait_for_url('**#question')
+ assert page.evaluate("document.activeElement.id==='question'")
+ page.click('#mast .mark')
  swipe_left('.mainphoto')
  assert page.locator('.pager span').first.inner_text()=='02'
  page.click('.pager [data-frame="-1"]')
@@ -218,3 +192,4 @@ with sync_playwright() as p:
  assert not errors, errors
  print('Visit details, optional time, contact form, venue selection and deep links passed.')
  b.close()
+

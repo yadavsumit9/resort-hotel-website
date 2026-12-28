@@ -1,13 +1,13 @@
 # Resort and hotel | Homepage and brand plan
 
-Phase 2 approved with one addition, a dedicated Instagram Reels section. Phase 3 approved. Phase 4 approved. The interactive demo now uses revision 15 and preserves all 27 section links. The current design decisions are at the end of this document. Production details are pending verification.
+Phase 2 approved with one addition, a dedicated Instagram Reels section. Phase 3 approved. Phase 4 approved. The interactive demo now uses revision 16 and preserves all 27 section links. The current design decisions are at the end of this document. Production details are pending verification.
 
 ## Agreed scope
 One multilingual homepage for one property. Resort and hotel accommodation share the same navigation and enquiry process. Include weddings and events, direct booking-platform links and manual follow-up by staff. Support English, Hindi and Marathi. No separate detail pages, backend, admin panel, accounts, live inventory, payments or hotel operations software.
 
 ## Navigation
 
-The centred Paresh Holiday Resort name returns to the beginning. Stays and Experiences are quick links on wide screens. At every size, keep the full menu, language switcher and Contact us available. Four links above the title lead to rooms, dining, nature and events. The date and guest controls open a stay enquiry. The guest ratings strip sits between the opening photograph and the six facility shortcuts.
+The centred Paresh Holiday Resort name returns to the beginning. Stays and Experiences are quick links on wide screens. At every size, keep the full menu, language switcher and Contact us available. Four links above the title lead to rooms, dining, nature and events. Contact Now opens the question form. Dates and guests remain in the enquiry form. The guest ratings strip sits between the opening photograph and the six facility shortcuts.
 
 ## Homepage content in reading order
 
@@ -258,3 +258,7 @@ The guest ratings carousel follows the full-screen introduction. Keep scores exp
 ## Revision 15 — Compact ratings strip
 
 Show one heading, platform logos and star scores. Keep the sample label during preview. Remove counts, arrows, subtitle and manual buttons. Maintain hover pause, keyboard navigation, swipe, reduced motion and automatic scrolling.
+
+## Revision 16 — Hero contact link
+
+A compact white Contact Now link sits on the curved lower edge of the photograph above the guest ratings. It focuses the question form directly and respects reduced motion. The full stay enquiry remains available below.

@@ -9,6 +9,7 @@
     rail = $("#rail");
   const sections = $$(".chapter");
   const copy = window.localized || {};
+  copy["Contact Now"] = ["संपर्क करें", "संपर्क साधा"];
   let lang = "en",
     media = null,
     slidesTimer,
@@ -186,7 +187,7 @@
     if (
       !norm(node.data) ||
       el.closest(
-        "script,style,svg:not(.atlas),dialog,.lang,h2,.prompt,.pager,.other-photo,.stay-bar,.signaturelink,.mark",
+        "script,style,svg:not(.atlas),dialog,.lang,h2,.prompt,.pager,.other-photo,.signaturelink,.mark",
       )
     )
       continue;
@@ -541,221 +542,11 @@
       ),
     );
     limits();
-    updateStayBar();
   }
-  // The quick controls edit the same stay draft as the full enquiry.
-  // Closing a dialog discards its unapplied edits and leaves other visit types alone.
-  function stayValues() {
-    if (type !== "stay") return drafts.stay || {};
-    return Object.fromEntries(
-      ["date", "checkout", "adults", "children", "roomCount", "flex"].map(
-        (key) => {
-          const input = document.getElementById(key);
-          return [key, key === "flex" ? input.checked : input.value];
-        },
-      ),
-    );
-  }
-
-  function updateStayBar() {
-    const stay = stayValues();
-    const shortDate = (v) =>
-      new Intl.DateTimeFormat(lang + "-IN", {
-        timeZone: "UTC",
-        month: "short",
-        day: "numeric",
-      }).format(new Date(v + "T00:00:00Z"));
-    const dates = $("#stay-dates span");
-    dates.textContent = stay.flex
-      ? tr("Flexible")
-      : stay.date && stay.checkout
-        ? shortDate(stay.date) + " – " + shortDate(stay.checkout)
-        : tr("Check-in – Check-out");
-    const count =
-      (Number(stay.adults) || counts.adults) + (Number(stay.children) || 0);
-    const rooms = Number(stay.roomCount) || counts.rooms;
-    $("#stay-party span").textContent =
-      count +
-      " " +
-      tr(count === 1 ? "Guest" : "Guests") +
-      " · " +
-      rooms +
-      " " +
-      tr(rooms === 1 ? "Room" : "Rooms");
-  }
-  function applyStay(values) {
-    if (type === "stay") {
-      for (const [key, value] of Object.entries(values)) {
-        const input = document.getElementById(key);
-        if (key === "flex") input.checked = value;
-        else input.value = value;
-        input.removeAttribute("aria-invalid");
-      }
-      $("#error").textContent = "";
-      limits();
-    } else {
-      drafts.stay = { ...drafts.stay, ...values };
-    }
-    updateStayBar();
-    close();
-  }
-  function openStayEditor(title) {
-    modal(title, "stay-editor");
-    const editor = make("form");
-    editor.noValidate = true;
-    const fields = make("div", null, "stay-fields");
-    const error = make("p");
-    error.id = "stay-error";
-    error.setAttribute("role", "alert");
-    const submit = make("button", tr("Apply"), "button");
-    submit.type = "submit";
-    editor.append(fields, error, submit);
-    content.append(editor);
-    const fail = (el, why) => {
-      error.textContent = tr(why);
-      el.setAttribute("aria-invalid", "true");
-      el.focus();
-    };
-    editor.oninput = () => {
-      error.textContent = "";
-      $$("[aria-invalid]", editor).forEach((el) =>
-        el.removeAttribute("aria-invalid"),
-      );
-    };
-    return { editor, fields, fail };
-  }
-
-  $("#stay-dates").onclick = () => {
-    const d = stayValues();
-    const { editor, fields, fail } = openStayEditor("Choose dates");
-    const dateInput = (label, id, value) => {
-      const group = make("label", null, "field");
-      const input = make("input");
-      Object.assign(input, {
-        id,
-        type: "date",
-        value: value || "",
-        required: true,
-        max: "9999-12-31",
-      });
-      input.setAttribute("aria-describedby", "stay-error");
-      group.append(make("span", tr(label)), input);
-      fields.append(group);
-      return input;
-    };
-    const start = dateInput("Check-in", "stay-start", d.date);
-    const end = dateInput("Check-out", "stay-end", d.checkout);
-    const flexLabel = make("label", null, "flexible");
-    const flexible = make("input");
-    Object.assign(flexible, {
-      type: "checkbox",
-      checked: !!d.flex,
-      id: "stay-flex",
-    });
-    flexLabel.append(flexible, make("span", tr("My dates are flexible")));
-    fields.append(flexLabel);
-    start.max = "9999-12-30";
-    const sync = () => {
-      start.min = localDate();
-      end.min = nextDay(
-        start.value >= start.min && start.value <= start.max
-          ? start.value
-          : start.min,
-      );
-      start.disabled = end.disabled = flexible.checked;
-    };
-    sync();
-    flexible.onchange = sync;
-    start.onchange = () => {
-      sync();
-      if (end.value && end.value < end.min) end.value = "";
-    };
-    editor.onsubmit = (e) => {
-      e.preventDefault();
-      sync();
-      if (!start.checkValidity())
-        return fail(start, "Choose today or a future date.");
-      if (!end.checkValidity())
-        return fail(end, "Check-out must be after check-in.");
-      applyStay({
-        date: start.value,
-        checkout: end.value,
-        flex: flexible.checked,
-      });
-    };
-    (flexible.checked ? flexible : start).focus();
-  };
-
-  $("#stay-party").onclick = () => {
-    const d = stayValues(),
-      { editor, fields, fail } = openStayEditor("Guests & rooms");
-    const values = {};
-    for (const [key, initial] of Object.entries(counts)) {
-      const field = key === "rooms" ? "roomCount" : key;
-      const [name, min, max] = numberSpec[key];
-      const row = make("div", null, "count-row");
-      const input = make("input");
-      Object.assign(input, {
-        id: "stay-" + key,
-        type: "number",
-        inputMode: "numeric",
-        min,
-        max,
-        required: true,
-        value: d[field] ?? initial,
-      });
-      input.setAttribute("aria-describedby", "stay-error");
-      values[field] = input;
-      const label = make("label", tr(name));
-      label.htmlFor = input.id;
-      const step = (delta) => {
-        const button = btn(delta === 1 ? "+" : "−", () => {
-          if (delta === 1) input.stepUp();
-          else input.stepDown();
-          input.dispatchEvent(new Event("input", { bubbles: true }));
-        });
-        button.setAttribute(
-          "aria-label",
-          tr(delta === 1 ? "Increase" : "Decrease") + " " + tr(name),
-        );
-        return button;
-      };
-      const less = step(-1),
-        more = step(1);
-      input.oninput = () => {
-        less.disabled = input.valueAsNumber <= min;
-        more.disabled = input.valueAsNumber >= max;
-      };
-      input.oninput();
-      row.append(label, less, input, more);
-      fields.append(row);
-    }
-    editor.onsubmit = (e) => {
-      e.preventDefault();
-      for (const input of Object.values(values))
-        if (!input.checkValidity())
-          return fail(input, "Check your guest count.");
-      if (+values.roomCount.value > +values.adults.value)
-        return fail(values.roomCount, "Choose at least one adult per room.");
-      applyStay(
-        Object.fromEntries(
-          Object.entries(values).map(([k, input]) => [k, input.value]),
-        ),
-      );
-    };
-  };
-  form.addEventListener("input", (e) => {
-    if (
-      type === "stay" &&
-      e.target.matches("#date,#checkout,#flex,#partyFields input")
-    )
-      updateStayBar();
-  });
   $("#date").onchange = () => {
     if ($("#checkout").value && $("#checkout").value <= $("#date").value)
       $("#checkout").value = "";
     limits();
-    updateStayBar();
   };
   $("#flex").onchange = () => {
     $("#date").removeAttribute("aria-invalid");
@@ -1063,7 +854,11 @@
     )
       return;
     activate(a.hash.slice(1));
-    if (a.hash === "#contact" || a.hash === "#enquire") {
+    if (
+      a.hash === "#contact" ||
+      a.hash === "#enquire" ||
+      a.hash === "#question"
+    ) {
       e.preventDefault();
       if (location.hash !== a.hash) {
         try {
@@ -1078,7 +873,13 @@
           : $(a.hash);
       target.tabIndex = -1;
       target.focus({ preventScroll: true });
-      target.scrollIntoView({ behavior: "instant", block: "start" });
+      const smooth =
+        a.hash === "#question" &&
+        !matchMedia("(prefers-reduced-motion: reduce)").matches;
+      target.scrollIntoView({
+        behavior: smooth ? "smooth" : "instant",
+        block: "start",
+      });
       return;
     }
     if (a.dataset.pane) {
